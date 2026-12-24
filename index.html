@@ -1,11 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    welcome to LMS
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Sign in · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="style/styles.css"
+    />
+  </head>
+  <body>
+    <main class="login">
+      <div class="card login-card">
+        <div class="login-brand">
+          <span class="brand-logo dark">
+            <i
+              class="fa-solid fa-graduation-cap"
+              aria-hidden="true"
+            ></i></span
+          >LMS
+        </div>
+        <h1 class="login-title">Sign in to LMS</h1>
+        <p class="muted mt">
+          Use your assigned account to open your workspace.
+        </p>
+        <form class="stack mt">
+          <label class="label"
+            >Email<input
+              required=""
+              class="input"
+              autocomplete="username"
+              type="email"
+              name="email"
+          /></label>
+          <div>
+            <label for="login-password">Password</label>
+            <div class="password-row">
+              <input
+                id="login-password"
+                required=""
+                autocomplete="current-password"
+                class="input"
+                type="password"
+                name="password"
+              />
+              <button
+                type="button"
+                aria-label="Show password"
+                title="Show password"
+                aria-expanded="false"
+                class="icon-btn"
+              >
+                <i
+                  class="fa-solid fa-eye"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </div>
+          </div>
+          <a
+            href="admin-dashboard.html"
+            class="btn btn-primary"
+          >
+            Sign in</a
+          >
+        </form>
+        <div class="demo">
+          <p class="strong">Open a demo workspace</p>
+          <div class="actions">
+            <a
+              href="admin-dashboard.html"
+              class="btn"
+            >
+              Administrator</a
+            >
+            <a
+              href="instructor-dashboard.html"
+              class="btn"
+            >
+              Instructor</a
+            >
+            <a
+              href="ta-dashboard.html"
+              class="btn"
+            >
+              Teaching Assistant</a
+            >
+            <a
+              href="student-dashboard.html"
+              class="btn"
+            >
+              Student</a
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>

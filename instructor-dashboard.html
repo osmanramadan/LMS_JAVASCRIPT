@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Dashboard · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="style/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+        aria-label="Show navigation"
+      />
+      <aside
+        aria-label="Workspace navigation"
+        class="sidebar"
+      >
+        <div class="brand">
+          <span class="brand-logo">
+            <i
+              class="fa-solid fa-graduation-cap"
+              aria-hidden="true"
+            ></i
+          ></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i
+                class="fa-solid fa-xmark"
+                aria-hidden="true"
+              ></i
+            ></label>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="instructor-dashboard.html"
+                class="nav-link active"
+                aria-current="page"
+                aria-label="Dashboard"
+              >
+                <i
+                  class="fa-solid fa-table-cells-large"
+                  aria-hidden="true"
+                ></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="instructor-my-courses.html"
+                class="nav-link"
+                aria-label="My Courses"
+              >
+                <i
+                  class="fa-solid fa-book-open"
+                  aria-hidden="true"
+                ></i>
+                <span>My Courses</span></a
+              >
+              <a
+                href="instructor-course-content.html"
+                class="nav-link"
+                aria-label="Course Content"
+              >
+                <i
+                  class="fa-solid fa-file-lines"
+                  aria-hidden="true"
+                ></i>
+                <span>Course Content</span></a
+              >
+              <a
+                href="instructor-assignments.html"
+                class="nav-link"
+                aria-label="Assignments"
+              >
+                <i
+                  class="fa-solid fa-clipboard-list"
+                  aria-hidden="true"
+                ></i>
+                <span>Assignments</span></a
+              >
+              <a
+                href="instructor-exams.html"
+                class="nav-link"
+                aria-label="Exams"
+              >
+                <i
+                  class="fa-solid fa-file-lines"
+                  aria-hidden="true"
+                ></i>
+                <span>Exams</span></a
+              >
+              <a
+                href="instructor-students.html"
+                class="nav-link"
+                aria-label="Students"
+              >
+                <i
+                  class="fa-solid fa-users"
+                  aria-hidden="true"
+                ></i>
+                <span>Students</span></a
+              >
+              <a
+                href="instructor-grades.html"
+                class="nav-link"
+                aria-label="Grades"
+              >
+                <i
+                  class="fa-solid fa-chart-column"
+                  aria-hidden="true"
+                ></i>
+                <span>Grades</span></a
+              >
+              <a
+                href="instructor-announcements.html"
+                class="nav-link"
+                aria-label="Announcements"
+              >
+                <i
+                  class="fa-solid fa-bullhorn"
+                  aria-hidden="true"
+                ></i>
+                <span>Announcements</span></a
+              >
+              <a
+                href="instructor-profile.html"
+                class="nav-link"
+                aria-label="Profile"
+              >
+                <i
+                  class="fa-solid fa-user"
+                  aria-hidden="true"
+                ></i>
+                <span>Profile</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i
+                  class="fa-solid fa-shield-halved"
+                  aria-hidden="true"
+                ></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Instructor</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i
+                class="fa-solid fa-right-left"
+                aria-hidden="true"
+              ></i>
+            </summary>
+            <div class="menu">
+              <a href="admin-dashboard.html">Administrator</a>
+              <a href="instructor-dashboard.html">Instructor</a>
+              <a href="ta-dashboard.html">Teaching Assistant</a>
+              <a href="student-dashboard.html">Student</a>
+              <a href="index.html">Go to sign in</a>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i
+                  class="fa-solid fa-bars"
+                  aria-hidden="true"
+                ></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav
+              aria-label="Breadcrumb"
+              class="breadcrumb"
+            >
+              <button class="crumb-home">
+                <i
+                  class="fa-solid fa-table-cells-large"
+                  aria-hidden="true"
+                ></i>
+                Workspace
+              </button>
+              <i
+                class="fa-solid fa-chevron-right"
+                aria-hidden="true"
+              ></i>
+              <span
+                class="truncate strong"
+                aria-current="page"
+                >Dashboard</span
+              >
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i
+                  class="fa-solid fa-magnifying-glass"
+                  aria-hidden="true"
+                ></i>
+                <input
+                  aria-label="Search workspace"
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="instructor-announcements.html"
+                class="icon-btn"
+                aria-label="Notifications (2 unread)"
+              >
+                <i
+                  class="fa-solid fa-bell"
+                  aria-hidden="true"
+                ></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span
+                    aria-hidden="true"
+                    class="avatar t1"
+                    >OB</span
+                  >
+                  <span class="profile-text">
+                    <strong class="block">Olivia Bennett</strong>
+                    <span class="block small muted">Instructor</span></span
+                  >
+                  <i
+                    class="fa-solid fa-chevron-down"
+                    aria-hidden="true"
+                  ></i>
+                </summary>
+                <div class="menu">
+                  <a href="instructor-profile.html">My profile</a>
+                  <a href="index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </header>
+        <main
+          id="content"
+          class="page"
+        >
+          <div class="stack lg">
+            <div class="spread wrap">
+              <div>
+                <h1 class="page-title">Instructor Dashboard</h1>
+                <p class="muted">
+                  Monitor courses, student activity, and upcoming academic work.
+                </p>
+              </div>
+              <div class="date-chip">
+                <i
+                  class="fa-solid fa-calendar-days"
+                  aria-hidden="true"
+                ></i
+                >Thu, Dec 24, 2026
+              </div>
+            </div>
+            <section class="hero">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 450 180"
+                class="hero-art"
+                preserveAspectRatio="xMaxYMid slice"
+              >
+                <defs>
+                  <pattern
+                    id="blueprint-grid"
+                    width="21"
+                    height="21"
+                    patternUnits="userSpaceOnUse"
+                  >
+                    <path
+                      d="M21 0H0v21"
+                      fill="none"
+                      stroke="#a7bfd8"
+                      stroke-opacity=".13"
+                    ></path>
+                  </pattern>
+                  <linearGradient id="grid-fade">
+                    <stop stop-color="#243b53"></stop>
+                    <stop
+                      offset=".8"
+                      stop-color="#243b53"
+                      stop-opacity="0"
+                    ></stop>
+                  </linearGradient>
+                </defs>
+                <path
+                  fill="url(#blueprint-grid)"
+                  d="M0 0h450v180H0z"
+                ></path>
+                <path
+                  fill="url(#grid-fade)"
+                  d="M0 0h450v180H0z"
+                ></path>
+                <g
+                  fill="none"
+                  stroke="#91abc8"
+                  stroke-opacity=".45"
+                >
+                  <path d="m243 101 91-44 91 44-91 45-91-45Z"></path>
+                  <path d="m243 101 0 15 91 46 91-45v-16M334 146v16"></path>
+                  <path
+                    stroke-dasharray="3 5"
+                    d="M334 2v175M216 101h230M273 48h122M270 127v30m128-34v34"
+                  ></path>
+                  <circle
+                    cx="334"
+                    cy="98"
+                    r="77"
+                    stroke-dasharray="4 6"
+                  ></circle>
+                  <circle
+                    cx="334"
+                    cy="98"
+                    r="62"
+                    stroke-opacity=".23"
+                  ></circle>
+                  <path
+                    d="m282 91 0-24 52-24 52 24v24l-52 26-52-26Z M282 67l52 25 52-25 M334 92v25"
+                  ></path>
+                </g>
+                <g
+                  fill="#2b4561"
+                  stroke="#e9b44c"
+                  stroke-width="1.35"
+                >
+                  <path d="m273 63 61-28 61 28-61 29-61-29Z"></path>
+                  <path d="M296 74v23c16 14 59 14 76 0V74 M395 63v27"></path>
+                  <circle
+                    cx="395"
+                    cy="93"
+                    r="2"
+                    fill="#e9b44c"
+                  ></circle>
+                </g>
+                <g fill="#e9b44c">
+                  <circle
+                    cx="243"
+                    cy="101"
+                    r="2.5"
+                  ></circle>
+                  <circle
+                    cx="425"
+                    cy="101"
+                    r="2.5"
+                  ></circle>
+                  <circle
+                    cx="334"
+                    cy="162"
+                    r="2.5"
+                  ></circle>
+                </g>
+              </svg>
+              <div class="rel">
+                <p class="hero-eyebrow">
+                  <span class="dot"></span>ACADEMIC OVERVIEW
+                </p>
+                <h2 class="hero-title">Welcome back, Olivia!</h2>
+                <p class="hero-text">
+                  Keep your courses moving and support your students as they
+                  learn.
+                </p>
+                <div class="actions">
+                  <a
+                    href="instructor-my-courses.html"
+                    class="btn btn-gold"
+                  >
+                    <i
+                      class="fa-solid fa-book-open"
+                      aria-hidden="true"
+                    ></i>
+                    View assigned courses</a
+                  >
+                </div>
+              </div>
+            </section>
+            <section
+              aria-label="Key metrics"
+              class="metrics five"
+            >
+              <article class="card metric">
+                <span class="icon-box t1">
+                  <i
+                    class="fa-solid fa-book-open"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <p class="metric-label">Assigned Courses</p>
+                <p class="metric-value">5</p>
+                <p class="muted">Teaching workspace</p>
+              </article>
+              <article class="card metric">
+                <span class="icon-box t2">
+                  <i
+                    class="fa-solid fa-users"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <p class="metric-label">Total Students</p>
+                <p class="metric-value">8</p>
+                <p class="muted">Across assigned courses</p>
+              </article>
+              <article class="card metric">
+                <span class="icon-box t3">
+                  <i
+                    class="fa-solid fa-clipboard-list"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <p class="metric-label">Pending Submissions</p>
+                <p class="metric-value">1</p>
+                <p class="muted">Awaiting review</p>
+              </article>
+              <article class="card metric">
+                <span class="icon-box t4">
+                  <i
+                    class="fa-solid fa-file-lines"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <p class="metric-label">Active Assignments</p>
+                <p class="metric-value">2</p>
+                <p class="muted">Open coursework</p>
+              </article>
+              <article class="card metric">
+                <span class="icon-box t5">
+                  <i
+                    class="fa-solid fa-calendar-days"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+                <p class="metric-label">Upcoming Exams</p>
+                <p class="metric-value">2</p>
+                <p class="muted">Scheduled or open</p>
+              </article>
+            </section>
+            <div class="grid two">
+              <section class="card pad">
+                <div class="spread wrap">
+                  <div>
+                    <h2 class="section-title">My courses overview</h2>
+                  </div>
+                  <a
+                    href="instructor-my-courses.html"
+                    class="btn btn-ghost"
+                  >
+                    View courses</a
+                  >
+                </div>
+                <button class="course-row">
+                  <span class="icon-box t1">
+                    <i
+                      class="fa-solid fa-book-open"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <span class="grow">
+                    <strong>Introduction to Data Science</strong>
+                    <span class="block mt">
+                      <div
+                        class="progress"
+                        role="progressbar"
+                        aria-valuenow="10"
+                        aria-label="Course completion"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                      >
+                        <div
+                          class="progress-fill c1"
+                          style="width: 10%"
+                        ></div></div></span
+                  ></span>
+                  <span>10%</span>
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="course-row">
+                  <span class="icon-box t2">
+                    <i
+                      class="fa-solid fa-book-open"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <span class="grow">
+                    <strong>UX Design Fundamentals</strong>
+                    <span class="block mt">
+                      <div
+                        class="progress"
+                        role="progressbar"
+                        aria-valuenow="0"
+                        aria-label="Course completion"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                      >
+                        <div
+                          class="progress-fill c1"
+                          style="width: 0%"
+                        ></div></div></span
+                  ></span>
+                  <span>0%</span>
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="course-row">
+                  <span class="icon-box t3">
+                    <i
+                      class="fa-solid fa-book-open"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <span class="grow">
+                    <strong>Web Development Essentials</strong>
+                    <span class="block mt">
+                      <div
+                        class="progress"
+                        role="progressbar"
+                        aria-valuenow="0"
+                        aria-label="Course completion"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                      >
+                        <div
+                          class="progress-fill c1"
+                          style="width: 0%"
+                        ></div></div></span
+                  ></span>
+                  <span>0%</span>
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="course-row">
+                  <span class="icon-box t4">
+                    <i
+                      class="fa-solid fa-book-open"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <span class="grow">
+                    <strong>Business Analytics</strong>
+                    <span class="block mt">
+                      <div
+                        class="progress"
+                        role="progressbar"
+                        aria-valuenow="0"
+                        aria-label="Course completion"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                      >
+                        <div
+                          class="progress-fill c1"
+                          style="width: 0%"
+                        ></div></div></span
+                  ></span>
+                  <span>0%</span>
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+              </section>
+              <section class="card pad">
+                <div class="spread wrap">
+                  <div>
+                    <h2 class="section-title">Upcoming deadlines</h2>
+                  </div>
+                </div>
+                <button class="deadline-row">
+                  <i
+                    class="fa-solid fa-calendar-days"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="grow">
+                    <strong>Exploratory Data Analysis</strong>
+                    <span class="muted">Dec 28, 2026</span></span
+                  >
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="deadline-row">
+                  <i
+                    class="fa-solid fa-calendar-days"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="grow">
+                    <strong>User Research Plan</strong>
+                    <span class="muted">Jan 1, 2027</span></span
+                  >
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="deadline-row">
+                  <i
+                    class="fa-solid fa-calendar-days"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="grow">
+                    <strong>Data Science Knowledge Check</strong>
+                    <span class="muted">Jan 5, 2027</span></span
+                  >
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+                <button class="deadline-row">
+                  <i
+                    class="fa-solid fa-calendar-days"
+                    aria-hidden="true"
+                  ></i>
+                  <span class="grow">
+                    <strong>UX Design Midterm</strong>
+                    <span class="muted">Jan 9, 2027</span></span
+                  >
+                  <i
+                    class="fa-solid fa-chevron-right"
+                    aria-hidden="true"
+                  ></i>
+                </button>
+              </section>
+              <section class="card pad">
+                <div class="spread wrap">
+                  <div>
+                    <h2 class="section-title">Recent submissions</h2>
+                  </div>
+                </div>
+                <div class="list-row between">
+                  <div>
+                    <strong>Exploratory Data Analysis</strong>
+                    <p class="muted">Mia Thompson · Dec 23, 2026</p>
+                  </div>
+                  <span class="badge warning">
+                    <span class="badge-dot"></span>Pending</span
+                  >
+                </div>
+                <div class="list-row between">
+                  <div>
+                    <strong>User Research Plan</strong>
+                    <p class="muted">Ethan Davis · Dec 22, 2026</p>
+                  </div>
+                  <span class="badge success">
+                    <span class="badge-dot"></span>Reviewed</span
+                  >
+                </div>
+                <div class="list-row between">
+                  <div>
+                    <strong>Data Visualization Reflection</strong>
+                    <p class="muted">Sophie Chen · Dec 18, 2026</p>
+                  </div>
+                  <span class="badge success">
+                    <span class="badge-dot"></span>Reviewed</span
+                  >
+                </div>
+              </section>
+              <section class="card pad">
+                <div class="spread wrap">
+                  <div>
+                    <h2 class="section-title">Recent announcements</h2>
+                  </div>
+                </div>
+                <div class="list-row col">
+                  <strong>Spring term enrollment is open</strong>
+                  <p class="muted">
+                    Explore available courses and review the upcoming academic
+                    schedule.
+                  </p>
+                </div>
+                <div class="list-row col">
+                  <strong>Review session this week</strong>
+                  <p class="muted">
+                    Bring your questions about the first two modules to the
+                    review session.
+                  </p>
+                </div>
+              </section>
+              <section class="card pad span-2">
+                <div class="spread wrap">
+                  <div>
+                    <h2 class="section-title">Student performance</h2>
+                    <p class="muted">
+                      Course completion across enrolled students
+                    </p>
+                  </div>
+                  <a
+                    href="instructor-students.html"
+                    class="btn btn-ghost"
+                  >
+                    View students</a
+                  >
+                </div>
+                <div class="stack mt">
+                  <div class="progress-row">
+                    <strong>Introduction to Data Science</strong>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-valuenow="10"
+                      aria-label="Course completion"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-fill c1"
+                        style="width: 10%"
+                      ></div>
+                    </div>
+                    <span class="strong">10%</span>
+                  </div>
+                  <div class="progress-row">
+                    <strong>UX Design Fundamentals</strong>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-valuenow="0"
+                      aria-label="Course completion"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-fill c1"
+                        style="width: 0%"
+                      ></div>
+                    </div>
+                    <span class="strong">0%</span>
+                  </div>
+                  <div class="progress-row">
+                    <strong>Web Development Essentials</strong>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-valuenow="0"
+                      aria-label="Course completion"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-fill c1"
+                        style="width: 0%"
+                      ></div>
+                    </div>
+                    <span class="strong">0%</span>
+                  </div>
+                  <div class="progress-row">
+                    <strong>Business Analytics</strong>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-valuenow="0"
+                      aria-label="Course completion"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-fill c1"
+                        style="width: 0%"
+                      ></div>
+                    </div>
+                    <span class="strong">0%</span>
+                  </div>
+                  <div class="progress-row">
+                    <strong>Visual Communication</strong>
+                    <div
+                      class="progress"
+                      role="progressbar"
+                      aria-valuenow="0"
+                      aria-label="Course completion"
+                      aria-valuemin="0"
+                      aria-valuemax="100"
+                    >
+                      <div
+                        class="progress-fill c1"
+                        style="width: 0%"
+                      ></div>
+                    </div>
+                    <span class="strong">0%</span>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  </body>
+</html>
