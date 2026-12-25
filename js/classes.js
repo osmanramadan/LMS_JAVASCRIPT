@@ -60,7 +60,8 @@ export class CourseCategory {
 
 export class Course {
 
-    constructor(id, name, desc, instructor_id, categoryId, stud_mx_num, stud_nums_now, updated_at, created_at, course_img = null, taIds = []) {
+    constructor(id, name, desc, instructor_id, categoryId, stud_mx_num, 
+        stud_nums_now, updated_at, created_at,start_date,end_date,course_img = null, taIds = []) {
         this.id = id;
         this.name = name;
         this.desc = desc;
@@ -72,6 +73,9 @@ export class Course {
         this.updated_at = updated_at;
         this.created_at = created_at;
         this.course_img = course_img;
+        this.start_date = start_date;
+        this.end_date = end_date;
+
     }
 
 
