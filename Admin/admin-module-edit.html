@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Announcements · Edit Module · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../style/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+      />
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">
+            <img
+              src="../assets/Logo.png"
+              class="brand-logo"
+              alt=""
+          /></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i class="fa-solid fa-xmark"></i
+            ></label>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="admin-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="admin-user-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-users"></i>
+                <span>User Management</span></a
+              >
+              <a
+                href="admin-course-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>Course Management</span></a
+              >
+              <a
+                href="admin-enrollments.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Enrollments</span></a
+              >
+              <a
+                href="admin-announcements.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span></a
+              >
+            </div>
+          </div>
+          <div class="nav-group">
+            <p class="nav-title">SYSTEM</p>
+            <div class="nav-list">
+              <a
+                href="admin-reports.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span></a
+              >
+              <a
+                href="admin-system-activity.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-wave-square"></i>
+                <span>System Activity</span></a
+              >
+              <a
+                href="admin-backup-restore.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-box-archive"></i>
+                <span>Backup &amp; Restore</span></a
+              >
+              <a
+                href="admin-settings.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i class="fa-solid fa-shield-halved"></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Administrator</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i class="fa-solid fa-right-left"></i>
+            </summary>
+            <div class="menu">
+              <a href="admin-dashboard.html">Administrator</a>
+              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../TA/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../Student/student-dashboard.html">Student</a>
+              <a href="../index.html">Go to sign in</a>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bars"></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav class="breadcrumb">
+              <button class="crumb-home">
+                <i class="fa-solid fa-table-cells-large"></i>
+                Workspace
+              </button>
+              <i class="fa-solid fa-chevron-right"></i>
+              <span class="truncate strong">Announcements</span>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="admin-announcements.html"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bell"></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span class="avatar t1">AM</span>
+                  <span class="profile-text">
+                    <strong class="block">Alex Morgan</strong>
+                    <span class="block small muted">Administrator</span></span
+                  >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="menu">
+                  <a href="../index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </header>
+        <main id="content" class="page"><form class="stack" data-demo-form><div class="stack"><a class="link" href="../Admin/admin-dashboard.html"><i class="fa-solid fa-arrow-left"></i> Back to Module</a><div class="page-head"><div><h1 class="page-title">Edit module</h1><p class="muted">Foundations of Data</p></div><div class="actions"></div></div><section class="card pad stack"><h2 class="section-title">Foundations of Data</h2><div class="detail-grid"><label class="label">Title<input class="input" name="title" value="Sample title" required type="text"></label><label class="label">Course<input class="input" name="course" value="Introduction to Data Science" required type="text"></label><label class="label">Description<input class="input" name="description" value="Build practical data skills through guided lessons and projects." required type="text"></label><label class="label">Order<input class="input" name="order" value="1" required type="number"></label></div><div class="actions"><a class="btn" href="../Admin/admin-dashboard.html">Cancel</a><button class="btn btn-primary" type="submit">Save changes</button></div></section></div></form></main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  <script src="../js/app.js"></script></body>
+</html>

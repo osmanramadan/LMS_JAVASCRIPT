@@ -869,3 +869,7 @@ summary::-webkit-details-marker {
     grid-column: span 2;
   }
 }
+/* Entity detail and edit pages */
+.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;padding:8px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}.entity-form{display:grid;gap:14px}.modal-dialog{width:min(560px,calc(100% - 28px));max-height:85vh;overflow:auto;border:0;border-radius:12px;padding:0;margin:auto;box-shadow:0 18px 48px #0003}.modal-dialog::backdrop{background:#172b3bcc}.modal-head,.modal-body,.modal-actions{padding:18px 20px}.modal-head,.modal-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}.modal-head{border-bottom:1px solid var(--line)}.modal-body{display:grid;gap:14px}.modal-actions{justify-content:flex-end;border-top:1px solid var(--line)}.icon-btn.close-dialog{border:1px solid var(--line)}
+/* Exam question editor */
+.exam-question-editor{margin-top:4px}.question-options{display:grid;gap:8px}.question-choice{display:flex;gap:8px;align-items:center}.question-choice .input{flex:1}.question-actions{display:flex;gap:6px;justify-content:flex-end}
