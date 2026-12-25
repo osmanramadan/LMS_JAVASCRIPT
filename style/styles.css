@@ -52,6 +52,10 @@ summary {
   -webkit-clip-path: inset(50%);
   clip-path: inset(50%);
 }
+.logo {
+  width: 100px;
+  height: 100px;
+}
 /* sidebar */
 .sidebar {
   position: fixed;
@@ -78,8 +82,8 @@ summary {
 .role-icon {
   display: grid;
   place-items: center;
-  width: 36px;
-  height: 36px;
+  width: 50px;
+  height: 50px;
   border-radius: 8px;
   background: var(--gold);
   color: var(--rail);
