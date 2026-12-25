@@ -107,7 +107,17 @@ export class Assignment {
 
 export class Exam {
 
-    constructor() {
+    constructor(id, title, course_id, duration, start_date,end_date, is_published=false) {
+
+        this.id=id;
+        this.title=title;
+        this.course_id=course_id;
+        this.duration=duration;
+        this.start_date=start_date;
+        this.end_date=end_date;
+        this.is_published=is_published;
+
+        this.questions=[];
 
     }
 }
@@ -115,7 +125,13 @@ export class Exam {
 
 
 export class Question {
-    constructor() {
+    constructor(id, text, type, options, correct_ans,marks) {
+        this.id=id;
+        this.text=text;
+        this.type=type;
+        this.options=options;
+        this.correct_ans=correct_ans;
+        this.marks=marks;
 
     }
 
