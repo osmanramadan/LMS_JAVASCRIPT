@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Course Content · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../style/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+      />
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">
+            <i class="fa-solid fa-graduation-cap"></i
+          ></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i class="fa-solid fa-xmark"></i
+            ></label>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="instructor-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="instructor-my-courses.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>My Courses</span></a
+              >
+              <a
+                href="instructor-course-content.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Course Content</span></a
+              >
+              <a
+                href="instructor-assignments.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Assignments</span></a
+              >
+              <a
+                href="instructor-exams.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Exams</span></a
+              >
+              <a
+                href="instructor-students.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-users"></i>
+                <span>Students</span></a
+              >
+              <a
+                href="instructor-grades.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Grades</span></a
+              >
+              <a
+                href="instructor-announcements.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span></a
+              >
+              <a
+                href="instructor-profile.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i class="fa-solid fa-shield-halved"></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Instructor</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i class="fa-solid fa-right-left"></i>
+            </summary>
+            <div class="menu">
+              <a href="../Admin/admin-dashboard.html">Administrator</a>
+              <a href="instructor-dashboard.html">Instructor</a>
+              <a href="../TA/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../Student/student-dashboard.html">Student</a>
+              <a href="../index.html">Go to sign in</a>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bars"></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav class="breadcrumb">
+              <button class="crumb-home">
+                <i class="fa-solid fa-table-cells-large"></i>
+                Workspace
+              </button>
+              <i class="fa-solid fa-chevron-right"></i>
+              <span class="truncate strong">Course Content</span>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="instructor-announcements.html"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bell"></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span class="avatar t1">OB</span>
+                  <span class="profile-text">
+                    <strong class="block">Olivia Bennett</strong>
+                    <span class="block small muted">Instructor</span></span
+                  >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="menu">
+                  <a href="instructor-profile.html">My profile</a>
+                  <a href="../index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </header>
+        <main
+          id="content"
+          class="page"
+        >
+          <div class="stack">
+            <div class="page-head">
+              <div>
+                <h1 class="page-title">Course Content</h1>
+                <p class="muted">10 records in this view.</p>
+              </div>
+              <div class="actions">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                >
+                  <i class="fa-solid fa-plus"></i>
+                  Create module
+                </button>
+              </div>
+            </div>
+            <div class="actions">
+              <input
+                placeholder="Search course content…"
+                class="input search-input"
+                value=""
+              />
+            </div>
+            <div class="card flush">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">
+                        <button class="sort">Name ↕</button>
+                      </th>
+                      <th scope="col">course</th>
+                      <th scope="col">order</th>
+                      <th class="right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody class="rows">
+                    <tr>
+                      <td>
+                        <span class="strong">Getting started</span>
+                      </td>
+                      <td>Introduction to Data Science</td>
+                      <td>1</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Putting it into practice</span>
+                      </td>
+                      <td>Introduction to Data Science</td>
+                      <td>2</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Getting started</span>
+                      </td>
+                      <td>UX Design Fundamentals</td>
+                      <td>1</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Putting it into practice</span>
+                      </td>
+                      <td>UX Design Fundamentals</td>
+                      <td>2</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Getting started</span>
+                      </td>
+                      <td>Web Development Essentials</td>
+                      <td>1</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Putting it into practice</span>
+                      </td>
+                      <td>Web Development Essentials</td>
+                      <td>2</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Getting started</span>
+                      </td>
+                      <td>Business Analytics</td>
+                      <td>1</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Putting it into practice</span>
+                      </td>
+                      <td>Business Analytics</td>
+                      <td>2</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="pager">
+                <span>Page 1 of 2</span>
+                <div class="actions">
+                  <button
+                    type="button"
+                    disabled=""
+                    class="btn"
+                  >
+                    Previous
+                  </button>
+                  <button
+                    type="button"
+                    class="btn"
+                  >
+                    Next
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  </body>
+</html>

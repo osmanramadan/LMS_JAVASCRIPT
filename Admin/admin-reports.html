@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Reports · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../style/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+      />
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">
+            <i class="fa-solid fa-graduation-cap"></i
+          ></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i class="fa-solid fa-xmark"></i
+            ></label>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="admin-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="admin-user-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-users"></i>
+                <span>User Management</span></a
+              >
+              <a
+                href="admin-course-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>Course Management</span></a
+              >
+              <a
+                href="admin-enrollments.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Enrollments</span></a
+              >
+              <a
+                href="admin-announcements.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span></a
+              >
+            </div>
+          </div>
+          <div class="nav-group">
+            <p class="nav-title">SYSTEM</p>
+            <div class="nav-list">
+              <a
+                href="admin-reports.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span></a
+              >
+              <a
+                href="admin-system-activity.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-wave-square"></i>
+                <span>System Activity</span></a
+              >
+              <a
+                href="admin-backup-restore.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-box-archive"></i>
+                <span>Backup &amp; Restore</span></a
+              >
+              <a
+                href="admin-settings.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i class="fa-solid fa-shield-halved"></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Administrator</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i class="fa-solid fa-right-left"></i>
+            </summary>
+            <div class="menu">
+              <a href="admin-dashboard.html">Administrator</a>
+              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../TA/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../Student/student-dashboard.html">Student</a>
+              <a href="../index.html">Go to sign in</a>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bars"></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav class="breadcrumb">
+              <button class="crumb-home">
+                <i class="fa-solid fa-table-cells-large"></i>
+                Workspace
+              </button>
+              <i class="fa-solid fa-chevron-right"></i>
+              <span class="truncate strong">Reports</span>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="admin-announcements.html"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bell"></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span class="avatar t1">AM</span>
+                  <span class="profile-text">
+                    <strong class="block">Alex Morgan</strong>
+                    <span class="block small muted">Administrator</span></span
+                  >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="menu">
+                  <a href="../index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </header>
+        <main
+          id="content"
+          class="page"
+        >
+          <div class="stack">
+            <div class="page-head">
+              <div>
+                <h1 class="page-title">Reports</h1>
+                <p class="muted">
+                  Review enrollment, course, and platform activity.
+                </p>
+              </div>
+              <div class="actions"></div>
+            </div>
+            <label class="field-inline"
+              >Report from
+              <input
+                class="input auto"
+                type="date"
+                value=""
+            /></label>
+            <div class="metrics">
+              <div class="card pad">
+                Users<strong class="big-number">12</strong>
+              </div>
+              <div class="card pad">
+                Courses<strong class="big-number">5</strong>
+              </div>
+              <div class="card pad">
+                Enrollments<strong class="big-number">14</strong>
+              </div>
+              <div class="card pad">
+                Published grades<strong class="big-number">1</strong>
+              </div>
+            </div>
+            <section class="card pad">
+              <div class="spread wrap">
+                <div>
+                  <h2 class="section-title">User &amp; enrollment growth</h2>
+                  <p class="muted">
+                    Track platform registrations and enrollments.
+                  </p>
+                </div>
+                <select class="input auto">
+                  <option value="6">Last 6 months</option>
+                  <option value="3">Last 3 months</option>
+                </select>
+              </div>
+              <div class="actions">
+                <button class="tab active">Users</button>
+                <button class="tab">Enrollments</button>
+              </div>
+              <svg
+                class="chart"
+                viewBox="0 0 633 210"
+                role="img"
+              >
+                <defs>
+                  <linearGradient
+                    id="_r_6_"
+                    x2="0"
+                    y2="1"
+                    gradientUnits="objectBoundingBox"
+                  >
+                    <stop
+                      stop-color="#8caccd"
+                      stop-opacity=".28"
+                    ></stop>
+                    <stop
+                      offset="1"
+                      stop-color="#8caccd"
+                      stop-opacity=".025"
+                    ></stop>
+                  </linearGradient>
+                </defs>
+                <g>
+                  <text
+                    x="35"
+                    y="30"
+                    text-anchor="end"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    12
+                  </text>
+                  <path
+                    d="M49 26H615"
+                    stroke="#e3eaf2"
+                    stroke-dasharray="4 4"
+                  ></path>
+                </g>
+                <g>
+                  <text
+                    x="35"
+                    y="67"
+                    text-anchor="end"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    9
+                  </text>
+                  <path
+                    d="M49 63H615"
+                    stroke="#e3eaf2"
+                    stroke-dasharray="4 4"
+                  ></path>
+                </g>
+                <g>
+                  <text
+                    x="35"
+                    y="104"
+                    text-anchor="end"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    6
+                  </text>
+                  <path
+                    d="M49 100H615"
+                    stroke="#e3eaf2"
+                    stroke-dasharray="4 4"
+                  ></path>
+                </g>
+                <g>
+                  <text
+                    x="35"
+                    y="141"
+                    text-anchor="end"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    3
+                  </text>
+                  <path
+                    d="M49 137H615"
+                    stroke="#e3eaf2"
+                    stroke-dasharray="4 4"
+                  ></path>
+                </g>
+                <g>
+                  <text
+                    x="35"
+                    y="178"
+                    text-anchor="end"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    0
+                  </text>
+                  <path
+                    d="M49 174H615"
+                    stroke="#e3eaf2"
+                    stroke-dasharray="0"
+                  ></path>
+                </g>
+                <path
+                  d="M 49,161.66666666666666 C 105.6,161.66666666666666 105.6,149.33333333333334 162.2,149.33333333333334 C 218.79999999999998,149.33333333333334 218.79999999999998,137 275.4,137 C 332,137 332,124.66666666666667 388.6,124.66666666666667 C 445.20000000000005,124.66666666666667 445.20000000000005,112.33333333333333 501.8,112.33333333333333 C 558.4,112.33333333333333 558.4,26 615,26 L615 174H49Z"
+                  fill="url(#_r_6_)"
+                ></path>
+                <path
+                  d="M 49,161.66666666666666 C 105.6,161.66666666666666 105.6,149.33333333333334 162.2,149.33333333333334 C 218.79999999999998,149.33333333333334 218.79999999999998,137 275.4,137 C 332,137 332,124.66666666666667 388.6,124.66666666666667 C 445.20000000000005,124.66666666666667 445.20000000000005,112.33333333333333 501.8,112.33333333333333 C 558.4,112.33333333333333 558.4,26 615,26"
+                  fill="none"
+                  stroke="#486581"
+                  stroke-width="2.8"
+                ></path>
+                <g>
+                  <circle
+                    cx="49"
+                    cy="161.66666666666666"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>1 users</title>
+                  </circle>
+                  <text
+                    x="49"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Jul
+                  </text>
+                </g>
+                <g>
+                  <circle
+                    cx="162.2"
+                    cy="149.33333333333334"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>2 users</title>
+                  </circle>
+                  <text
+                    x="162.2"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Aug
+                  </text>
+                </g>
+                <g>
+                  <circle
+                    cx="275.4"
+                    cy="137"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>3 users</title>
+                  </circle>
+                  <text
+                    x="275.4"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Sep
+                  </text>
+                </g>
+                <g>
+                  <circle
+                    cx="388.6"
+                    cy="124.66666666666667"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>4 users</title>
+                  </circle>
+                  <text
+                    x="388.6"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Oct
+                  </text>
+                </g>
+                <g>
+                  <circle
+                    cx="501.8"
+                    cy="112.33333333333333"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>5 users</title>
+                  </circle>
+                  <text
+                    x="501.8"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Nov
+                  </text>
+                </g>
+                <g>
+                  <circle
+                    cx="615"
+                    cy="26"
+                    r="4"
+                    fill="white"
+                    stroke="#486581"
+                    stroke-width="2"
+                  >
+                    <title>12 users</title>
+                  </circle>
+                  <text
+                    x="615"
+                    y="200"
+                    text-anchor="middle"
+                    fill="#64748b"
+                    font-size="13"
+                  >
+                    Dec
+                  </text>
+                </g>
+              </svg>
+            </section>
+            <section class="card pad stack">
+              <div class="spread wrap">
+                <div>
+                  <h2 class="section-title">Course progress</h2>
+                </div>
+              </div>
+              <div class="half-row">
+                <span>Introduction to Data Science</span>
+                <div
+                  class="progress"
+                  role="progressbar"
+                >
+                  <div
+                    class="progress-fill c1"
+                    style="width: 10%"
+                  ></div>
+                </div>
+              </div>
+              <div class="half-row">
+                <span>UX Design Fundamentals</span>
+                <div
+                  class="progress"
+                  role="progressbar"
+                >
+                  <div
+                    class="progress-fill c1"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+              <div class="half-row">
+                <span>Web Development Essentials</span>
+                <div
+                  class="progress"
+                  role="progressbar"
+                >
+                  <div
+                    class="progress-fill c1"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+              <div class="half-row">
+                <span>Business Analytics</span>
+                <div
+                  class="progress"
+                  role="progressbar"
+                >
+                  <div
+                    class="progress-fill c1"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+              <div class="half-row">
+                <span>Visual Communication</span>
+                <div
+                  class="progress"
+                  role="progressbar"
+                >
+                  <div
+                    class="progress-fill c1"
+                    style="width: 0%"
+                  ></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  </body>
+</html>

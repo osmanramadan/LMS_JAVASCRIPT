@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Assignments · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../style/styles.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+      />
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">
+            <i class="fa-solid fa-graduation-cap"></i
+          ></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i class="fa-solid fa-xmark"></i
+            ></label>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="student-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="student-explore-courses.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Explore Courses</span></a
+              >
+              <a
+                href="student-my-courses.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>My Courses</span></a
+              >
+              <a
+                href="student-assignments.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Assignments</span></a
+              >
+              <a
+                href="student-exams.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Exams</span></a
+              >
+              <a
+                href="student-my-grades.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My Grades</span></a
+              >
+              <a
+                href="student-my-progress.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-wave-square"></i>
+                <span>My Progress</span></a
+              >
+              <a
+                href="student-certificates.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-medal"></i>
+                <span>Certificates</span></a
+              >
+              <a
+                href="student-notifications.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-bell"></i>
+                <span>Notifications</span></a
+              >
+              <a
+                href="student-profile.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-user"></i>
+                <span>Profile</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i class="fa-solid fa-shield-halved"></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Student</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i class="fa-solid fa-right-left"></i>
+            </summary>
+            <div class="menu">
+              <a href="../Admin/admin-dashboard.html">Administrator</a>
+              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../TA/ta-dashboard.html">Teaching Assistant</a>
+              <a href="student-dashboard.html">Student</a>
+              <a href="../index.html">Go to sign in</a>
+            </div>
+          </details>
+        </div>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bars"></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav class="breadcrumb">
+              <button class="crumb-home">
+                <i class="fa-solid fa-table-cells-large"></i>
+                Workspace
+              </button>
+              <i class="fa-solid fa-chevron-right"></i>
+              <span class="truncate strong">Assignments</span>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="student-notifications.html"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bell"></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span class="avatar t1">SC</span>
+                  <span class="profile-text">
+                    <strong class="block">Sophie Chen</strong>
+                    <span class="block small muted">Student</span></span
+                  >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="menu">
+                  <a href="student-profile.html">My profile</a>
+                  <a href="../index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </header>
+        <main
+          id="content"
+          class="page"
+        >
+          <div class="stack">
+            <div class="page-head">
+              <div>
+                <h1 class="page-title">Assignments</h1>
+                <p class="muted">3 records in this view.</p>
+              </div>
+              <div class="actions"></div>
+            </div>
+            <div class="actions">
+              <input
+                placeholder="Search assignments…"
+                class="input search-input"
+                value=""
+              />
+            </div>
+            <div class="card flush">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">
+                        <button class="sort">Name ↕</button>
+                      </th>
+                      <th scope="col">course</th>
+                      <th scope="col">Due date</th>
+                      <th scope="col">Max points</th>
+                      <th class="right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody class="rows">
+                    <tr>
+                      <td>
+                        <span class="strong">Exploratory Data Analysis</span>
+                      </td>
+                      <td>Introduction to Data Science</td>
+                      <td>Dec 28, 2026</td>
+                      <td>100</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">User Research Plan</span>
+                      </td>
+                      <td>UX Design Fundamentals</td>
+                      <td>Jan 1, 2027</td>
+                      <td>50</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong"
+                          >Data Visualization Reflection</span
+                        >
+                      </td>
+                      <td>Introduction to Data Science</td>
+                      <td>Dec 19, 2026</td>
+                      <td>100</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  </body>
+</html>
