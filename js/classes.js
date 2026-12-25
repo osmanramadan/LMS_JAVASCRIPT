@@ -83,7 +83,34 @@ export class Course {
     this.end_date = end_date;
   }
 
+<<<<<<< HEAD
   // ToDo : add your task's methods here
+=======
+    constructor(id, name, desc, instructor_id, categoryId, stud_mx_num, 
+        stud_nums_now, updated_at, created_at,start_date,end_date,status,course_img = null, taIds = []) {
+        this.id = id;
+        this.name = name;
+        this.desc = desc;
+        this.instructor_id = instructor_id;
+        this.categoryId = categoryId;
+        this.taIds = taIds;   // referes to array of teaching assistant ids  (optional)
+        this.stud_mx_num = stud_mx_num;
+        this.stud_nums_now = stud_nums_now;
+        this.updated_at = updated_at;
+        this.created_at = created_at;
+        this.course_img = course_img;
+        this.start_date = start_date;
+        this.end_date = end_date;
+        this.status = status;
+
+    }
+
+
+
+    // ToDo : add your task's methods here  
+
+
+>>>>>>> 4c0cfcdc9cc129b715c9699f7ed0228ae33337b8
 }
 
 // these classes is Amr responsibility  ( Instructor Section )

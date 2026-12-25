@@ -139,7 +139,8 @@ export const seedData = {
       "created_at": "2026-12-25T15:20:00.000Z",
       "course_img": "https://placehold.co/600x400?text=FullStack+JS",
       "start_date": "2027-01-10",
-      "end_date": "2027-04-10"
+      "end_date": "2027-04-10",
+      "status":"drafted"
     },
     {
       "id": 102,
@@ -154,7 +155,8 @@ export const seedData = {
       "created_at": "2026-12-25T15:20:00.000Z",
       "course_img": "https://placehold.co/600x400?text=Figma+UI+UX",
       "start_date": "2027-02-01",
-      "end_date": "2027-03-15"
+      "end_date": "2027-03-15",
+      "status":"drafted" 
     },
     {
       "id": 103,
@@ -169,7 +171,8 @@ export const seedData = {
       "created_at": "2026-12-25T15:20:00.000Z",
       "course_img": null,
       "start_date": "2027-03-01",
-      "end_date": "2027-05-01"
+      "end_date": "2027-05-01",
+       "status":"published" 
     }
   ]
 }
