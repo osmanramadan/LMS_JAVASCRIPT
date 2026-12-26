@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Web Development",
+    "desc": "Frontend, backend, and full-stack web engineering courses.",
+    "updated_at": "2026-12-25T15:20:00.000Z",
+    "created_at": "2026-12-25T15:20:00.000Z",
+    "cat_img": "https://placehold.co/600x400?text=Web+Dev"
+  },
+  {
+    "id": 2,
+    "name": "UI/UX Design",
+    "desc": "User interface design, wireframing, prototyping, and research.",
+    "updated_at": "2026-12-25T15:20:00.000Z",
+    "created_at": "2026-12-25T15:20:00.000Z",
+    "cat_img": "https://placehold.co/600x400?text=UI+UX"
+  },
+  {
+    "id": 3,
+    "name": "Data Science",
+    "desc": "Python, SQL, data analysis, and machine learning fundamentals.",
+    "updated_at": "2026-12-25T15:20:00.000Z",
+    "created_at": "2026-12-25T15:20:00.000Z",
+    "cat_img": null
+  }
+]
