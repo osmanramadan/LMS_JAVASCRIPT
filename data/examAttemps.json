@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "student_id": 10,
+    "exam_id": 601,
+    "answers": [
+      {
+        "question_id": 701,
+        "answer": "B"
+      },
+      {
+        "question_id": 702,
+        "answer": true
+      }
+    ],
+    "started_at": "2027-01-05T10:00:00.000Z",
+    "submitted_at": "2027-01-05T10:30:00.000Z",
+    "status": "graded",
+    "grade": 85,
+    "is_published": true
+  },
+  {
+    "id": 2,
+    "student_id": 11,
+    "exam_id": 601,
+    "answers": [
+      {
+        "question_id": 701,
+        "answer": "A"
+      }
+    ],
+    "started_at": "2027-01-05T11:00:00.000Z",
+    "submitted_at": null,
+    "status": "in_progress",
+    "grade": null,
+    "is_published": false
+  }
+]
