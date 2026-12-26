@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "student_id": 6,
+    "course_id": 103,
+    "certificate_code": "LMS-2027-0001",
+    "issued_at": "2027-05-02T10:00:00.000Z"
+  }
+]

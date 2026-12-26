@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "student_id": 10,
+    "title": "New Assignment",
+    "message": "A new JavaScript assignment has been published.",
+    "type": "assignment",
+    "related_id": 501,
+    "is_read": false,
+    "created_at": "2026-12-26T12:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "student_id": 10,
+    "title": "Grade Published",
+    "message": "Your exam result is now available.",
+    "type": "grade",
+    "related_id": 601,
+    "is_read": true,
+    "created_at": "2027-01-05T13:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "student_id": 11,
+    "title": "Upcoming Deadline",
+    "message": "Your assignment deadline is approaching.",
+    "type": "deadline",
+    "related_id": 501,
+    "is_read": false,
+    "created_at": "2026-12-27T09:00:00.000Z"
+  }
+]

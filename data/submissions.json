@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "student_id": 10,
+    "assignment_id": 501,
+    "answer_text": "JavaScript is a programming language used to build interactive web applications.",
+    "submission_url": "",
+    "submitted_at": "2026-12-27T14:00:00.000Z",
+    "status": "graded",
+    "grade": 18,
+    "feedback": "Good explanation. Add more examples.",
+    "evaluated_at": "2026-12-28T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "student_id": 11,
+    "assignment_id": 501,
+    "answer_text": "",
+    "submission_url": "https://github.com/student/project",
+    "submitted_at": "2026-12-27T15:00:00.000Z",
+    "status": "submitted",
+    "grade": null,
+    "feedback": "",
+    "evaluated_at": null
+  }
+]
