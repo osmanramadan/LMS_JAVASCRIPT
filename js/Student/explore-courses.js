@@ -69,7 +69,7 @@ const displayCourses = (courseList) => {
                 ${instructor ? `${instructor.firstname} ${instructor.lastname}` : ""}
               </p>
       
-              <a href="student-course-details.html?id=${course.id}" class="btn">
+              <a href="student-course-view.html?id=${course.id}" class="btn">
                 View Course
               </a>
             </div>
