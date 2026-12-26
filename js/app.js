@@ -21,7 +21,26 @@
     "submission",
     "result",
   ];
-  const route = (entity, mode) => role + "-" + entity + "-" + mode + ".html";
+  const taViewPaths = {
+    course: "Courses/View-Courses/ta-course-view.html",
+    module: "Courses/View-Courses/Modules/ta-module-view.html",
+    lesson: "Courses/View-Courses/Lessons/ta-lesson-view.html",
+    resource: "Courses/View-Courses/Resources/ta-resource-view.html",
+    exam: "Courses/View-Courses/Exams/ta-exam-view.html",
+    question: "Courses/View-Courses/Exams/Questions/ta-question-view.html",
+    result: "Courses/View-Courses/Exams/Results/ta-result-view.html",
+    announcement: "Announcements/View-Announcements/ta-announcement-view.html",
+    enrollment: "Students/View-Enrollments/ta-enrollment-view.html",
+    assignment: "Submissions/View-Assignments/ta-assignment-view.html",
+    submission: "Submissions/View-Submissions/ta-submission-view.html",
+  };
+  const route = (entity, mode) => {
+    if (role === "ta" && mode === "view" && taViewPaths[entity]) {
+      const idx = location.pathname.toLowerCase().lastIndexOf("/ta/");
+      return location.pathname.slice(0, idx + 4) + taViewPaths[entity];
+    }
+    return role + "-" + entity + "-" + mode + ".html";
+  };
   document.querySelectorAll("form[data-demo-form]").forEach((form) =>
     form.addEventListener("submit", (e) => {
       if (!form.reportValidity()) return;
