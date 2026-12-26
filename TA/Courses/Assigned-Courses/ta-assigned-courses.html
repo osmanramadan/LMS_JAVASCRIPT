@@ -124,7 +124,7 @@
           <div class="page-head">
             <div>
               <h1 class="page-title">Assigned Courses</h1>
-              <p class="muted">2 records in this view.</p>
+              <p class="muted" id="course-count">Loading Courses...</p>
             </div>
             <div class="actions"></div>
           </div>
@@ -144,53 +144,7 @@
             <label class="field-inline">From
               <input class="input auto" type="date" value="" /></label>
           </div>
-          <div class="course-grid">
-            <article class="card flush">
-              <div class="course-cover t1">
-                <i class="fa-solid fa-book-open"></i>
-              </div>
-              <div class="course-body">
-                <div class="actions">
-                  <span class="badge info">
-                    <span class="badge-dot"></span>Data Science</span>
-                </div>
-                <h2 class="course-title">Introduction to Data Science</h2>
-                <p class="muted">
-                  Build a foundation in data analysis, visualization, and
-                  evidence-based decision making through practical projects.
-                </p>
-                <p class="strong">Olivia Bennett</p>
-                <div class="progress" role="progressbar">
-                  <div class="progress-fill c1" style="width: 10%"></div>
-                </div>
-                <button type="button" class="btn">
-                  View course
-                </button>
-              </div>
-            </article>
-            <article class="card flush">
-              <div class="course-cover t2">
-                <i class="fa-solid fa-book-open"></i>
-              </div>
-              <div class="course-body">
-                <div class="actions">
-                  <span class="badge info">
-                    <span class="badge-dot"></span>Design</span>
-                </div>
-                <h2 class="course-title">UX Design Fundamentals</h2>
-                <p class="muted">
-                  Learn user research, interaction design, and how to turn
-                  ideas into accessible product prototypes.
-                </p>
-                <p class="strong">Olivia Bennett</p>
-                <div class="progress" role="progressbar">
-                  <div class="progress-fill c1" style="width: 0%"></div>
-                </div>
-                <button type="button" class="btn">
-                  View course
-                </button>
-              </div>
-            </article>
+          <div class="course-grid" id="course-list">
           </div>
         </div>
       </main>
