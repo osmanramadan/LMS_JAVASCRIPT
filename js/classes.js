@@ -32,7 +32,7 @@ export class User {
     this.updated_at = updated_at;
     this.profile_img = profile_img;
 
-    if (!["Student", "TA", "Instructor", "Admin"].includes(role)) {
+    if (!["student", "ta", "instructor", "admin"].includes(role)) {
       console.log(`role should be in ["Student","TA","Instructor","Admin"]`);
       return;
     }
