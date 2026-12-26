@@ -5,15 +5,18 @@
     "desc": "Learn modern ES6+, Node.js, Express, and relational databases from scratch.",
     "instructor_id": 2,
     "categoryId": 1,
-    "taIds": [4, 5],
+    "taIds": [
+      4,
+      5
+    ],
     "stud_mx_num": 40,
-    "stud_nums_now": 28,
+    "stud_nums_now": 0,
     "updated_at": "2026-12-25T15:20:00.000Z",
     "created_at": "2026-12-25T15:20:00.000Z",
     "course_img": "https://placehold.co/600x400?text=FullStack+JS",
     "start_date": "2027-01-10",
     "end_date": "2027-04-10",
-    "status": "drafted"
+    "status": "draft"
   },
   {
     "id": 102,
@@ -21,15 +24,17 @@
     "desc": "Design responsive interfaces, build design systems, and run usability tests.",
     "instructor_id": 3,
     "categoryId": 2,
-    "taIds": [5],
+    "taIds": [
+      5
+    ],
     "stud_mx_num": 30,
-    "stud_nums_now": 22,
+    "stud_nums_now": 0,
     "updated_at": "2026-12-25T15:20:00.000Z",
     "created_at": "2026-12-25T15:20:00.000Z",
     "course_img": "https://placehold.co/600x400?text=Figma+UI+UX",
     "start_date": "2027-02-01",
     "end_date": "2027-03-15",
-    "status": "drafted"
+    "status": "draft"
   },
   {
     "id": 103,
@@ -39,7 +44,7 @@
     "categoryId": 3,
     "taIds": [],
     "stud_mx_num": 50,
-    "stud_nums_now": 15,
+    "stud_nums_now": 2,
     "updated_at": "2026-12-25T15:20:00.000Z",
     "created_at": "2026-12-25T15:20:00.000Z",
     "course_img": null,

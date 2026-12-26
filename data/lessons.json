@@ -1,0 +1,22 @@
+[
+  {
+    "id": 301,
+    "course_id": 103,
+    "module_id": 201,
+    "title": "Cleaning Data",
+    "description": "Inspect and clean a dataset.",
+    "content": "Check missing values and data types before analysis.",
+    "resource_url": null,
+    "order": 1
+  },
+  {
+    "id": 302,
+    "course_id": 103,
+    "module_id": 201,
+    "title": "Visualizing Data",
+    "description": "Explore patterns using charts.",
+    "content": "Choose a chart that fits the variables and explain the pattern.",
+    "resource_url": null,
+    "order": 2
+  }
+]

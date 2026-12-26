@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "student_id": 10,
+    "student_id": 7,
     "exam_id": 601,
     "answers": [
       {
@@ -11,17 +11,21 @@
       {
         "question_id": 702,
         "answer": true
+      },
+      {
+        "question_id": 703,
+        "answer": "isna"
       }
     ],
-    "started_at": "2027-01-05T10:00:00.000Z",
-    "submitted_at": "2027-01-05T10:30:00.000Z",
+    "started_at": "2027-04-25T10:00:00.000Z",
+    "submitted_at": "2027-04-25T10:30:00.000Z",
     "status": "graded",
-    "grade": 85,
+    "grade": 100,
     "is_published": true
   },
   {
     "id": 2,
-    "student_id": 11,
+    "student_id": 6,
     "exam_id": 601,
     "answers": [
       {
@@ -29,7 +33,7 @@
         "answer": "A"
       }
     ],
-    "started_at": "2027-01-05T11:00:00.000Z",
+    "started_at": "2027-04-25T11:00:00.000Z",
     "submitted_at": null,
     "status": "in_progress",
     "grade": null,
