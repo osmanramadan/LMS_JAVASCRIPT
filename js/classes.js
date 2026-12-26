@@ -4,7 +4,6 @@
 // 3) contact the other member of team to explain this update may affect on its code or not  !
 
 export class User {
-  //   role (student | TA | instructor | admin)
   constructor(
     id,
     firstname,
@@ -37,8 +36,6 @@ export class User {
       return;
     }
   }
-
-  // ToDo : add your task's methods here
 }
 
 export class CourseCategory {
@@ -84,7 +81,16 @@ export class Course {
     this.end_date = end_date;
     this.status = status;
   }
-  // ToDo : add your task's methods here
+}
+
+export class Enrollment {
+  constructor(id, student_id, course_id, enrolled_at, status = "active") {
+    this.id = id;
+    this.student_id = student_id;
+    this.course_id = course_id;
+    this.enrolled_at = enrolled_at;
+    this.status = status;
+  }
 }
 
 // these classes is Amr responsibility  ( Instructor Section )
@@ -101,6 +107,112 @@ export class Exam {
   constructor() {}
 }
 
+export class ExamAttempt {
+  constructor(
+    id,
+    student_id,
+    exam_id,
+    answers = [],
+    started_at = null,
+    submitted_at = null,
+    status = "in_progress",
+    grade = null,
+    is_published = false,
+  ) {
+    this.id = id;
+    this.student_id = student_id;
+    this.exam_id = exam_id;
+    this.answers = answers;
+    this.started_at = started_at;
+    this.submitted_at = submitted_at;
+    this.status = status;
+    this.grade = grade;
+    this.is_published = is_published;
+  }
+}
+
 export class Question {
   constructor() {}
+}
+
+export class Certificate {
+  constructor(
+    id,
+    student_id,
+    course_id,
+    certificate_id,
+    issued_at = new Date().toISOString(),
+  ) {
+    this.id = id;
+    this.student_id = student_id;
+    this.course_id = course_id;
+    this.certificate_id = certificate_id;
+    this.issued_at = issued_at;
+  }
+}
+
+export class LessonProgress {
+  constructor(
+    id,
+    student_id,
+    course_id,
+    lesson_id,
+    is_completed = false,
+    completed_at = null,
+  ) {
+    this.id = id;
+    this.student_id = student_id;
+    this.course_id = course_id;
+    this.lesson_id = lesson_id;
+    this.is_completed = is_completed;
+    this.completed_at = completed_at;
+  }
+}
+
+export class Submission {
+  constructor(
+    id,
+    student_id,
+    assignment_id,
+    answer_text = "",
+    submission_url = "",
+    submitted_at = null,
+    status = "draft",
+    grade = null,
+    feedback = "",
+    evaluated_at = null,
+  ) {
+    this.id = id;
+    this.student_id = student_id;
+    this.assignment_id = assignment_id;
+    this.answer_text = answer_text;
+    this.submission_url = submission_url;
+    this.submitted_at = submitted_at;
+    this.status = status;
+    this.grade = grade;
+    this.feedback = feedback;
+    this.evaluated_at = evaluated_at;
+  }
+}
+
+export class Notification {
+  constructor(
+    id,
+    student_id,
+    title,
+    message,
+    type,
+    related_id = null,
+    is_read = false,
+    created_at = new Date().toISOString(),
+  ) {
+    this.id = id;
+    this.student_id = student_id;
+    this.title = title;
+    this.message = message;
+    this.type = type;
+    this.related_id = related_id;
+    this.is_read = is_read;
+    this.created_at = created_at;
+  }
 }
