@@ -6,14 +6,14 @@
       name="viewport"
       content="width=device-width, initial-scale=1"
     />
-    <title>Students · LMS</title>
+    <title>Announcements · LMS</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
     <link
       rel="stylesheet"
-      href="../style/styles.css"
+      href="../../style/styles.css"
     />
   </head>
   <body>
@@ -27,7 +27,7 @@
         <div class="brand">
           <span class="brand-logo">
             <img
-              src="../assets/Logo.png"
+              src="../../assets/Logo.png"
               class="brand-logo"
               alt=""
           /></span>
@@ -49,35 +49,35 @@
             <p class="nav-title">WORKSPACE</p>
             <div class="nav-list">
               <a
-                href="ta-dashboard.html"
+                href="../Dashboard/ta-dashboard.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-table-cells-large"></i>
                 <span>Dashboard</span></a
               >
               <a
-                href="ta-assigned-courses.html"
+                href="../Courses/Assigned-Courses/ta-assigned-courses.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-book-open"></i>
                 <span>Assigned Courses</span></a
               >
               <a
-                href="ta-students.html"
-                class="nav-link active"
+                href="../Students/ta-students.html"
+                class="nav-link"
               >
                 <i class="fa-solid fa-users"></i>
                 <span>Students</span></a
               >
               <a
-                href="ta-submissions.html"
+                href="../Submissions/ta-submissions.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-clipboard-list"></i>
                 <span>Submissions</span></a
               >
               <a
-                href="ta-feedback.html"
+                href="../Feedback/ta-feedback.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-bullhorn"></i>
@@ -85,13 +85,13 @@
               >
               <a
                 href="ta-announcements.html"
-                class="nav-link"
+                class="nav-link active"
               >
                 <i class="fa-solid fa-bullhorn"></i>
                 <span>Announcements</span></a
               >
               <a
-                href="ta-profile.html"
+                href="../ta-profile.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-user"></i>
@@ -113,11 +113,11 @@
               <i class="fa-solid fa-right-left"></i>
             </summary>
             <div class="menu">
-              <a href="../Admin/admin-dashboard.html">Administrator</a>
-              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-              <a href="ta-dashboard.html">Teaching Assistant</a>
-              <a href="../Student/student-dashboard.html">Student</a>
-              <a href="../index.html">Go to sign in</a>
+              <a href="../../Admin/admin-dashboard.html">Administrator</a>
+              <a href="../../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../Dashboard/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../../Student/student-dashboard.html">Student</a>
+              <a href="../../index.html">Go to sign in</a>
             </div>
           </details>
         </div>
@@ -140,7 +140,7 @@
                 Workspace
               </button>
               <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Students</span>
+              <span class="truncate strong">Announcements</span>
             </nav>
           </div>
           <div class="topbar-right">
@@ -175,8 +175,8 @@
                   <i class="fa-solid fa-chevron-down"></i>
                 </summary>
                 <div class="menu">
-                  <a href="ta-profile.html">My profile</a>
-                  <a href="../index.html">Sign out</a>
+                  <a href="../ta-profile.html">My profile</a>
+                  <a href="../../index.html">Sign out</a>
                 </div>
               </details>
             </div>
@@ -189,20 +189,28 @@
           <div class="stack">
             <div class="page-head">
               <div>
-                <h1 class="page-title">Students</h1>
-                <p class="muted">6 records in this view.</p>
+                <h1 class="page-title">Announcements</h1>
+                <p class="muted">2 records in this view.</p>
               </div>
               <div class="actions"></div>
             </div>
             <div class="actions">
               <input
-                placeholder="Search students…"
+                placeholder="Search announcements…"
                 class="input search-input"
                 value=""
               />
               <select class="input auto">
+                <option value="">All audiences</option>
+                <option>Everyone</option>
+                <option>Administrator</option>
+                <option>Instructor</option>
+                <option>Teaching Assistant</option>
+                <option>Student</option>
+              </select>
+              <select class="input auto">
                 <option value="">All statuses</option>
-                <option>Active</option>
+                <option>Published</option>
               </select>
               <label class="field-inline"
                 >From
@@ -220,53 +228,26 @@
                       <th scope="col">
                         <button class="sort">Name ↕</button>
                       </th>
-                      <th scope="col">email</th>
-                      <th scope="col">role</th>
-                      <th scope="col">status</th>
+                      <th scope="col">audience</th>
                       <th scope="col">Date</th>
+                      <th scope="col">status</th>
                       <th class="right">Actions</th>
                     </tr>
                   </thead>
                   <tbody class="rows">
                     <tr>
                       <td>
-                        <span class="person">
-                          <span class="avatar small t1">SC</span>Sophie
-                          Chen</span
+                        <span class="strong"
+                          >Spring term enrollment is open</span
                         >
                       </td>
-                      <td>sophie.chen@lms.demo</td>
-                      <td>Student</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
-                        >
-                      </td>
-                      <td>Oct 31, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="person">
-                          <span class="avatar small t1">MT</span>Mia
-                          Thompson</span
-                        >
-                      </td>
-                      <td>mia.thompson@lms.demo</td>
-                      <td>Student</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
-                        >
-                      </td>
+                      <td>Everyone</td>
                       <td>Dec 24, 2026</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Published</span
+                        >
+                      </td>
                       <td class="right">
                         <button
                           type="button"
@@ -278,91 +259,15 @@
                     </tr>
                     <tr>
                       <td>
-                        <span class="person">
-                          <span class="avatar small t1">ED</span>Ethan
-                          Davis</span
-                        >
+                        <span class="strong">Review session this week</span>
                       </td>
-                      <td>ethan.davis@lms.demo</td>
-                      <td>Student</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
-                        >
-                      </td>
+                      <td>Everyone</td>
                       <td>Dec 23, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="person">
-                          <span class="avatar small t1">IL</span>Isabella
-                          Lee</span
-                        >
-                      </td>
-                      <td>isabella.lee@lms.demo</td>
-                      <td>Student</td>
                       <td>
                         <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
+                          <span class="badge-dot"></span>Published</span
                         >
                       </td>
-                      <td>Dec 22, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="person">
-                          <span class="avatar small t1">NW</span>Noah
-                          Williams</span
-                        >
-                      </td>
-                      <td>noah.williams@lms.demo</td>
-                      <td>Student</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
-                        >
-                      </td>
-                      <td>Dec 21, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="person">
-                          <span class="avatar small t1">EM</span>Emma
-                          Martinez</span
-                        >
-                      </td>
-                      <td>emma.martinez@lms.demo</td>
-                      <td>Student</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Active</span
-                        >
-                      </td>
-                      <td>Dec 19, 2026</td>
                       <td class="right">
                         <button
                           type="button"
@@ -384,5 +289,5 @@
         class="sr-only"
       ></div>
     </div>
-  <script src="../js/app.js"></script></body>
+  <script src="../../js/app.js"></script></body>
 </html>

@@ -6,14 +6,14 @@
       name="viewport"
       content="width=device-width, initial-scale=1"
     />
-    <title>Submissions · LMS</title>
+    <title>Students · LMS</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
     <link
       rel="stylesheet"
-      href="../style/styles.css"
+      href="../../style/styles.css"
     />
   </head>
   <body>
@@ -27,7 +27,7 @@
         <div class="brand">
           <span class="brand-logo">
             <img
-              src="../assets/Logo.png"
+              src="../../assets/Logo.png"
               class="brand-logo"
               alt=""
           /></span>
@@ -49,14 +49,14 @@
             <p class="nav-title">WORKSPACE</p>
             <div class="nav-list">
               <a
-                href="ta-dashboard.html"
+                href="../Dashboard/ta-dashboard.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-table-cells-large"></i>
                 <span>Dashboard</span></a
               >
               <a
-                href="ta-assigned-courses.html"
+                href="../Courses/Assigned-Courses/ta-assigned-courses.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-book-open"></i>
@@ -64,34 +64,34 @@
               >
               <a
                 href="ta-students.html"
-                class="nav-link"
+                class="nav-link active"
               >
                 <i class="fa-solid fa-users"></i>
                 <span>Students</span></a
               >
               <a
-                href="ta-submissions.html"
-                class="nav-link active"
+                href="../Submissions/ta-submissions.html"
+                class="nav-link"
               >
                 <i class="fa-solid fa-clipboard-list"></i>
                 <span>Submissions</span></a
               >
               <a
-                href="ta-feedback.html"
+                href="../Feedback/ta-feedback.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-bullhorn"></i>
                 <span>Feedback</span></a
               >
               <a
-                href="ta-announcements.html"
+                href="../Announcements/ta-announcements.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-bullhorn"></i>
                 <span>Announcements</span></a
               >
               <a
-                href="ta-profile.html"
+                href="../ta-profile.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-user"></i>
@@ -113,11 +113,11 @@
               <i class="fa-solid fa-right-left"></i>
             </summary>
             <div class="menu">
-              <a href="../Admin/admin-dashboard.html">Administrator</a>
-              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-              <a href="ta-dashboard.html">Teaching Assistant</a>
-              <a href="../Student/student-dashboard.html">Student</a>
-              <a href="../index.html">Go to sign in</a>
+              <a href="../../Admin/admin-dashboard.html">Administrator</a>
+              <a href="../../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../Dashboard/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../../Student/student-dashboard.html">Student</a>
+              <a href="../../index.html">Go to sign in</a>
             </div>
           </details>
         </div>
@@ -140,7 +140,7 @@
                 Workspace
               </button>
               <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Submissions</span>
+              <span class="truncate strong">Students</span>
             </nav>
           </div>
           <div class="topbar-right">
@@ -154,7 +154,7 @@
             </div>
             <div class="rel">
               <a
-                href="ta-announcements.html"
+                href="../Announcements/ta-announcements.html"
                 class="icon-btn"
               >
                 <i class="fa-solid fa-bell"></i
@@ -175,8 +175,8 @@
                   <i class="fa-solid fa-chevron-down"></i>
                 </summary>
                 <div class="menu">
-                  <a href="ta-profile.html">My profile</a>
-                  <a href="../index.html">Sign out</a>
+                  <a href="../ta-profile.html">My profile</a>
+                  <a href="../../index.html">Sign out</a>
                 </div>
               </details>
             </div>
@@ -189,21 +189,20 @@
           <div class="stack">
             <div class="page-head">
               <div>
-                <h1 class="page-title">Submissions</h1>
-                <p class="muted">3 records in this view.</p>
+                <h1 class="page-title">Students</h1>
+                <p class="muted">6 records in this view.</p>
               </div>
               <div class="actions"></div>
             </div>
             <div class="actions">
               <input
-                placeholder="Search submissions…"
+                placeholder="Search students…"
                 class="input search-input"
                 value=""
               />
               <select class="input auto">
                 <option value="">All statuses</option>
-                <option>Pending</option>
-                <option>Reviewed</option>
+                <option>Active</option>
               </select>
               <label class="field-inline"
                 >From
@@ -219,30 +218,79 @@
                   <thead>
                     <tr>
                       <th scope="col">
-                        <button class="sort">student ↕</button>
+                        <button class="sort">Name ↕</button>
                       </th>
-                      <th scope="col">assignment</th>
-                      <th scope="col">Date</th>
+                      <th scope="col">email</th>
+                      <th scope="col">role</th>
                       <th scope="col">status</th>
-                      <th scope="col">Publication</th>
+                      <th scope="col">Date</th>
                       <th class="right">Actions</th>
                     </tr>
                   </thead>
                   <tbody class="rows">
                     <tr>
-                      <td>Mia Thompson</td>
-                      <td>Exploratory Data Analysis</td>
+                      <td>
+                        <span class="person">
+                          <span class="avatar small t1">SC</span>Sophie
+                          Chen</span
+                        >
+                      </td>
+                      <td>sophie.chen@lms.demo</td>
+                      <td>Student</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Active</span
+                        >
+                      </td>
+                      <td>Oct 31, 2026</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="person">
+                          <span class="avatar small t1">MT</span>Mia
+                          Thompson</span
+                        >
+                      </td>
+                      <td>mia.thompson@lms.demo</td>
+                      <td>Student</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Active</span
+                        >
+                      </td>
+                      <td>Dec 24, 2026</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="person">
+                          <span class="avatar small t1">ED</span>Ethan
+                          Davis</span
+                        >
+                      </td>
+                      <td>ethan.davis@lms.demo</td>
+                      <td>Student</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Active</span
+                        >
+                      </td>
                       <td>Dec 23, 2026</td>
-                      <td>
-                        <span class="badge warning">
-                          <span class="badge-dot"></span>Pending</span
-                        >
-                      </td>
-                      <td>
-                        <span class="badge warning">
-                          <span class="badge-dot"></span>Draft</span
-                        >
-                      </td>
                       <td class="right">
                         <button
                           type="button"
@@ -253,19 +301,20 @@
                       </td>
                     </tr>
                     <tr>
-                      <td>Ethan Davis</td>
-                      <td>User Research Plan</td>
+                      <td>
+                        <span class="person">
+                          <span class="avatar small t1">IL</span>Isabella
+                          Lee</span
+                        >
+                      </td>
+                      <td>isabella.lee@lms.demo</td>
+                      <td>Student</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Active</span
+                        >
+                      </td>
                       <td>Dec 22, 2026</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Reviewed</span
-                        >
-                      </td>
-                      <td>
-                        <span class="badge warning">
-                          <span class="badge-dot"></span>Draft</span
-                        >
-                      </td>
                       <td class="right">
                         <button
                           type="button"
@@ -276,19 +325,44 @@
                       </td>
                     </tr>
                     <tr>
-                      <td>Sophie Chen</td>
-                      <td>Data Visualization Reflection</td>
-                      <td>Dec 18, 2026</td>
                       <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Reviewed</span
+                        <span class="person">
+                          <span class="avatar small t1">NW</span>Noah
+                          Williams</span
                         >
                       </td>
+                      <td>noah.williams@lms.demo</td>
+                      <td>Student</td>
                       <td>
                         <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
+                          <span class="badge-dot"></span>Active</span
                         >
                       </td>
+                      <td>Dec 21, 2026</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="person">
+                          <span class="avatar small t1">EM</span>Emma
+                          Martinez</span
+                        >
+                      </td>
+                      <td>emma.martinez@lms.demo</td>
+                      <td>Student</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Active</span
+                        >
+                      </td>
+                      <td>Dec 19, 2026</td>
                       <td class="right">
                         <button
                           type="button"
@@ -310,5 +384,5 @@
         class="sr-only"
       ></div>
     </div>
-  <script src="../js/app.js"></script></body>
+  <script src="../../js/app.js"></script></body>
 </html>

@@ -6,14 +6,14 @@
       name="viewport"
       content="width=device-width, initial-scale=1"
     />
-    <title>Assigned Courses · LMS</title>
+    <title>Feedback · LMS</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
     <link
       rel="stylesheet"
-      href="../style/styles.css"
+      href="../../style/styles.css"
     />
   </head>
   <body>
@@ -27,7 +27,7 @@
         <div class="brand">
           <span class="brand-logo">
             <img
-              src="../assets/Logo.png"
+              src="../../assets/Logo.png"
               class="brand-logo"
               alt=""
           /></span>
@@ -49,28 +49,28 @@
             <p class="nav-title">WORKSPACE</p>
             <div class="nav-list">
               <a
-                href="ta-dashboard.html"
+                href="../Dashboard/ta-dashboard.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-table-cells-large"></i>
                 <span>Dashboard</span></a
               >
               <a
-                href="ta-assigned-courses.html"
-                class="nav-link active"
+                href="../Courses/Assigned-Courses/ta-assigned-courses.html"
+                class="nav-link"
               >
                 <i class="fa-solid fa-book-open"></i>
                 <span>Assigned Courses</span></a
               >
               <a
-                href="ta-students.html"
+                href="../Students/ta-students.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-users"></i>
                 <span>Students</span></a
               >
               <a
-                href="ta-submissions.html"
+                href="../Submissions/ta-submissions.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-clipboard-list"></i>
@@ -78,20 +78,20 @@
               >
               <a
                 href="ta-feedback.html"
-                class="nav-link"
+                class="nav-link active"
               >
                 <i class="fa-solid fa-bullhorn"></i>
                 <span>Feedback</span></a
               >
               <a
-                href="ta-announcements.html"
+                href="../Announcements/ta-announcements.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-bullhorn"></i>
                 <span>Announcements</span></a
               >
               <a
-                href="ta-profile.html"
+                href="../ta-profile.html"
                 class="nav-link"
               >
                 <i class="fa-solid fa-user"></i>
@@ -113,11 +113,11 @@
               <i class="fa-solid fa-right-left"></i>
             </summary>
             <div class="menu">
-              <a href="../Admin/admin-dashboard.html">Administrator</a>
-              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-              <a href="ta-dashboard.html">Teaching Assistant</a>
-              <a href="../Student/student-dashboard.html">Student</a>
-              <a href="../index.html">Go to sign in</a>
+              <a href="../../Admin/admin-dashboard.html">Administrator</a>
+              <a href="../../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../Dashboard/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../../Student/student-dashboard.html">Student</a>
+              <a href="../../index.html">Go to sign in</a>
             </div>
           </details>
         </div>
@@ -140,7 +140,7 @@
                 Workspace
               </button>
               <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Assigned Courses</span>
+              <span class="truncate strong">Feedback</span>
             </nav>
           </div>
           <div class="topbar-right">
@@ -154,7 +154,7 @@
             </div>
             <div class="rel">
               <a
-                href="ta-announcements.html"
+                href="../Announcements/ta-announcements.html"
                 class="icon-btn"
               >
                 <i class="fa-solid fa-bell"></i
@@ -175,8 +175,8 @@
                   <i class="fa-solid fa-chevron-down"></i>
                 </summary>
                 <div class="menu">
-                  <a href="ta-profile.html">My profile</a>
-                  <a href="../index.html">Sign out</a>
+                  <a href="../ta-profile.html">My profile</a>
+                  <a href="../../index.html">Sign out</a>
                 </div>
               </details>
             </div>
@@ -189,27 +189,20 @@
           <div class="stack">
             <div class="page-head">
               <div>
-                <h1 class="page-title">Assigned Courses</h1>
+                <h1 class="page-title">Feedback</h1>
                 <p class="muted">2 records in this view.</p>
               </div>
               <div class="actions"></div>
             </div>
             <div class="actions">
               <input
-                placeholder="Search assigned courses…"
+                placeholder="Search feedback…"
                 class="input search-input"
                 value=""
               />
               <select class="input auto">
-                <option value="">All categories</option>
-                <option>Technology</option>
-                <option>Design</option>
-                <option>Data Science</option>
-                <option>Business</option>
-              </select>
-              <select class="input auto">
                 <option value="">All statuses</option>
-                <option>Published</option>
+                <option>Reviewed</option>
               </select>
               <label class="field-inline"
                 >From
@@ -219,73 +212,71 @@
                   value=""
               /></label>
             </div>
-            <div class="course-grid">
-              <article class="card flush">
-                <div class="course-cover t1">
-                  <i class="fa-solid fa-book-open"></i>
-                </div>
-                <div class="course-body">
-                  <div class="actions">
-                    <span class="badge info">
-                      <span class="badge-dot"></span>Data Science</span
-                    >
-                  </div>
-                  <h2 class="course-title">Introduction to Data Science</h2>
-                  <p class="muted">
-                    Build a foundation in data analysis, visualization, and
-                    evidence-based decision making through practical projects.
-                  </p>
-                  <p class="strong">Olivia Bennett</p>
-                  <div
-                    class="progress"
-                    role="progressbar"
-                  >
-                    <div
-                      class="progress-fill c1"
-                      style="width: 10%"
-                    ></div>
-                  </div>
-                  <button
-                    type="button"
-                    class="btn"
-                  >
-                    View course
-                  </button>
-                </div>
-              </article>
-              <article class="card flush">
-                <div class="course-cover t2">
-                  <i class="fa-solid fa-book-open"></i>
-                </div>
-                <div class="course-body">
-                  <div class="actions">
-                    <span class="badge info">
-                      <span class="badge-dot"></span>Design</span
-                    >
-                  </div>
-                  <h2 class="course-title">UX Design Fundamentals</h2>
-                  <p class="muted">
-                    Learn user research, interaction design, and how to turn
-                    ideas into accessible product prototypes.
-                  </p>
-                  <p class="strong">Olivia Bennett</p>
-                  <div
-                    class="progress"
-                    role="progressbar"
-                  >
-                    <div
-                      class="progress-fill c1"
-                      style="width: 0%"
-                    ></div>
-                  </div>
-                  <button
-                    type="button"
-                    class="btn"
-                  >
-                    View course
-                  </button>
-                </div>
-              </article>
+            <div class="card flush">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">
+                        <button class="sort">student ↕</button>
+                      </th>
+                      <th scope="col">assignment</th>
+                      <th scope="col">Date</th>
+                      <th scope="col">status</th>
+                      <th scope="col">Publication</th>
+                      <th class="right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody class="rows">
+                    <tr>
+                      <td>Ethan Davis</td>
+                      <td>User Research Plan</td>
+                      <td>Dec 22, 2026</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Reviewed</span
+                        >
+                      </td>
+                      <td>
+                        <span class="badge warning">
+                          <span class="badge-dot"></span>Draft</span
+                        >
+                      </td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Sophie Chen</td>
+                      <td>Data Visualization Reflection</td>
+                      <td>Dec 18, 2026</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Reviewed</span
+                        >
+                      </td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Published</span
+                        >
+                      </td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </main>
@@ -295,5 +286,5 @@
         class="sr-only"
       ></div>
     </div>
-  <script src="../js/app.js"></script></body>
+  <script src="../../js/app.js"></script></body>
 </html>
