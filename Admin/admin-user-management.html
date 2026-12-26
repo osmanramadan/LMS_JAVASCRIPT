@@ -238,6 +238,15 @@
                           timeZone: "Africa/Cairo"
                           })}</td>
                       <td class="right">
+                          <button
+                           data-id=${elm.id}
+                          type="button"
+                          class="btn btn-ghost"
+                          id="del_usr"
+                          
+                        >
+                          Delete
+                        </button>
                         <a href="/admin/admin-user-view.html?id=${elm.id}
                         ">
                             <button
@@ -262,7 +271,38 @@
                     `
 
       tbdata.appendChild(tr)
+
+
+
+
     });
+
+    const rows = document.querySelectorAll('tbody tr'); // or your HTMLCollection
+    
+    for (const row of rows) {
+       let btnDel = row.children[5].children[0]
+
+        btnDel.addEventListener("click",()=>{
+           
+
+            if(window.confirm("Are You Sure To Delete?")){
+                
+                let usersBeforeUpdate = getUsers()
+
+                let usersWithOutOne = usersBeforeUpdate.filter((e) => e.id != btnDel.dataset.id)
+
+               localStorage.setItem("users", JSON.stringify([...usersWithOutOne]))
+               window.location.reload()
+
+
+            }
+        })
+  
+    }
+  
+
+    
+
 
 
 
