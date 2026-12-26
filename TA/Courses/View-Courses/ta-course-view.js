@@ -1,0 +1,73 @@
+const currentTaId = 5;
+
+async function loadCollection(storageKey, filePath) {
+    const savedData = localStorage.getItem(storageKey);
+
+    if (savedData !== null) {
+        const data = JSON.parse(savedData);
+        if (!Array.isArray(data)) {
+            throw new Error(`${storageKey} must be listed`);
+        }
+        return data;
+    }
+
+
+    const response = await fetch(filePath);
+
+    if (!response.ok) {
+        throw new Error(`Cannot load ${filePath}`);
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+        throw new Error(`${filePath} must be listed`);
+    }
+    localStorage.setItem(storageKey, JSON.stringify(data));
+    return data;
+}
+
+function showError(msg) {
+    document.querySelector("#course-name").textContent = msg;
+    document.querySelector("#course-desc").textContent = "";
+}
+
+async function courseDetails() {
+    try {
+        const courseId = new URLSearchParams(window.location.search).get("courseId");
+        if (!courseId) {
+            throw new Error("No Selected Course");
+        }
+
+        const [courses, users, categories] = await Promise.all([
+            loadCollection("courses", "../../../data/courses.json"),
+            loadCollection("users", "../../../data/users.json"),
+            loadCollection("courseCategories", "../../../data/coursesCategories.json")
+        ]);
+        const course = courses.find(item => String(item.id) === String(courseId));
+        if (!course) {
+            throw new Error("Course not found");
+        }
+        const assignedTa = Array.isArray(course.taIds) && course.taIds.some(id => String(id) === String(currentTaId));
+        if (!assignedTa) {
+            throw new Error("Course not assigned to TA");
+        }
+
+        const instructor = users.find(item => String(item.id) === String(course.instructor_id));
+
+        const category = categories.find(item => String(item.id) === String(course.categoryId));
+
+        document.querySelector("#course-name").textContent = course.name;
+        document.querySelector("#course-desc").textContent = course.desc || "No Description";
+        document.querySelector("#course-category").textContent = category?.name || "Not Selected";
+        document.querySelector("#course-status").textContent = course.status === "drafted" ? "Draft" : course.status;
+
+        document.querySelector("#course-instructor").textContent =
+            instructor ? `${instructor.firstname} ${instructor.lastname}` : "Not Assigned";
+
+    } catch (error) {
+        console.log(error);
+        showError(error.message);
+    }
+}
+courseDetails();
