@@ -33,8 +33,8 @@ export class User {
     this.profile_img = profile_img;
 
     if (!["Student", "TA", "Instructor", "Admin"].includes(role)) {
-      console.log(`role should be in ["Student","TA","Instructor","Admin"]`);
-      return;
+        console.log(`role should be in ["Student","TA","Instructor","Admin"]`);
+        return;
     }
   }
 
@@ -115,7 +115,6 @@ export class Exam {
 }
 
 export class Question {
-<<<<<<< HEAD
     constructor(id, text, type, options, correct_ans,marks) {
         this.id=id;
         this.text=text;
@@ -126,7 +125,4 @@ export class Question {
 
     }
 
-=======
-  constructor() {}
->>>>>>> origin/main
 }
