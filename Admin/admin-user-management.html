@@ -221,25 +221,24 @@
       tr.innerHTML = `
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">${elm.firstname[0]}${elm.lastname[0]}</span>${elm.firstname}
+                          <span class="avatar"><img class="person_avr" src=${elm.profile_img}/></span>
+                          ${elm.firstname}
                         ${elm.lastname}</span
                         >
                       </td>
                       <td>${elm.email}</td>
-                      <td>${elm.role}</td>
+                      <td>${elm.role?elm.role.toLowerCase():''}</td>
                       <td>
                       
-                          <span class="badge success" style="${elm.is_active == 'False' ? "color:white;background-color:red !important" : ''}">
-                          <span class="badge-dot"></span>${elm.is_active == 'True' ? 'active' : 'inactive'}</span>
-
+                          <span class="badge success" style="${elm.is_active == false ? "color:white;background-color:red !important" : ''}">
+                          <span class="badge-dot"></span>${elm.is_active ==true ? 'active' : 'inactive'}</span>
+                       
                       </td>
                       <td>${new Date(elm.created_at).toLocaleString("en-EG", {
                           timeZone: "Africa/Cairo"
                           })}</td>
                       <td class="right">
-                        <a href="/admin/admin-user-view.html?id=${elm.id}&fullname=${elm.firstname+' '+elm.lastname}&email=${elm.email}&phone=${elm.phone}&s=${elm.is_active}&r=${elm.role}&username=${elm.username}&d=${new Date(elm.created_at).toLocaleString("en-EG", {
-                          timeZone: "Africa/Cairo"
-                          })}
+                        <a href="/admin/admin-user-view.html?id=${elm.id}
                         ">
                             <button
                           type="button"
@@ -249,7 +248,9 @@
                         </button>
                           </a>
 
-                        <a href="/admin/admin-user-edit.html?id=${elm.id}"">
+                      <a href="/admin/admin-user-edit.html?id=${elm.id}
+                        ">
+                      
                             <button
                           type="button"
                           class="btn btn-ghost"
@@ -270,3 +271,5 @@
 </body>
 
 </html>
+
+

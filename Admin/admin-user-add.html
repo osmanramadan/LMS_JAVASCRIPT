@@ -130,7 +130,7 @@
         </div>
       </header>
       <main id="content" class="page">
-        <form id="addUserForm" method="post">
+        <form id="addUserForm">
           <section class="card pad stack">
             <h2 class="section-title">Good Learn , Good Future</h2>
             <div class="detail-grid">
@@ -144,8 +144,10 @@
               <label class="label">Password<input class="input" name="password" id="password" required
                   type="password"></label>
               <label class="label">phone<input class="input" name="phone" id="phone" required type="text"></label>
+            
+              <label class="label">Profile Img<input class="input" name="img" id="img" required type="text"></label>
 
-              <select class="input" id="role" name="role" style="height:30px;margin-top:23px">
+              <select class="input" id="role" name="role" required style="height:30px;margin-top:23px">
                 <option value="" disabled selected>Choose Role</option>
                 <option value="instructor">instructor</option>
                 <option value="admin">admin</option>
@@ -153,11 +155,13 @@
                 <option value="ta">ta</option>
               </select>
 
-              <select class="input" id="status" name="status" style="height:30px;margin-top:23px">
+              <select class="input" id="status" name="status" required style="height:30px;margin-top:23px">
                 <option value="" disabled selected>Choose Status</option>
-                <option value="True">active</option>
-                <option value="False">inactive</option>
+                <option value=true>active</option>
+                <option value=false>inactive</option>
               </select>
+
+
             </div>
 
             <div class="actions">
@@ -185,11 +189,19 @@
     let phone = document.getElementById("phone")
     let password = document.getElementById("password")
     let email = document.getElementById("email")
+    let img = document.getElementById("img")
     let role = document.getElementById("role")
     let statu = document.getElementById("status")
 
     addUserForm.addEventListener("submit", (e) => {
       e.preventDefault()
+       
+      if(firstname.value.trim()==''||lastname.value.trim()==''||username.value.trim()==''||phone.value.trim()==''||password.value.trim()==''||email.value.trim()==''||img.value.trim()==''||role.value.trim()==''||statu.value.trim()==''){
+             
+        alert("All Fields Must Be Filled")
+        return;
+      }
+
       let newUser = {
         id: crypto.randomUUID(),
         firstname: firstname.value,
@@ -198,11 +210,11 @@
         email: email.value,
         password: password.value,
         phone: phone.value,
-        is_active: statu.value,
+        is_active: statu.value=="true"?true:false,
         role: role.value,
         updated_at: new Date().toISOString(),
         created_at: new Date().toISOString(),
-
+        profile_img:img.value
       }
       let data = getUsers()
 
@@ -217,6 +229,17 @@
         localStorage.setItem("users", JSON.stringify([newUser]))
         alert("User Added Successfully")
       }
+      firstname.value = ''
+      lastname.value = ''
+      username.value = ''
+      email.value = ''
+      password.value = ''
+      img.value = ''
+      role.value = ''
+      statu.value = ''
+      phone.value = ''
+
+      window.location.href = "/admin/admin-user-management.html"
 
     })
 
