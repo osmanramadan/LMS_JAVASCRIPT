@@ -32,7 +32,7 @@ function createCourse(course) {
     card.className = "card flush";
 
     const cover = document.createElement("div");
-    cover.className = "course-cover t1";
+    cover.className = "course-cover tone-blue";
 
     const icon = document.createElement("i");
     icon.className = "fa-solid fa-book-open";
@@ -59,7 +59,7 @@ function createCourse(course) {
 
     const viewBtn = document.createElement("button");
     viewBtn.type = "button";
-    viewBtn.className = "btn";
+    viewBtn.className = "button";
     viewBtn.textContent = "view-course";
 
     viewBtn.addEventListener("click", () => {

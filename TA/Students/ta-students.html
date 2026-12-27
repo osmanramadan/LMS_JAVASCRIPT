@@ -25,12 +25,11 @@
       />
       <aside class="sidebar">
         <div class="brand">
-          <span class="brand-logo">
-            <img
-              src="../../assets/Logo.png"
-              class="brand-logo"
-              alt=""
-          /></span>
+          <img
+            class="brand-logo"
+            src="../../assets/Logo.png"
+            alt=""
+          />
           <div>
             <div class="brand-name">LMS</div>
             <div class="brand-sub">Learning Management</div>
@@ -38,7 +37,7 @@
           <div class="sidebar-close">
             <label
               for="nav-toggle"
-              class="icon-btn"
+              class="icon-button"
             >
               <i class="fa-solid fa-xmark"></i
             ></label>
@@ -47,61 +46,59 @@
         <nav class="side-nav">
           <div class="nav-group">
             <p class="nav-title">WORKSPACE</p>
-            <div class="nav-list">
-              <a
-                href="../Dashboard/ta-dashboard.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-table-cells-large"></i>
-                <span>Dashboard</span></a
-              >
-              <a
-                href="../Courses/Assigned-Courses/ta-assigned-courses.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-book-open"></i>
-                <span>Assigned Courses</span></a
-              >
-              <a
-                href="ta-students.html"
-                class="nav-link active"
-              >
-                <i class="fa-solid fa-users"></i>
-                <span>Students</span></a
-              >
-              <a
-                href="../Submissions/ta-submissions.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-clipboard-list"></i>
-                <span>Submissions</span></a
-              >
-              <a
-                href="../Feedback/ta-feedback.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Feedback</span></a
-              >
-              <a
-                href="../Announcements/ta-announcements.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Announcements</span></a
-              >
-              <a
-                href="../ta-profile.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-user"></i>
-                <span>Profile</span></a
-              >
-            </div>
+            <a
+              href="../Dashboard/ta-dashboard.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span>Dashboard</span></a
+            >
+            <a
+              href="../Courses/Assigned-Courses/ta-assigned-courses.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-book-open"></i>
+              <span>Assigned Courses</span></a
+            >
+            <a
+              href="ta-students.html"
+              class="nav-link active"
+            >
+              <i class="fa-solid fa-users"></i>
+              <span>Students</span></a
+            >
+            <a
+              href="../Submissions/ta-submissions.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-clipboard-list"></i>
+              <span>Submissions</span></a
+            >
+            <a
+              href="../Feedback/ta-feedback.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Feedback</span></a
+            >
+            <a
+              href="../Announcements/ta-announcements.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Announcements</span></a
+            >
+            <a
+              href="../ta-profile.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-user"></i>
+              <span>Profile</span></a
+            >
           </div>
         </nav>
         <div class="side-footer">
-          <details class="dropdown up">
+          <details class="dropdown opens-up">
             <summary class="role-toggle">
               <span class="role-icon">
                 <i class="fa-solid fa-shield-halved"></i
@@ -114,7 +111,9 @@
             </summary>
             <div class="menu">
               <a href="../../Admin/admin-dashboard.html">Administrator</a>
-              <a href="../../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../../Instructor/instructor-dashboard.html"
+                >Instructor</a
+              >
               <a href="../Dashboard/ta-dashboard.html">Teaching Assistant</a>
               <a href="../../Student/student-dashboard.html">Student</a>
               <a href="../../index.html">Go to sign in</a>
@@ -128,13 +127,13 @@
             <div class="mobile-only">
               <label
                 for="nav-toggle"
-                class="icon-btn"
+                class="icon-button"
               >
                 <i class="fa-solid fa-bars"></i
               ></label>
             </div>
             <div class="divider"></div>
-            <nav class="breadcrumb">
+            <nav class="page-navigation">
               <button class="crumb-home">
                 <i class="fa-solid fa-table-cells-large"></i>
                 Workspace
@@ -152,20 +151,20 @@
                   value=""
               /></label>
             </div>
-            <div class="rel">
+            <div class="relative">
               <a
                 href="../Announcements/ta-announcements.html"
-                class="icon-btn"
+                class="icon-button"
               >
                 <i class="fa-solid fa-bell"></i
               ></a>
               <span class="dot-unread"></span>
             </div>
             <div class="divider tall"></div>
-            <div class="rel">
-              <details class="rel">
+            <div class="relative">
+              <details class="relative">
                 <summary class="profile-toggle">
-                  <span class="avatar t1">JW</span>
+                  <span class="avatar tone-blue">JW</span>
                   <span class="profile-text">
                     <strong class="block">James Wilson</strong>
                     <span class="block small muted"
@@ -192,7 +191,6 @@
                 <h1 class="page-title">Students</h1>
                 <p class="muted">6 records in this view.</p>
               </div>
-              <div class="actions"></div>
             </div>
             <div class="actions">
               <input
@@ -231,7 +229,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">SC</span>Sophie
+                          <span class="avatar small tone-blue">SC</span>Sophie
                           Chen</span
                         >
                       </td>
@@ -246,7 +244,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -255,7 +253,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">MT</span>Mia
+                          <span class="avatar small tone-blue">MT</span>Mia
                           Thompson</span
                         >
                       </td>
@@ -270,7 +268,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -279,7 +277,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">ED</span>Ethan
+                          <span class="avatar small tone-blue">ED</span>Ethan
                           Davis</span
                         >
                       </td>
@@ -294,7 +292,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -303,7 +301,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">IL</span>Isabella
+                          <span class="avatar small tone-blue">IL</span>Isabella
                           Lee</span
                         >
                       </td>
@@ -318,7 +316,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -327,7 +325,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">NW</span>Noah
+                          <span class="avatar small tone-blue">NW</span>Noah
                           Williams</span
                         >
                       </td>
@@ -342,7 +340,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -351,7 +349,7 @@
                     <tr>
                       <td>
                         <span class="person">
-                          <span class="avatar small t1">EM</span>Emma
+                          <span class="avatar small tone-blue">EM</span>Emma
                           Martinez</span
                         >
                       </td>
@@ -366,7 +364,7 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           View
                         </button>
@@ -384,5 +382,6 @@
         class="sr-only"
       ></div>
     </div>
-  <script src="../../js/app.js"></script></body>
+    <script src="../../js/app.js"></script>
+  </body>
 </html>
