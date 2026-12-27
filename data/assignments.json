@@ -1,0 +1,13 @@
+[
+  {
+    "id": 501,
+    "course_id": 103,
+    "title": "Data Analysis Report",
+    "description": "Analyze a small dataset and explain the findings.",
+    "due_date": "2027-04-28T23:59:00.000Z",
+    "max_grade": 20,
+    "instructions": "Submit a short explanation with examples of data cleaning and visualization.",
+    "resource_url": null,
+    "status": "published"
+  }
+]

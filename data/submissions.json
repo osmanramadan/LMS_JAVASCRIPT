@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "student_id": 6,
+    "assignment_id": 501,
+    "answer_text": "I checked missing values with Pandas and used a line chart to show the trend.",
+    "submission_url": "",
+    "submitted_at": "2027-04-22T14:00:00.000Z",
+    "status": "graded",
+    "grade": 18,
+    "feedback": "Good explanation. Add more examples.",
+    "evaluated_at": "2027-04-24T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "student_id": 7,
+    "assignment_id": 501,
+    "answer_text": "",
+    "submission_url": "https://github.com/student/project",
+    "submitted_at": "2027-04-23T15:00:00.000Z",
+    "status": "submitted",
+    "grade": null,
+    "feedback": "",
+    "evaluated_at": null
+  }
+]

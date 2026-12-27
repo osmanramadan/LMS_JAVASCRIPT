@@ -1,0 +1,49 @@
+[
+  {
+    "id": 701,
+    "exam_id": 601,
+    "text": "Which library is commonly used for tabular data in Python?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "React"
+      },
+      {
+        "id": "B",
+        "text": "Pandas"
+      },
+      {
+        "id": "C",
+        "text": "Express"
+      },
+      {
+        "id": "D",
+        "text": "Vue"
+      }
+    ],
+    "correct_answer": "B",
+    "marks": 40
+  },
+  {
+    "id": 702,
+    "exam_id": 601,
+    "text": "Missing values can be identified before analysis.",
+    "type": "true_false",
+    "options": [
+      true,
+      false
+    ],
+    "correct_answer": true,
+    "marks": 30
+  },
+  {
+    "id": 703,
+    "exam_id": 601,
+    "text": "Name the Pandas method used to identify missing values.",
+    "type": "short_answer",
+    "options": [],
+    "correct_answer": "isna",
+    "marks": 30
+  }
+]

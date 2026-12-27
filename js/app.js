@@ -21,7 +21,26 @@
     "submission",
     "result",
   ];
-  const route = (entity, mode) => role + "-" + entity + "-" + mode + ".html";
+  const taViewPaths = {
+    course: "Courses/View-Courses/ta-course-view.html",
+    module: "Courses/View-Courses/Modules/ta-module-view.html",
+    lesson: "Courses/View-Courses/Lessons/ta-lesson-view.html",
+    resource: "Courses/View-Courses/Resources/ta-resource-view.html",
+    exam: "Courses/View-Courses/Exams/ta-exam-view.html",
+    question: "Courses/View-Courses/Exams/Questions/ta-question-view.html",
+    result: "Courses/View-Courses/Exams/Results/ta-result-view.html",
+    announcement: "Announcements/View-Announcements/ta-announcement-view.html",
+    enrollment: "Students/View-Enrollments/ta-enrollment-view.html",
+    assignment: "Submissions/View-Assignments/ta-assignment-view.html",
+    submission: "Submissions/View-Submissions/ta-submission-view.html",
+  };
+  const route = (entity, mode) => {
+    if (role === "ta" && mode === "view" && taViewPaths[entity]) {
+      const idx = location.pathname.toLowerCase().lastIndexOf("/ta/");
+      return location.pathname.slice(0, idx + 4) + taViewPaths[entity];
+    }
+    return role + "-" + entity + "-" + mode + ".html";
+  };
   document.querySelectorAll("form[data-demo-form]").forEach((form) =>
     form.addEventListener("submit", (e) => {
       if (!form.reportValidity()) return;
@@ -576,3 +595,81 @@
     d.showModal();
   }
 })();
+
+// Load seed data into localStorage
+
+const fetchUsers = () => fetch("../data/users.json").then((res) => res.json());
+const fetchCourses = () =>
+  fetch("../data/courses.json").then((res) => res.json());
+const fetchAssignments = () =>
+  fetch("../data/assignments.json").then((res) => res.json());
+const fetchCertificates = () =>
+  fetch("../data/certificates.json").then((res) => res.json());
+const fetchCoursesCategories = () =>
+  fetch("../data/coursesCategories.json").then((res) => res.json());
+const fetchEnrollments = () =>
+  fetch("../data/enrollments.json").then((res) => res.json());
+const fetchExamAttempts = () =>
+  fetch("../data/examAttempts.json").then((res) => res.json());
+const fetchExams = () => fetch("../data/exams.json").then((res) => res.json());
+const fetchLessonProgress = () =>
+  fetch("../data/lessonProgress.json").then((res) => res.json());
+const fetchLessons = () =>
+  fetch("../data/lessons.json").then((res) => res.json());
+const fetchModules = () =>
+  fetch("../data/modules.json").then((res) => res.json());
+const fetchNotifications = () =>
+  fetch("../data/notifications.json").then((res) => res.json());
+const fetchQuestions = () =>
+  fetch("../data/questions.json").then((res) => res.json());
+const fetchSubmissions = () =>
+  fetch("../data/submissions.json").then((res) => res.json());
+
+window.addEventListener("load", async () => {
+  const users = await fetchUsers();
+  const courses = await fetchCourses();
+  const assignments = await fetchAssignments();
+  const certificates = await fetchCertificates();
+  const coursesCategories = await fetchCoursesCategories();
+  const enrollments = await fetchEnrollments();
+  const examAttempts = await fetchExamAttempts();
+  const exams = await fetchExams();
+  const lessonProgress = await fetchLessonProgress();
+  const lessons = await fetchLessons();
+  const modules = await fetchModules();
+  const notifications = await fetchNotifications();
+  const questions = await fetchQuestions();
+  const submissions = await fetchSubmissions();
+
+  if (!localStorage.getItem("users"))
+    localStorage.setItem("users", JSON.stringify(users));
+  if (!localStorage.getItem("courses"))
+    localStorage.setItem("courses", JSON.stringify(courses));
+  if (!localStorage.getItem("assignments"))
+    localStorage.setItem("assignments", JSON.stringify(assignments));
+  if (!localStorage.getItem("certificates"))
+    localStorage.setItem("certificates", JSON.stringify(certificates));
+  if (!localStorage.getItem("coursesCategories"))
+    localStorage.setItem(
+      "coursesCategories",
+      JSON.stringify(coursesCategories),
+    );
+  if (!localStorage.getItem("enrollments"))
+    localStorage.setItem("enrollments", JSON.stringify(enrollments));
+  if (!localStorage.getItem("examAttempts"))
+    localStorage.setItem("examAttempts", JSON.stringify(examAttempts));
+  if (!localStorage.getItem("exams"))
+    localStorage.setItem("exams", JSON.stringify(exams));
+  if (!localStorage.getItem("lessonProgress"))
+    localStorage.setItem("lessonProgress", JSON.stringify(lessonProgress));
+  if (!localStorage.getItem("lessons"))
+    localStorage.setItem("lessons", JSON.stringify(lessons));
+  if (!localStorage.getItem("modules"))
+    localStorage.setItem("modules", JSON.stringify(modules));
+  if (!localStorage.getItem("notifications"))
+    localStorage.setItem("notifications", JSON.stringify(notifications));
+  if (!localStorage.getItem("questions"))
+    localStorage.setItem("questions", JSON.stringify(questions));
+  if (!localStorage.getItem("submissions"))
+    localStorage.setItem("submissions", JSON.stringify(submissions));
+});

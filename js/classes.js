@@ -1,8 +1,3 @@
-// Message For All Team   -)
-// 1) update in the class you use in your task
-// 2) add comment explain that you used it in your task ;to handle specific function
-// 3) contact the other member of team to explain this update may affect on its code or not  !
-
 export class User {
   constructor(
     id,
@@ -93,18 +88,90 @@ export class Enrollment {
   }
 }
 
-// these classes is Amr responsibility  ( Instructor Section )
+export class Module {
+  constructor(id, course_id, title, description, order) {
+    this.id = id;
+    this.course_id = course_id;
+    this.title = title;
+    this.description = description;
+    this.order = order;
+  }
+}
 
 export class Lesson {
-  constructor() {}
+  constructor(
+    id,
+    course_id,
+    module_id,
+    title,
+    description,
+    content,
+    resource_url = null,
+    order = 1,
+  ) {
+    this.id = id;
+    this.course_id = course_id;
+    this.module_id = module_id;
+    this.title = title;
+    this.description = description;
+    this.content = content;
+    this.resource_url = resource_url;
+    this.order = order;
+  }
 }
 
 export class Assignment {
-  constructor() {}
+  constructor(
+    id,
+    course_id,
+    title,
+    description,
+    due_date,
+    max_grade,
+    instructions,
+    resource_url = null,
+    status = "draft",
+  ) {
+    this.id = id;
+    this.course_id = course_id;
+    this.title = title;
+    this.description = description;
+    this.due_date = due_date;
+    this.max_grade = max_grade;
+    this.instructions = instructions;
+    this.resource_url = resource_url;
+    this.status = status;
+  }
 }
 
 export class Exam {
-  constructor() {}
+  constructor(
+    id,
+    course_id,
+    title,
+    description,
+    duration_minutes,
+    available_from,
+    available_until,
+    total_marks,
+    passing_score,
+    attempts,
+    question_ids = [],
+    status = "draft",
+  ) {
+    this.id = id;
+    this.course_id = course_id;
+    this.title = title;
+    this.description = description;
+    this.duration_minutes = duration_minutes;
+    this.available_from = available_from;
+    this.available_until = available_until;
+    this.total_marks = total_marks;
+    this.passing_score = passing_score;
+    this.attempts = attempts;
+    this.question_ids = question_ids;
+    this.status = status;
+  }
 }
 
 export class ExamAttempt {
@@ -132,7 +199,23 @@ export class ExamAttempt {
 }
 
 export class Question {
-  constructor() {}
+  constructor(
+    id,
+    exam_id,
+    text,
+    type,
+    options = [],
+    correct_answer = null,
+    marks = 1,
+  ) {
+    this.id = id;
+    this.exam_id = exam_id;
+    this.text = text;
+    this.type = type;
+    this.options = options;
+    this.correct_answer = correct_answer;
+    this.marks = marks;
+  }
 }
 
 export class Certificate {

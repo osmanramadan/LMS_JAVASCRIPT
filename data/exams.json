@@ -1,0 +1,20 @@
+[
+  {
+    "id": 601,
+    "course_id": 103,
+    "title": "Data Analysis Checkpoint",
+    "description": "Check your understanding of data analysis.",
+    "duration_minutes": 60,
+    "available_from": "2027-04-25T09:00:00.000Z",
+    "available_until": "2027-04-26T18:00:00.000Z",
+    "total_marks": 100,
+    "passing_score": 70,
+    "attempts": 2,
+    "question_ids": [
+      701,
+      702,
+      703
+    ],
+    "status": "published"
+  }
+]

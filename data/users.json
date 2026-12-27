@@ -92,9 +92,9 @@
     "password": "HashedPass@202",
     "phone": "+201067778899",
     "role": "Student",
-    "is_active": false,
+    "is_active": true,
     "created_at": "2026-12-25T15:20:00.000Z",
-    "updated_at": "2026-12-25T15:20:00.000Z",
+    "updated_at": "2026-12-26T09:00:00.000Z",
     "profile_img": null
   }
 ]

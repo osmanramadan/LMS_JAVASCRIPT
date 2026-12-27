@@ -1,0 +1,9 @@
+[
+  {
+    "id": 201,
+    "course_id": 103,
+    "title": "Data Analysis with Pandas",
+    "description": "Clean and explore tabular data with Pandas.",
+    "order": 1
+  }
+]
