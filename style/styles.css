@@ -528,6 +528,13 @@ summary::-webkit-details-marker {
   font-size: 12px;
   font-weight: 700;
 }
+
+.person_avr{
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+
+}
 .small {
   width: 32px;
   height: 32px;
