@@ -1,50 +1,197 @@
 # LMS JavaScript Front-End
 
-A Learning Management System interface built with HTML, CSS, and vanilla JavaScript. It includes demo workspaces for administrators, instructors, teaching assistants, and students. No build step or package installation is required.
+A Learning Management System (LMS) front-end project built using **HTML, CSS, and Vanilla JavaScript**. The application provides separate workspaces for four user roles: Administrator, Instructor, Teaching Assistant, and Student.
 
-## Project structure
+The project demonstrates role-based interfaces, course management, learning workflows, and client-side data handling without requiring a framework, build step, or package installation.
+
+## Features
+
+### 1. Administrator Workspace
+
+- **Dashboard:** View an overview of the LMS.
+- **User Management:** View, add, edit, and delete users.
+- **Course Management:** Manage courses and their information.
+- **Category Management:** Organize courses into categories.
+- **Enrollment Management:** View and manage student enrollments.
+- **Announcements:** Create, view, and manage announcements.
+- **Reports:** Access system reports and statistics.
+- **System Activity:** Review system activity.
+- **Backup & Restore:** Access backup and restore interface.
+- **Settings:** Manage application settings.
+
+### 2. Instructor Workspace
+
+- **Dashboard:** View assigned courses and teaching activities.
+- **Course Management:** View and manage assigned course information.
+- **Modules & Lessons:** Organize course content into modules and lessons.
+- **Assignments:** Create and manage assignments.
+- **Exams:** Create and manage exams.
+- **Questions:** Add and manage exam questions.
+- **Grading:** Review student work and provide grades and feedback.
+- **Announcements:** Create and manage course announcements.
+
+### 3. Teaching Assistant (TA) Workspace
+
+- **Dashboard:** View assigned courses and related activities.
+- **Course Management:** Access assigned course information.
+- **Student Management:** View students enrolled in assigned courses.
+- **Submission Review:** Review student assignment submissions.
+- **Feedback:** Provide feedback on student work.
+- **Grade Suggestions:** Propose grades when authorized.
+- **Student Questions:** Respond to student questions.
+- **Issue Reporting:** Report student-related issues.
+
+### 4. Student Workspace
+
+- **Browse Courses:** Explore published courses with search and category filtering.
+- **Course Details:** View course information and available content.
+- **Course Enrollment:** Enroll in available courses.
+- **My Courses:** Access enrolled courses.
+- **Learning Content:** View course modules and lessons.
+- **Lesson Progress:** Mark lessons as completed and track learning progress.
+- **Assignment Submission:** Submit text answers or URLs.
+- **Assignment Feedback:** View submission status, grades, and instructor feedback.
+- **Online Exams:** Take available exams and submit answers.
+- **Grades:** View published assignment and exam grades.
+- **Learning Progress:** Track course completion and learning activities.
+- **Notifications:** View relevant learning notifications.
+- **Certificates:** View certificates when completion requirements are met.
+
+## Project Structure
 
 ```text
-.
-├── index.html             Sign-in screen and demo workspace links
-├── Admin/                 Administrator pages
-├── Instructor/            Instructor pages
-├── TA/                    Teaching assistant pages and page scripts
-├── Student/               Student pages
-├── style/styles.css       Shared styles and responsive layouts
+LMS/
+│
+├── index.html
+│
+├── Admin/
+│   ├── admin-dashboard.html
+│   ├── admin-user-management.html
+│   ├── admin-course-management.html
+│   ├── admin-enrollments.html
+│   ├── admin-announcements.html
+│   ├── admin-reports.html
+│   ├── admin-system-activity.html
+│   ├── admin-backup-restore.html
+│   ├── admin-settings.html
+│   └── ...
+│
+├── Instructor/
+│   ├── instructor-dashboard.html
+│   └── ...
+│
+├── TA/
+│   ├── Dashboard/
+│   ├── ...
+│
+├── Student/
+│   ├── student-dashboard.html
+│   ├── student-explore-courses.html
+│   └── ...
+│
 ├── js/
-│   ├── app.js             Shared dialogs, interactions, and seed loading
-│   ├── classes.js         LMS data models
-│   ├── scripts.js         Legacy placeholder script
-│   └── Student/           Student page scripts
-├── data/                  JSON seed records
-├── assets/                Logo, dashboard artwork, and chart images
-└── REQS/                  Requirements and workflow diagrams
+│   ├── app.js
+│   ├── classes.js
+│   ├── scripts.js
+│   └── Student/
+│       └── ...
+│
+├── data/
+│   ├── users.json
+│   ├── courses.json
+│   ├── coursesCategories.json
+│   ├── modules.json
+│   ├── lessons.json
+│   ├── enrollments.json
+│   ├── assignments.json
+│   ├── submissions.json
+│   ├── exams.json
+│   ├── questions.json
+│   ├── examAttempts.json
+│   ├── lessonProgress.json
+│   ├── notifications.json
+│   └── certificates.json
+│
+├── style/
+│   └── styles.css
+│
+├── assets/
+│   ├── Logo.png
+│   ├── hero-art.svg
+│   ├── admin-dashboard-chart.svg
+│   └── admin-reports-chart.svg
+│
+└── REQS/
+    └── ...
 ```
 
-## Workspaces
+### Main Directories
 
-- **Administrator** manages users, courses, categories, enrollments, and announcements. The workspace also includes reports, activity, backup and restore, and settings pages.
-- **Instructor** views assigned courses and manages course content, assignments, exams, questions, announcements, and grading.
-- **Teaching Assistant** views assigned courses and students, reviews submissions, and provides feedback.
-- **Student** explores courses, views lessons and progress, submits assignments, takes exams, and views grades and certificates.
+| Directory | Description |
+|---|---|
+| `Admin/` | Administrator workspace pages. |
+| `Instructor/` | Instructor workspace pages. |
+| `TA/` | Teaching Assistant pages, including nested sections. |
+| `Student/` | Student workspace pages. |
+| `js/` | Shared JavaScript files and role-specific scripts. |
+| `data/` | JSON files containing initial application data. |
+| `style/` | Shared styles and responsive layouts. |
+| `assets/` | Images, logos, icons, and dashboard artwork. |
+| `REQS/` | Project requirements and workflow diagrams. |
 
-List pages link to detail pages named `{role}-{entity}-view.html`. Where editing is available, forms use `{role}-{entity}-edit.html`. Some TA pages live in nested folders with their own scripts.
+## Technologies Used
 
-## Data and browser storage
+- **HTML5** – Page structure and forms.
+- **CSS3** – Styling, layouts, and responsive design.
+- **Vanilla JavaScript (ES6+)** – Application logic and DOM interactions.
+- **JavaScript Classes (OOP)** – Data models and object-oriented structure.
+- **JSON** – Initial application and sample data.
+- **LocalStorage** – Client-side data persistence.
+- **SessionStorage** – Session-related browser storage.
+- **Font Awesome** – Interface icons.
 
-The `data/` directory contains sample users, course categories, courses, modules, lessons, enrollments, assignments, submissions, exams, questions, exam attempts, lesson progress, notifications, and certificates. Records use IDs to link related data. For example, a lesson references its course and module, and an exam attempt references its student and exam.
+## Data Management
 
-`js/app.js` fetches the seed files and initializes missing collections in `localStorage`. Existing stored collections take precedence over the seed data. To reload updated seeds, clear this site's local storage in the browser developer tools, then reopen the Administrator dashboard.
+The project uses JSON files as initial seed data. The shared loader in `js/app.js` fetches these files and initializes collections in `localStorage`.
 
-The shared loader uses paths relative to the current page. On nested TA pages, these paths can fail to resolve. Initialize storage from a top-level role page first. Some TA page scripts also load their own collections using paths relative to their page.
+The main data collections include:
 
-The data and sign-in screen are for demonstration. There is no application backend, real authentication, or server-side permission enforcement. Some forms only validate input or display a confirmation, and changes are not consistently persisted. Do not use the sample passwords as real credentials.
+- Users
+- Courses and course categories
+- Modules and lessons
+- Enrollments
+- Assignments and submissions
+- Exams, questions, and exam attempts
+- Lesson progress
+- Notifications
+- Certificates
 
-## Interface and assets
+JavaScript classes in `js/classes.js` represent the main application data models.
 
-`style/styles.css` contains the shared colors, typography, navigation, cards, tables, buttons, dialogs, and responsive breakpoints. HTML and page scripts use the same class names, including `button primary`, `icon-button`, `tone-blue`, and `margin-top`.
+Records are connected through IDs. For example, enrollments connect students with courses, lesson progress connects students with lessons, and submissions connect students with assignments.
 
-Dialogs use the native `<dialog>` element. Question forms support multiple choice, true/false, and short answer, with a correct answer and marks. The interface also includes enrollment, submission, exam, and feedback dialogs.
+Existing LocalStorage data takes precedence over the initial JSON seed data. To reload updated seed data, clear the site's LocalStorage and reload the application.
 
-Dashboard artwork and charts are loaded through `<img>` elements from `assets/hero-art.svg`, `assets/admin-dashboard-chart.svg`, and `assets/admin-reports-chart.svg`. The same hero artwork is shared across role dashboards.
+## Getting Started
+
+1. Clone or download the repository.
+2. Open the project folder in Visual Studio Code.
+3. Run the project using a local development server, such as the VS Code Live Server extension.
+4. Open `index.html` through the local server.
+5. Use the demo workspace links to explore the different roles.
+
+**Note:** Some data-loading paths are relative to the current page. For nested TA pages, initialize the application from a top-level role page first.
+
+## Important Notes
+
+- This is a front-end demonstration project.
+- No backend or database server is connected.
+- Authentication and role access are simulated on the client side and are not secure.
+- Data persistence depends on browser LocalStorage and SessionStorage.
+- Some interfaces may demonstrate UI interactions without implementing complete backend functionality.
+- Assignment submissions support text answers and URLs; large file uploads are outside the current project scope.
+- Do not use the demo data or passwords for real accounts.
+
+## Project Goal
+
+The goal of this project is to build a multi-role Learning Management System interface that demonstrates front-end development concepts, including DOM manipulation, JavaScript OOP, CRUD operations, browser storage, form validation, and responsive UI design.
