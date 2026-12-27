@@ -1,0 +1,94 @@
+<svg
+                viewBox="0 0 450 180"
+                preserveAspectRatio="xMaxYMid slice"
+               xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern
+                    id="blueprint-grid"
+                    width="21"
+                    height="21"
+                    patternUnits="userSpaceOnUse"
+                  >
+                    <path
+                      d="M21 0H0v21"
+                      fill="none"
+                      stroke="#a7bfd8"
+                      stroke-opacity=".13"
+                    ></path>
+                  </pattern>
+                  <linearGradient id="grid-fade">
+                    <stop stop-color="#243b53"></stop>
+                    <stop
+                      offset=".8"
+                      stop-color="#243b53"
+                      stop-opacity="0"
+                    ></stop>
+                  </linearGradient>
+                </defs>
+                <path
+                  fill="url(#blueprint-grid)"
+                  d="M0 0h450v180H0z"
+                ></path>
+                <path
+                  fill="url(#grid-fade)"
+                  d="M0 0h450v180H0z"
+                ></path>
+                <g
+                  fill="none"
+                  stroke="#91abc8"
+                  stroke-opacity=".45"
+                >
+                  <path d="m243 101 91-44 91 44-91 45-91-45Z"></path>
+                  <path d="m243 101 0 15 91 46 91-45v-16M334 146v16"></path>
+                  <path
+                    stroke-dasharray="3 5"
+                    d="M334 2v175M216 101h230M273 48h122M270 127v30m128-34v34"
+                  ></path>
+                  <circle
+                    cx="334"
+                    cy="98"
+                    r="77"
+                    stroke-dasharray="4 6"
+                  ></circle>
+                  <circle
+                    cx="334"
+                    cy="98"
+                    r="62"
+                    stroke-opacity=".23"
+                  ></circle>
+                  <path
+                    d="m282 91 0-24 52-24 52 24v24l-52 26-52-26Z M282 67l52 25 52-25 M334 92v25"
+                  ></path>
+                </g>
+                <g
+                  fill="#2b4561"
+                  stroke="#e9b44c"
+                  stroke-width="1.35"
+                >
+                  <path d="m273 63 61-28 61 28-61 29-61-29Z"></path>
+                  <path d="M296 74v23c16 14 59 14 76 0V74 M395 63v27"></path>
+                  <circle
+                    cx="395"
+                    cy="93"
+                    r="2"
+                    fill="#e9b44c"
+                  ></circle>
+                </g>
+                <g fill="#e9b44c">
+                  <circle
+                    cx="243"
+                    cy="101"
+                    r="2.5"
+                  ></circle>
+                  <circle
+                    cx="425"
+                    cy="101"
+                    r="2.5"
+                  ></circle>
+                  <circle
+                    cx="334"
+                    cy="162"
+                    r="2.5"
+                  ></circle>
+                </g>
+              </svg>

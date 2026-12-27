@@ -45,7 +45,7 @@ const displayCourses = (courseList) => {
       courseCard.className = "card flush";
 
       courseCard.innerHTML = `
-             <div class="course-cover t2">
+             <div class="course-cover tone-purple">
                   ${
                     course.course_img
                       ? `<img src="${course.course_img}" alt="${course.name}">`
@@ -69,7 +69,7 @@ const displayCourses = (courseList) => {
                 ${instructor ? `${instructor.firstname} ${instructor.lastname}` : ""}
               </p>
       
-              <a href="student-course-view.html?id=${course.id}" class="btn">
+              <a href="student-course-view.html?id=${course.id}" class="button">
                 View Course
               </a>
             </div>

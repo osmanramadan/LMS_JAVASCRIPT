@@ -152,9 +152,9 @@
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       title +
-      '</h2><button class="icon-btn close-dialog" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form method="dialog" class="modal-body">' +
+      '</h2><button class="icon-button close-dialog" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form method="dialog" class="modal-body">' +
       inner +
-      '<div class="modal-actions"><button class="btn" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">' +
+      '<div class="modal-actions"><button class="button" value="cancel">Cancel</button><button class="button primary" value="ok">' +
       action +
       "</button></div></form>";
     document.body.append(d);
@@ -244,7 +244,7 @@
     );
   }
   function openForm(kind) {
-    const entity = inferEntity(kind);
+    let entity = inferEntity(kind);
     const schemas = {
       user: [
         ["Full name"],
@@ -458,15 +458,15 @@
     const actions =
       kind === "Review and grade"
         ? role === "ta"
-          ? '<button class="btn" type="button" data-modal-cancel>Cancel</button><button class="btn btn-primary" type="button" data-draft>Save feedback</button>'
-          : '<button class="btn" type="button" data-modal-cancel>Cancel</button><button class="btn" type="button" data-draft>Save draft</button><button class="btn btn-primary" type="button" data-publish>Publish</button>'
+          ? '<button class="button" type="button" data-modal-cancel>Cancel</button><button class="button primary" type="button" data-draft>Save feedback</button>'
+          : '<button class="button" type="button" data-modal-cancel>Cancel</button><button class="button" type="button" data-draft>Save draft</button><button class="button primary" type="button" data-publish>Publish</button>'
         : kind === "Take exam"
-          ? '<button class="btn" type="button" data-modal-cancel>Cancel</button><button class="btn" type="button">Previous</button><button class="btn" type="button">Next</button><button class="btn btn-primary" type="submit">Submit exam</button>'
-          : '<button class="btn" type="button" data-modal-cancel>Cancel</button><button class="btn btn-primary" type="submit">Save</button>';
+          ? '<button class="button" type="button" data-modal-cancel>Cancel</button><button class="button" type="button">Previous</button><button class="button" type="button">Next</button><button class="button primary" type="submit">Submit exam</button>'
+          : '<button class="button" type="button" data-modal-cancel>Cancel</button><button class="button primary" type="submit">Save</button>';
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       kind +
-      '</h2><button type="button" class="icon-btn close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body entity-modal-form">' +
+      '</h2><button type="button" class="icon-button close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body entity-modal-form">' +
       extra +
       inner +
       '<div class="modal-actions">' +
@@ -512,7 +512,7 @@
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       (row ? "Edit question" : "Add question") +
-      '</h2><button type="button" class="icon-btn close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body question-form"><label class="label">Question text<textarea class="input" name="questionText" required rows="3"></textarea></label><label class="label">Question type<select class="input" name="questionType"><option>Multiple Choice</option><option>True-False</option><option>Short Answer</option></select></label><div class="question-options"></div><label class="label">Marks<input class="input" name="questionMarks" type="number" min="1" step="1" required></label><div class="modal-actions"><button class="btn" type="button" data-question-cancel>Cancel</button><button class="btn btn-primary" type="submit">Save question</button></div></form>';
+      '</h2><button type="button" class="icon-button close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body question-form"><label class="label">Question text<textarea class="input" name="questionText" required rows="3"></textarea></label><label class="label">Question type<select class="input" name="questionType"><option>Multiple Choice</option><option>True-False</option><option>Short Answer</option></select></label><div class="question-options"></div><label class="label">Marks<input class="input" name="questionMarks" type="number" min="1" step="1" required></label><div class="modal-actions"><button class="button" type="button" data-question-cancel>Cancel</button><button class="button primary" type="submit">Save question</button></div></form>';
     document.body.append(d);
     const form = d.querySelector("form"),
       type = form.elements.questionType,
@@ -581,7 +581,7 @@
           ? form.querySelector('[name="correctChoice"]:checked').value
           : "";
       target.innerHTML =
-        '<td></td><td></td><td></td><td></td><td class="right"><button class="btn btn-ghost" type="button" data-question-edit>Edit</button><button class="btn btn-ghost" type="button" data-question-delete>Delete</button></td>';
+        '<td></td><td></td><td></td><td></td><td class="right"><button class="button ghost" type="button" data-question-edit>Edit</button><button class="button ghost" type="button" data-question-delete>Delete</button></td>';
       target.cells[0].textContent = q;
       target.cells[1].textContent = t;
       target.cells[2].textContent = answer;

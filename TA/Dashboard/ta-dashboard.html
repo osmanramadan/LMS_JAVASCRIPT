@@ -25,12 +25,11 @@
       />
       <aside class="sidebar">
         <div class="brand">
-          <span class="brand-logo">
-            <img
-              src="../../assets/Logo.png"
-              class="brand-logo"
-              alt=""
-          /></span>
+          <img
+            class="brand-logo"
+            src="../../assets/Logo.png"
+            alt=""
+          />
           <div>
             <div class="brand-name">LMS</div>
             <div class="brand-sub">Learning Management</div>
@@ -38,7 +37,7 @@
           <div class="sidebar-close">
             <label
               for="nav-toggle"
-              class="icon-btn"
+              class="icon-button"
             >
               <i class="fa-solid fa-xmark"></i
             ></label>
@@ -47,61 +46,59 @@
         <nav class="side-nav">
           <div class="nav-group">
             <p class="nav-title">WORKSPACE</p>
-            <div class="nav-list">
-              <a
-                href="ta-dashboard.html"
-                class="nav-link active"
-              >
-                <i class="fa-solid fa-table-cells-large"></i>
-                <span>Dashboard</span></a
-              >
-              <a
-                href="../Courses/Assigned-Courses/ta-assigned-courses.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-book-open"></i>
-                <span>Assigned Courses</span></a
-              >
-              <a
-                href="../Students/ta-students.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-users"></i>
-                <span>Students</span></a
-              >
-              <a
-                href="../Submissions/ta-submissions.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-clipboard-list"></i>
-                <span>Submissions</span></a
-              >
-              <a
-                href="../Feedback/ta-feedback.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Feedback</span></a
-              >
-              <a
-                href="../Announcements/ta-announcements.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Announcements</span></a
-              >
-              <a
-                href="../ta-profile.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-user"></i>
-                <span>Profile</span></a
-              >
-            </div>
+            <a
+              href="ta-dashboard.html"
+              class="nav-link active"
+            >
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span>Dashboard</span></a
+            >
+            <a
+              href="../Courses/Assigned-Courses/ta-assigned-courses.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-book-open"></i>
+              <span>Assigned Courses</span></a
+            >
+            <a
+              href="../Students/ta-students.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-users"></i>
+              <span>Students</span></a
+            >
+            <a
+              href="../Submissions/ta-submissions.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-clipboard-list"></i>
+              <span>Submissions</span></a
+            >
+            <a
+              href="../Feedback/ta-feedback.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Feedback</span></a
+            >
+            <a
+              href="../Announcements/ta-announcements.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Announcements</span></a
+            >
+            <a
+              href="../ta-profile.html"
+              class="nav-link"
+            >
+              <i class="fa-solid fa-user"></i>
+              <span>Profile</span></a
+            >
           </div>
         </nav>
         <div class="side-footer">
-          <details class="dropdown up">
+          <details class="dropdown opens-up">
             <summary class="role-toggle">
               <span class="role-icon">
                 <i class="fa-solid fa-shield-halved"></i
@@ -114,7 +111,9 @@
             </summary>
             <div class="menu">
               <a href="../../Admin/admin-dashboard.html">Administrator</a>
-              <a href="../../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../../Instructor/instructor-dashboard.html"
+                >Instructor</a
+              >
               <a href="ta-dashboard.html">Teaching Assistant</a>
               <a href="../../Student/student-dashboard.html">Student</a>
               <a href="../../index.html">Go to sign in</a>
@@ -128,13 +127,13 @@
             <div class="mobile-only">
               <label
                 for="nav-toggle"
-                class="icon-btn"
+                class="icon-button"
               >
                 <i class="fa-solid fa-bars"></i
               ></label>
             </div>
             <div class="divider"></div>
-            <nav class="breadcrumb">
+            <nav class="page-navigation">
               <button class="crumb-home">
                 <i class="fa-solid fa-table-cells-large"></i>
                 Workspace
@@ -152,20 +151,20 @@
                   value=""
               /></label>
             </div>
-            <div class="rel">
+            <div class="relative">
               <a
                 href="../Announcements/ta-announcements.html"
-                class="icon-btn"
+                class="icon-button"
               >
                 <i class="fa-solid fa-bell"></i
               ></a>
               <span class="dot-unread"></span>
             </div>
             <div class="divider tall"></div>
-            <div class="rel">
-              <details class="rel">
+            <div class="relative">
+              <details class="relative">
                 <summary class="profile-toggle">
-                  <span class="avatar t1">JW</span>
+                  <span class="avatar tone-blue">JW</span>
                   <span class="profile-text">
                     <strong class="block">James Wilson</strong>
                     <span class="block small muted"
@@ -186,8 +185,8 @@
           id="content"
           class="page"
         >
-          <div class="stack lg">
-            <div class="spread wrap">
+          <div class="stack large">
+            <div class="spread">
               <div>
                 <h1 class="page-title">TA Dashboard</h1>
                 <p class="muted">
@@ -199,102 +198,8 @@
               </div>
             </div>
             <section class="hero">
-              <svg
-                viewBox="0 0 450 180"
-                class="hero-art"
-                preserveAspectRatio="xMaxYMid slice"
-              >
-                <defs>
-                  <pattern
-                    id="blueprint-grid"
-                    width="21"
-                    height="21"
-                    patternUnits="userSpaceOnUse"
-                  >
-                    <path
-                      d="M21 0H0v21"
-                      fill="none"
-                      stroke="#a7bfd8"
-                      stroke-opacity=".13"
-                    ></path>
-                  </pattern>
-                  <linearGradient id="grid-fade">
-                    <stop stop-color="#243b53"></stop>
-                    <stop
-                      offset=".8"
-                      stop-color="#243b53"
-                      stop-opacity="0"
-                    ></stop>
-                  </linearGradient>
-                </defs>
-                <path
-                  fill="url(#blueprint-grid)"
-                  d="M0 0h450v180H0z"
-                ></path>
-                <path
-                  fill="url(#grid-fade)"
-                  d="M0 0h450v180H0z"
-                ></path>
-                <g
-                  fill="none"
-                  stroke="#91abc8"
-                  stroke-opacity=".45"
-                >
-                  <path d="m243 101 91-44 91 44-91 45-91-45Z"></path>
-                  <path d="m243 101 0 15 91 46 91-45v-16M334 146v16"></path>
-                  <path
-                    stroke-dasharray="3 5"
-                    d="M334 2v175M216 101h230M273 48h122M270 127v30m128-34v34"
-                  ></path>
-                  <circle
-                    cx="334"
-                    cy="98"
-                    r="77"
-                    stroke-dasharray="4 6"
-                  ></circle>
-                  <circle
-                    cx="334"
-                    cy="98"
-                    r="62"
-                    stroke-opacity=".23"
-                  ></circle>
-                  <path
-                    d="m282 91 0-24 52-24 52 24v24l-52 26-52-26Z M282 67l52 25 52-25 M334 92v25"
-                  ></path>
-                </g>
-                <g
-                  fill="#2b4561"
-                  stroke="#e9b44c"
-                  stroke-width="1.35"
-                >
-                  <path d="m273 63 61-28 61 28-61 29-61-29Z"></path>
-                  <path d="M296 74v23c16 14 59 14 76 0V74 M395 63v27"></path>
-                  <circle
-                    cx="395"
-                    cy="93"
-                    r="2"
-                    fill="#e9b44c"
-                  ></circle>
-                </g>
-                <g fill="#e9b44c">
-                  <circle
-                    cx="243"
-                    cy="101"
-                    r="2.5"
-                  ></circle>
-                  <circle
-                    cx="425"
-                    cy="101"
-                    r="2.5"
-                  ></circle>
-                  <circle
-                    cx="334"
-                    cy="162"
-                    r="2.5"
-                  ></circle>
-                </g>
-              </svg>
-              <div class="rel">
+              <img class="hero-art" src="../../assets/hero-art.svg" alt="" aria-hidden="true" />
+              <div class="relative">
                 <p class="hero-eyebrow">
                   <span class="dot"></span>ACADEMIC OVERVIEW
                 </p>
@@ -306,7 +211,7 @@
                 <div class="actions">
                   <a
                     href="../Courses/Assigned-Courses/ta-assigned-courses.html"
-                    class="btn btn-gold"
+                    class="button gold"
                   >
                     <i class="fa-solid fa-book-open"></i>
                     View assigned courses</a
@@ -316,7 +221,7 @@
             </section>
             <section class="metrics">
               <article class="card metric">
-                <span class="icon-box t1">
+                <span class="icon-box tone-blue">
                   <i class="fa-solid fa-book-open"></i
                 ></span>
                 <p class="metric-label">Assigned Courses</p>
@@ -324,7 +229,7 @@
                 <p class="muted">Teaching workspace</p>
               </article>
               <article class="card metric">
-                <span class="icon-box t2">
+                <span class="icon-box tone-purple">
                   <i class="fa-solid fa-users"></i
                 ></span>
                 <p class="metric-label">Total Students</p>
@@ -332,7 +237,7 @@
                 <p class="muted">Across assigned courses</p>
               </article>
               <article class="card metric">
-                <span class="icon-box t3">
+                <span class="icon-box tone-teal">
                   <i class="fa-solid fa-clipboard-list"></i
                 ></span>
                 <p class="metric-label">Pending Submissions</p>
@@ -340,7 +245,7 @@
                 <p class="muted">Awaiting review</p>
               </article>
               <article class="card metric">
-                <span class="icon-box t4">
+                <span class="icon-box tone-gold">
                   <i class="fa-solid fa-check"></i
                 ></span>
                 <p class="metric-label">Reviewed Submissions</p>
@@ -348,32 +253,32 @@
                 <p class="muted">Review completed</p>
               </article>
             </section>
-            <div class="grid two">
-              <section class="card pad">
-                <div class="spread wrap">
+            <div class="grid columns-2">
+              <section class="card padded">
+                <div class="spread">
                   <div>
                     <h2 class="section-title">Assigned course progress</h2>
                   </div>
                   <a
                     href="../Courses/Assigned-Courses/ta-assigned-courses.html"
-                    class="btn btn-ghost"
+                    class="button ghost"
                   >
                     View courses</a
                   >
                 </div>
                 <button class="course-row">
-                  <span class="icon-box t1">
+                  <span class="icon-box tone-blue">
                     <i class="fa-solid fa-book-open"></i
                   ></span>
                   <span class="grow">
                     <strong>Introduction to Data Science</strong>
-                    <span class="block mt">
+                    <span class="block margin-top">
                       <div
                         class="progress"
                         role="progressbar"
                       >
                         <div
-                          class="progress-fill c1"
+                          class="progress-fill"
                           style="width: 10%"
                         ></div></div></span
                   ></span>
@@ -381,18 +286,18 @@
                   <i class="fa-solid fa-chevron-right"></i>
                 </button>
                 <button class="course-row">
-                  <span class="icon-box t2">
+                  <span class="icon-box tone-purple">
                     <i class="fa-solid fa-book-open"></i
                   ></span>
                   <span class="grow">
                     <strong>UX Design Fundamentals</strong>
-                    <span class="block mt">
+                    <span class="block margin-top">
                       <div
                         class="progress"
                         role="progressbar"
                       >
                         <div
-                          class="progress-fill c1"
+                          class="progress-fill"
                           style="width: 0%"
                         ></div></div></span
                   ></span>
@@ -400,8 +305,8 @@
                   <i class="fa-solid fa-chevron-right"></i>
                 </button>
               </section>
-              <section class="card pad">
-                <div class="spread wrap">
+              <section class="card padded">
+                <div class="spread">
                   <div>
                     <h2 class="section-title">Submissions to review</h2>
                   </div>
@@ -415,13 +320,13 @@
                   <i class="fa-solid fa-chevron-right"></i>
                 </button>
               </section>
-              <section class="card pad">
-                <div class="spread wrap">
+              <section class="card padded">
+                <div class="spread">
                   <div>
                     <h2 class="section-title">Recent feedback</h2>
                   </div>
                 </div>
-                <div class="list-row between">
+                <div class="list-row space-between">
                   <div>
                     <strong>User Research Plan</strong>
                     <p class="muted">Ethan Davis · Dec 22, 2026</p>
@@ -430,7 +335,7 @@
                     <span class="badge-dot"></span>Reviewed</span
                   >
                 </div>
-                <div class="list-row between">
+                <div class="list-row space-between">
                   <div>
                     <strong>Data Visualization Reflection</strong>
                     <p class="muted">Sophie Chen · Dec 18, 2026</p>
@@ -440,20 +345,20 @@
                   >
                 </div>
               </section>
-              <section class="card pad">
-                <div class="spread wrap">
+              <section class="card padded">
+                <div class="spread">
                   <div>
                     <h2 class="section-title">Recent announcements</h2>
                   </div>
                 </div>
-                <div class="list-row col">
+                <div class="list-row column">
                   <strong>Spring term enrollment is open</strong>
                   <p class="muted">
                     Explore available courses and review the upcoming academic
                     schedule.
                   </p>
                 </div>
-                <div class="list-row col">
+                <div class="list-row column">
                   <strong>Review session this week</strong>
                   <p class="muted">
                     Bring your questions about the first two modules to the
@@ -461,8 +366,8 @@
                   </p>
                 </div>
               </section>
-              <section class="card pad span-2">
-                <div class="spread wrap">
+              <section class="card padded span-2">
+                <div class="spread">
                   <div>
                     <h2 class="section-title">Students requiring attention</h2>
                     <p class="muted">
@@ -471,14 +376,14 @@
                   </div>
                   <a
                     href="../Students/ta-students.html"
-                    class="btn btn-ghost"
+                    class="button ghost"
                   >
                     View students</a
                   >
                 </div>
-                <div class="rows mt">
+                <div class="rows margin-top">
                   <div class="list-row">
-                    <span class="avatar small t1">MT</span>
+                    <span class="avatar small tone-blue">MT</span>
                     <span>Mia Thompson</span>
                     <span class="badge warning">
                       <span class="badge-dot"></span>Pending</span
@@ -495,5 +400,6 @@
         class="sr-only"
       ></div>
     </div>
-  <script src="../../js/app.js"></script></body>
+    <script src="../../js/app.js"></script>
+  </body>
 </html>
