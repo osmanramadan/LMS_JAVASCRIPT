@@ -177,9 +177,17 @@
     <div role="status" class="sr-only"></div>
   </div>
 
-  <script src="../js/Admin.js"></script>
 
   <script>
+
+    function getUsers() {
+
+      let data = JSON.parse(localStorage.getItem("users")) || []
+
+      return data;
+
+    }
+
 
     let addUserForm = document.getElementById("addUserForm")
 
