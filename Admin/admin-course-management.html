@@ -25,11 +25,12 @@
       />
       <aside class="sidebar">
         <div class="brand">
-          <img
-            class="brand-logo"
-            src="../assets/Logo.png"
-            alt=""
-          />
+          <span class="brand-logo">
+            <img
+              src="../assets/Logo.png"
+              class="brand-logo"
+              alt=""
+          /></span>
           <div>
             <div class="brand-name">LMS</div>
             <div class="brand-sub">Learning Management</div>
@@ -37,7 +38,7 @@
           <div class="sidebar-close">
             <label
               for="nav-toggle"
-              class="icon-button"
+              class="icon-btn"
             >
               <i class="fa-solid fa-xmark"></i
             ></label>
@@ -46,76 +47,80 @@
         <nav class="side-nav">
           <div class="nav-group">
             <p class="nav-title">WORKSPACE</p>
-            <a
-              href="admin-dashboard.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-table-cells-large"></i>
-              <span>Dashboard</span></a
-            >
-            <a
-              href="admin-user-management.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-users"></i>
-              <span>User Management</span></a
-            >
-            <a
-              href="admin-course-management.html"
-              class="nav-link active"
-            >
-              <i class="fa-solid fa-book-open"></i>
-              <span>Course Management</span></a
-            >
-            <a
-              href="admin-enrollments.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-clipboard-list"></i>
-              <span>Enrollments</span></a
-            >
-            <a
-              href="admin-announcements.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-bullhorn"></i>
-              <span>Announcements</span></a
-            >
+            <div class="nav-list">
+              <a
+                href="admin-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="admin-user-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-users"></i>
+                <span>User Management</span></a
+              >
+              <a
+                href="admin-course-management.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>Course Management</span></a
+              >
+              <a
+                href="admin-enrollments.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Enrollments</span></a
+              >
+              <a
+                href="admin-announcements.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span></a
+              >
+            </div>
           </div>
           <div class="nav-group">
             <p class="nav-title">SYSTEM</p>
-            <a
-              href="admin-reports.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-chart-column"></i>
-              <span>Reports</span></a
-            >
-            <a
-              href="admin-system-activity.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-wave-square"></i>
-              <span>System Activity</span></a
-            >
-            <a
-              href="admin-backup-restore.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-box-archive"></i>
-              <span>Backup &amp; Restore</span></a
-            >
-            <a
-              href="admin-settings.html"
-              class="nav-link"
-            >
-              <i class="fa-solid fa-gear"></i>
-              <span>Settings</span></a
-            >
+            <div class="nav-list">
+              <a
+                href="admin-reports.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span></a
+              >
+              <a
+                href="admin-system-activity.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-wave-square"></i>
+                <span>System Activity</span></a
+              >
+              <a
+                href="admin-backup-restore.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-box-archive"></i>
+                <span>Backup &amp; Restore</span></a
+              >
+              <a
+                href="admin-settings.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span></a
+              >
+            </div>
           </div>
         </nav>
         <div class="side-footer">
-          <details class="dropdown opens-up">
+          <details class="dropdown up">
             <summary class="role-toggle">
               <span class="role-icon">
                 <i class="fa-solid fa-shield-halved"></i
@@ -142,13 +147,13 @@
             <div class="mobile-only">
               <label
                 for="nav-toggle"
-                class="icon-button"
+                class="icon-btn"
               >
                 <i class="fa-solid fa-bars"></i
               ></label>
             </div>
             <div class="divider"></div>
-            <nav class="page-navigation">
+            <nav class="breadcrumb">
               <button class="crumb-home">
                 <i class="fa-solid fa-table-cells-large"></i>
                 Workspace
@@ -166,20 +171,20 @@
                   value=""
               /></label>
             </div>
-            <div class="relative">
+            <div class="rel">
               <a
                 href="admin-announcements.html"
-                class="icon-button"
+                class="icon-btn"
               >
                 <i class="fa-solid fa-bell"></i
               ></a>
               <span class="dot-unread"></span>
             </div>
             <div class="divider tall"></div>
-            <div class="relative">
-              <details class="relative">
+            <div class="rel">
+              <details class="rel">
                 <summary class="profile-toggle">
-                  <span class="avatar tone-blue">AM</span>
+                  <span class="avatar t1">AM</span>
                   <span class="profile-text">
                     <strong class="block">Alex Morgan</strong>
                     <span class="block small muted">Administrator</span></span
@@ -206,7 +211,7 @@
               <div class="actions">
                 <button
                   type="button"
-                  class="button"
+                  class="btn"
                 >
                   Categories
                 </button>
@@ -222,7 +227,7 @@
                 <a href="/Admin/admin-course-add.html">
                   <button
                   type="button"
-                  class="button primary"
+                  class="btn btn-primary"
                 >
                   <i class="fa-solid fa-plus"></i>
                   Create course
@@ -289,13 +294,13 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           View
                         </button>
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           Edit
                         </button>
@@ -317,13 +322,13 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           View
                         </button>
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           Edit
                         </button>
@@ -345,13 +350,13 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           View
                         </button>
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           Edit
                         </button>
@@ -373,13 +378,13 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           View
                         </button>
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           Edit
                         </button>
@@ -401,13 +406,13 @@
                       <td class="right">
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           View
                         </button>
                         <button
                           type="button"
-                          class="button ghost"
+                          class="btn btn-ghost"
                         >
                           Edit
                         </button>
@@ -425,6 +430,6 @@
         class="sr-only"
       ></div>
     </div>
-    <script src="../js/app.js"></script>
-  </body>
+  
+</body>
 </html>
