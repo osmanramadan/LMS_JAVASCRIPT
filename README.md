@@ -1,49 +1,50 @@
 # LMS JavaScript Front-End
 
-A static Learning Management System (LMS) interface built with plain HTML, CSS, and vanilla JavaScript. There is no framework, package manager, build step, or backend required.
-
-## Run the project
-
-Open `index.html` in a modern browser, then choose one of the demo workspaces. You can also open a role page directly from its folder. The demo links and forms are client-side only; changes are validated or shown in dialogs but are not stored after a reload.
+A Learning Management System interface built with HTML, CSS, and vanilla JavaScript. It includes demo workspaces for administrators, instructors, teaching assistants, and students. No build step or package installation is required.
 
 ## Project structure
 
 ```text
 .
-├── index.html                 Sign-in and demo workspace links
-├── style/
-│   └── styles.css             Shared layout, components, and responsive styles
+├── index.html             Sign-in screen and demo workspace links
+├── Admin/                 Administrator pages
+├── Instructor/            Instructor pages
+├── TA/                    Teaching assistant pages and page scripts
+├── Student/               Student pages
+├── style/styles.css       Shared styles and responsive layouts
 ├── js/
-│   ├── app.js                 Dialogs and front-end interactions
-│   ├── classes.js             JavaScript model classes
-│   └── scripts.js             Existing script entry point
-├── assets/                    Logo and other static assets
-├── data/                      Project data files
-├── Admin/                     Administrator pages
-├── Instructor/                Instructor pages
-├── TA/                        Teaching assistant pages
-└── Student/                   Student pages
+│   ├── app.js             Shared dialogs, interactions, and seed loading
+│   ├── classes.js         LMS data models
+│   ├── scripts.js         Legacy placeholder script
+│   └── Student/           Student page scripts
+├── data/                  JSON seed records
+├── assets/                Logo, dashboard artwork, and chart images
+└── REQS/                  Requirements and workflow diagrams
 ```
-
-Pages use Font Awesome 6.5.2 and Inter from external CDNs. An internet connection is needed to load those assets; the local HTML and CSS do not need a build process.
 
 ## Workspaces
 
-Each role folder has its own dashboard, sidebar, and page set:
+- **Administrator** manages users, courses, categories, enrollments, and announcements. The workspace also includes reports, activity, backup and restore, and settings pages.
+- **Instructor** views assigned courses and manages course content, assignments, exams, questions, announcements, and grading.
+- **Teaching Assistant** views assigned courses and students, reviews submissions, and provides feedback.
+- **Student** explores courses, views lessons and progress, submits assignments, takes exams, and views grades and certificates.
 
-- **Administrator:** dashboard, user management, course management, enrollments, announcements, reports, system activity, backup and restore, and settings. Course categories are opened from Course Management.
-- **Instructor:** dashboard, assigned courses, course content, assignments, exams, students, grades, announcements, and profile.
-- **Teaching Assistant:** dashboard, assigned courses, submissions and feedback, students, announcements, and profile.
-- **Student:** dashboard, course discovery and enrollment, courses, assignments, exams, grades, progress, certificates, notifications, and profile.
+List pages link to detail pages named `{role}-{entity}-view.html`. Where editing is available, forms use `{role}-{entity}-edit.html`. Some TA pages live in nested folders with their own scripts.
 
-List pages are named for their role and section, for example `admin-course-management.html` or `student-assignments.html`. Entity detail pages use `{role}-{entity}-view.html`; available edit forms use `{role}-{entity}-edit.html`.
+## Data and browser storage
 
-## Shared interactions
+The `data/` directory contains sample users, course categories, courses, modules, lessons, enrollments, assignments, submissions, exams, questions, exam attempts, lesson progress, notifications, and certificates. Records use IDs to link related data. For example, a lesson references its course and module, and an exam attempt references its student and exam.
 
-`js/app.js` provides native `<dialog>` modals with close and cancel controls. Add and create dialogs use fields for their entity, including course, user, module, lesson, resource, assignment, exam, and announcement data. Exam question dialogs support Multiple Choice, True-False, and Short Answer questions with a correct answer and marks. Other dialogs cover enrollment confirmation, assignment submission, exam preview and attempt, and submission review or feedback.
+`js/app.js` fetches the seed files and initializes missing collections in `localStorage`. Existing stored collections take precedence over the seed data. To reload updated seeds, clear this site's local storage in the browser developer tools, then reopen the Administrator dashboard.
 
-The interface uses sample records for demonstration. Forms apply browser required-field validation, but there is no persistence, authentication, grading service, or server-side permission enforcement. The pages and role-specific controls illustrate the intended workflow; they are not a production LMS backend.
+The shared loader uses paths relative to the current page. On nested TA pages, these paths can fail to resolve. Initialize storage from a top-level role page first. Some TA page scripts also load their own collections using paths relative to their page.
 
-## Styling
+The data and sign-in screen are for demonstration. There is no application backend, real authentication, or server-side permission enforcement. Some forms only validate input or display a confirmation, and changes are not consistently persisted. Do not use the sample passwords as real credentials.
 
-Shared design tokens, navigation, cards, tables, controls, dialogs, and responsive breakpoints are in `style/styles.css`. New pages reuse those classes and the existing role-specific sidebar and topbar.
+## Interface and assets
+
+`style/styles.css` contains the shared colors, typography, navigation, cards, tables, buttons, dialogs, and responsive breakpoints. HTML and page scripts use the same class names, including `button primary`, `icon-button`, `tone-blue`, and `margin-top`.
+
+Dialogs use the native `<dialog>` element. Question forms support multiple choice, true/false, and short answer, with a correct answer and marks. The interface also includes enrollment, submission, exam, and feedback dialogs.
+
+Dashboard artwork and charts are loaded through `<img>` elements from `assets/hero-art.svg`, `assets/admin-dashboard-chart.svg`, and `assets/admin-reports-chart.svg`. The same hero artwork is shared across role dashboards.
