@@ -26,7 +26,7 @@
 
 
     if (userByID == undefined || userByID == null) {
-      window.location.href = "/admin/admin-user-management.html"
+      window.location.href = "/Admin/admin-user-management.html"
 
     }
 
@@ -240,7 +240,7 @@
 
     let editing = document.getElementById("editing")
 
-    editing.innerHTML = `<a  class="btn btn-primary" href="/admin/admin-user-edit.html?id=${params.get("id")}">
+    editing.innerHTML = `<a  class="btn btn-primary" href="/Admin/admin-user-edit.html?id=${params.get("id")}">
         Edit user
         </a>
         <button class="btn" id="changeStatus" type="button" data-toggle-user>
