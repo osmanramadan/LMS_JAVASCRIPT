@@ -673,3 +673,16 @@ window.addEventListener("load", async () => {
   if (!localStorage.getItem("submissions"))
     localStorage.setItem("submissions", JSON.stringify(submissions));
 });
+
+const currentDate = new Date().toLocaleDateString("en-US", {
+  weekday: "short",
+  month: "short",
+  day: "numeric",
+  year: "numeric",
+});
+
+let currentDateElements = document.getElementsByClassName("current-date");
+
+for (let element of currentDateElements) {
+  element.innerText = currentDate;
+}
