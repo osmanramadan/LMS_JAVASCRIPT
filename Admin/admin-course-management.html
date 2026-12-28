@@ -209,12 +209,16 @@
                 <p class="muted">5 records in this view.</p>
               </div>
               <div class="actions">
-                <button
+           
+
+                <a href="/Admin/admin-category-management.html">
+                       <button
                   type="button"
                   class="btn button"
                 >
                   Categories
                 </button>
+                </a>
                 <a href="/Admin/admin-category-add.html">
                     <button
                   type="button"
@@ -261,7 +265,7 @@
                   value=""
               /></label>
             </div>
-            <div class="card flush">
+              <div class="card flush">
               <div class="table-wrap">
                 <table class="table">
                   <thead>
@@ -269,159 +273,42 @@
                       <th scope="col">
                         <button class="sort">Name ↕</button>
                       </th>
-                      <th scope="col">category</th>
-                      <th scope="col">instructor</th>
+                      <th scope="col">Category</th>
+                      <th scope="col">Instructor</th>
                       <th scope="col">Students</th>
-                      <th scope="col">status</th>
-                      <th scope="col">Date</th>
+                      <th scope="col">Status</th>
+                      <th class="right">Date</th>
                       <th class="right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody class="rows">
-                    <tr>
-                      <td>
-                        <span class="strong">Introduction to Data Science</span>
-                      </td>
-                      <td>Data Science</td>
-                      <td>Olivia Bennett</td>
-                      <td>5</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td>Oct 25, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">UX Design Fundamentals</span>
-                      </td>
-                      <td>Design</td>
-                      <td>Olivia Bennett</td>
-                      <td>4</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td>Nov 7, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Web Development Essentials</span>
-                      </td>
-                      <td>Technology</td>
-                      <td>Olivia Bennett</td>
-                      <td>3</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td>Nov 19, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Business Analytics</span>
-                      </td>
-                      <td>Business</td>
-                      <td>Olivia Bennett</td>
-                      <td>2</td>
-                      <td>
-                        <span class="badge warning">
-                          <span class="badge-dot"></span>Draft</span
-                        >
-                      </td>
-                      <td>Dec 14, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Visual Communication</span>
-                      </td>
-                      <td>Design</td>
-                      <td>Olivia Bennett</td>
-                      <td>0</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td>Dec 6, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
+                  <tbody
+                    class="rows"
+                    id="tbdata"
+                  >
+                    <div id="users-view-msg"></div>
                   </tbody>
                 </table>
               </div>
+              <div class="pager">
+                <span>Page 1 of 2</span>
+                <div class="actions">
+                  <button
+                    type="button"
+                    disabled=""
+                    class="button"
+                  >
+                    Previous
+                  </button>
+                  <button
+                    type="button"
+                    class="button"
+                  >
+                    Next
+                  </button>
+                </div>
+              </div>
             </div>
+           
           </div>
         </main>
       </div>
@@ -430,6 +317,93 @@
         class="sr-only"
       ></div>
     </div>
-  
+      <script>
+      function getCourses() {
+        let data = JSON.parse(localStorage.getItem("courses")) || [];
+
+        return data;
+      }
+      let crs = getCourses();
+
+      let tbdata = document.getElementById("tbdata");
+
+      crs.forEach((elm) => {
+        let tr = document.createElement("tr");
+
+        tr.innerHTML = `
+                      <td>
+                        <span class="person">
+                          <span class="avatar"><img class="person_avr" src=${elm.course_img}/></span>
+                          ${elm.name}
+                        </span
+                        >
+                      </td>
+                      <td>${elm.categoryId}</td>
+                      <td>${elm.instructor_id}</td>
+                      <td>
+
+                          <span>${elm.stud_nums_now}</span>
+                      </td>
+                      <td>
+                           <span>${elm.status}</span>
+                      </td>
+                      <td>${new Date(elm.created_at).toLocaleString("en-EG", {
+                        timeZone: "Africa/Cairo",
+                      })}</td>
+                      <td class="right">
+                          <button
+                           data-id=${elm.id}
+                          type="button"
+                          class="button ghost"
+                          id="del_usr"
+
+                        >
+                          Delete
+                        </button>
+                        <a href="/Admin/admin-user-view.html?id=${elm.id}
+                        ">
+                            <button
+                          type="button"
+                          class="button ghost"
+                        >
+                          View
+                        </button>
+                          </a>
+
+                      <a href="/Admin/admin-user-edit.html?id=${elm.id}
+                        ">
+
+                            <button
+                          type="button"
+                          class="button ghost"
+                        >
+                          Edit
+                        </button>
+                          </a>
+                      </td>
+                    `;
+
+        tbdata.appendChild(tr);
+      });
+
+      const rows = document.querySelectorAll("tbody tr"); // or your HTMLCollection
+
+      for (const row of rows) {
+        let btnDel = row.children[6].children[0];
+
+        btnDel.addEventListener("click", () => {
+          if (window.confirm("Are You Sure To Delete?")) {
+            let crsBeforeUpdate = getCourses();
+
+            let crsWithOutOne = crsBeforeUpdate.filter(
+              (e) => e.id != btnDel.dataset.id,
+            );
+
+            localStorage.setItem("courses", JSON.stringify([...crsWithOutOne]));
+            window.location.reload();
+          }
+        });
+      }
+    </script>
 </body>
 </html>
