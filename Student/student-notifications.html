@@ -206,52 +206,51 @@
             <div class="page-head">
               <div>
                 <h1 class="page-title">Notifications</h1>
-                <p class="muted">2 records in this view.</p>
+                <p
+                  class="muted"
+                  id="notifications-count"
+                >
+                  2 records in this view.
+                </p>
               </div>
             </div>
             <div class="actions">
               <input
+                id="notifications-search"
                 placeholder="Search notifications…"
                 class="input search-input"
                 value=""
               />
-              <select class="input auto">
-                <option value="">All audiences</option>
-                <option>Everyone</option>
-                <option>Administrator</option>
-                <option>Instructor</option>
-                <option>Teaching Assistant</option>
-                <option>Student</option>
+              <select
+                id="notifications-status"
+                class="input auto"
+              >
+                <option value="all">All statuses</option>
+                <option value="read">Read</option>
+                <option value="unread">Unread</option>
               </select>
-              <select class="input auto">
-                <option value="">All statuses</option>
-                <option>Published</option>
-              </select>
-              <label class="field-inline"
-                >From
-                <input
-                  class="input auto"
-                  type="date"
-                  value=""
-              /></label>
               <button
                 type="button"
                 class="button"
+                id="mark-all-read"
               >
                 Mark all read
               </button>
             </div>
-            <div class="card flush">
+            <div
+              class="card flush"
+              id="notifications-container"
+            >
               <div class="table-wrap">
                 <table class="table">
                   <thead>
                     <tr>
-                      <th scope="col">
+                      <th>
                         <button class="sort">Name ↕</button>
                       </th>
-                      <th scope="col">audience</th>
-                      <th scope="col">Date</th>
-                      <th scope="col">status</th>
+                      <th>audience</th>
+                      <th>Date</th>
+                      <th>status</th>
                       <th class="right">Actions</th>
                     </tr>
                   </thead>
@@ -274,27 +273,7 @@
                           type="button"
                           class="button ghost"
                         >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Review session this week</span>
-                      </td>
-                      <td>Everyone</td>
-                      <td>Dec 23, 2026</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
+                          mark as read
                         </button>
                       </td>
                     </tr>
@@ -310,6 +289,7 @@
         class="sr-only"
       ></div>
     </div>
+    <script src="../js/Student/notifications.js"></script>
     <script src="../js/app.js"></script>
   </body>
 </html>

@@ -28,10 +28,10 @@ const displayCertificates = () => {
         <table class="table">
             <thead>
             <tr>
-                <th scope="col">Course</th>
-                <th scope="col">Certificate ID</th>
-                <th scope="col">Issued date</th>
-                <th scope="col" class="right">Actions</th>
+                <th>Course</th>
+                <th>Certificate ID</th>
+                <th>Issued date</th>
+                <th class="right">Actions</th>
             </tr>
             </thead>
              <tbody class="rows">
