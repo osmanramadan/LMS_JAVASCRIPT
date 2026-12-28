@@ -686,3 +686,18 @@ let currentDateElements = document.getElementsByClassName("current-date");
 for (let element of currentDateElements) {
   element.innerText = currentDate;
 }
+
+const dotUnread = document.getElementsByClassName("dot-unread");
+const userId = JSON.parse(sessionStorage.getItem("profile")).id;
+
+const notifications = JSON.parse(localStorage.getItem("notifications")).filter(
+  (n) => n.student_id == userId,
+);
+
+const unread = notifications.filter((not) => not.is_read === false);
+
+if (unread.length === 0) {
+  for (let i = 0; i < dotUnread.length; i++) {
+    dotUnread[i].style.display = "none";
+  }
+}
