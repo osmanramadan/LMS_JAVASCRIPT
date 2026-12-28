@@ -52,6 +52,34 @@ summary {
   -webkit-clip-path: inset(50%);
   clip-path: inset(50%);
 }
+/* for admin */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  font-weight: 600;
+}
+.btn:hover {
+  background: var(--canvas);
+}
+.btn-primary {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--rail);
+}
+
+
+
+
 .logo {
   width: 140px;
   height: 140px;
