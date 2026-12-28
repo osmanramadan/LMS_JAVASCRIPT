@@ -4,6 +4,7 @@
     "student_id": 6,
     "course_id": 103,
     "certificate_id": "LMS-2027-0001",
-    "issued_at": "2027-05-02T10:00:00.000Z"
+    "issued_at": "2027-05-02T10:00:00.000Z",
+    "certificate_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpjRp4FXe9Y2FawSf8EYmqQ9fRiL6NAPaMg4WBHVFOiA&s"
   }
 ]
