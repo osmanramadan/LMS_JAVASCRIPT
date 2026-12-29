@@ -285,7 +285,6 @@ export class Notification {
     id,
     student_id,
     title,
-    message,
     type,
     related_id = null,
     is_read = false,
@@ -294,7 +293,6 @@ export class Notification {
     this.id = id;
     this.student_id = student_id;
     this.title = title;
-    this.message = message;
     this.type = type;
     this.related_id = related_id;
     this.is_read = is_read;
