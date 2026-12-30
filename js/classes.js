@@ -266,6 +266,7 @@ export class Submission {
     grade = null,
     feedback = "",
     evaluated_at = null,
+    is_published = false,
   ) {
     this.id = id;
     this.student_id = student_id;
@@ -277,6 +278,7 @@ export class Submission {
     this.grade = grade;
     this.feedback = feedback;
     this.evaluated_at = evaluated_at;
+    this.is_published = is_published;
   }
 }
 
