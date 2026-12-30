@@ -77,9 +77,6 @@ summary {
   background: var(--rail);
 }
 
-
-
-
 .logo {
   width: 140px;
   height: 140px;
@@ -392,6 +389,9 @@ summary::-webkit-details-marker {
 }
 .button:hover {
   background: var(--canvas);
+}
+.button:disabled {
+  cursor: not-allowed;
 }
 .primary {
   background: var(--navy);
@@ -742,6 +742,10 @@ summary::-webkit-details-marker {
 .warning {
   background: #fcf1da;
   color: #784c0d;
+}
+.unread {
+  background: rgb(255, 227, 227);
+  color: rgb(229, 30, 30);
 }
 .info {
   background: #eaf1fb;

@@ -9,7 +9,8 @@
     "status": "graded",
     "grade": 18,
     "feedback": "Good explanation. Add more examples.",
-    "evaluated_at": "2027-04-24T10:00:00.000Z"
+    "evaluated_at": "2027-04-24T10:00:00.000Z",
+    "is_published": true
   },
   {
     "id": 2,
@@ -21,6 +22,7 @@
     "status": "submitted",
     "grade": null,
     "feedback": "",
-    "evaluated_at": null
+    "evaluated_at": null,
+    "is_published": false
   }
 ]

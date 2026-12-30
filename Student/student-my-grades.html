@@ -206,70 +206,16 @@
             <div class="page-head">
               <div>
                 <h1 class="page-title">My Grades</h1>
-                <p class="muted">1 record in this view.</p>
+                <p
+                  class="muted"
+                  id="grades-count"
+                ></p>
               </div>
             </div>
-            <div class="actions">
-              <input
-                placeholder="Search my grades…"
-                class="input search-input"
-                value=""
-              />
-              <select class="input auto">
-                <option value="">All statuses</option>
-                <option>Reviewed</option>
-              </select>
-              <label class="field-inline"
-                >From
-                <input
-                  class="input auto"
-                  type="date"
-                  value=""
-              /></label>
-            </div>
-            <div class="card flush">
-              <div class="table-wrap">
-                <table class="table">
-                  <thead>
-                    <tr>
-                      <th scope="col">
-                        <button class="sort">assignment ↕</button>
-                      </th>
-                      <th scope="col">Date</th>
-                      <th scope="col">status</th>
-                      <th scope="col">grade</th>
-                      <th scope="col">Publication</th>
-                      <th class="right">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody class="rows">
-                    <tr>
-                      <td>Data Visualization Reflection</td>
-                      <td>Dec 18, 2026</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Reviewed</span
-                        >
-                      </td>
-                      <td>92</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
+            <div
+              class="card flush"
+              id="grades-container"
+            ></div>
           </div>
         </main>
       </div>
@@ -278,6 +224,7 @@
         class="sr-only"
       ></div>
     </div>
+    <script src="../js/Student/grades.js"></script>
     <script src="../js/app.js"></script>
   </body>
 </html>

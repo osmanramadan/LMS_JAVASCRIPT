@@ -143,19 +143,25 @@
                 <button type="button" class="btn button">
                   Categories
                 </button>
-              </a>
-              <a href="/Admin/admin-category-add.html">
-                <button type="button" class="btn btn-primary">
-                  <i class="fa-solid fa-plus"></i>
-                  Create Category
-                </button>
-              </a>
-              <a href="/Admin/admin-course-add.html">
-                <button type="button" class="btn btn-primary">
-                  <i class="fa-solid fa-plus"></i>
-                  Create course
-                </button>
-              </a>
+                <a href="/Admin/admin-category-add.html">
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                    Create Category
+                  </button>
+                </a>
+                <a href="/Admin/admin-course-add.html">
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                    Create course
+                  </button>
+                </a>
+              </div>
             </div>
           </div>
           <div class="actions">
@@ -196,46 +202,86 @@
                 </tbody>
               </table>
             </div>
-            <div class="pager">
-              <span>Page 1 of 2</span>
-              <div class="actions">
-                <button type="button" disabled="" class="button">
-                  Previous
-                </button>
-                <button type="button" class="button">
-                  Next
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </main>
-    </div>
-    <div role="status" class="sr-only"></div>
-  </div>
-  <script>
-
-
-    function getCourses() {
-      let data = JSON.parse(localStorage.getItem("courses")) || [];
-
-      return data;
-    }
-
-    
-  
-    
-    let crs = getCourses();
-
-    let tbdata = document.getElementById("tbdata");
-
-    crs.forEach( (elm) => {
-      let tr = document.createElement("tr");
-
-    
-
-      tr.innerHTML = `
+            <div class="card flush">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>
+                        <button class="sort">Name ↕</button>
+                      </th>
+                      <th>category</th>
+                      <th>instructor</th>
+                      <th>Students</th>
+                      <th>status</th>
+                      <th>Date</th>
+                      <th class="right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody class="rows">
+                    <tr>
+                      <td>
+                        <span class="strong">Introduction to Data Science</span>
+                      </td>
+                      <td>Data Science</td>
+                      <td>Olivia Bennett</td>
+                      <td>5</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Published</span
+                        >
+                      </td>
+                      <td>Oct 25, 2026</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">UX Design Fundamentals</span>
+                      </td>
+                      <td>Design</td>
+                      <td>Olivia Bennett</td>
+                      <td>4</td>
+                      <td>
+                        <span class="badge success">
+                          <span class="badge-dot"></span>Published</span
+                        >
+                      </td>
+                      <td>Nov 7, 2026</td>
+                      <td class="right">
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          View
+                        </button>
+                        <button
+                          type="button"
+                          class="btn btn-ghost"
+                        >
+                          Edit
+                        </button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <span class="strong">Web Development Essentials</span>
+                      </td>
+                      <td>Technology</td>
+                      <td>Olivia Bennett</td>
+                      <td>3</td>
                       <td>
                         <span class="person">
                           <span class="avatar"><img class="person_avr" src=${elm.course_img}/></span>
@@ -292,31 +338,18 @@
                         </button>
                           </a>
                       </td>
-                    `;
-
-      tbdata.appendChild(tr);
-    });
-
-    const rows = document.querySelectorAll("tbody tr"); // or your HTMLCollection
-    // console.log(rows)
-    for (const row of rows) {
-      
-      let btnDel = row.children[6].children[0];
-
-      btnDel.addEventListener("click", () => {
-        if (window.confirm("Are You Sure To Delete?")) {
-          let crsBeforeUpdate = getCourses();
-
-          let crsWithOutOne = crsBeforeUpdate.filter(
-            (e) => e.id != btnDel.dataset.id,
-          );
-
-          localStorage.setItem("courses", JSON.stringify([...crsWithOutOne]));
-          window.location.reload();
-        }
-      });
-    }
-  </script>
-</body>
-
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
+    </div>
+  </body>
 </html>

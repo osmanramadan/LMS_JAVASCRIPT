@@ -225,12 +225,14 @@ export class Certificate {
     course_id,
     certificate_id,
     issued_at = new Date().toISOString(),
+    certificate_url = "",
   ) {
     this.id = id;
     this.student_id = student_id;
     this.course_id = course_id;
     this.certificate_id = certificate_id;
     this.issued_at = issued_at;
+    this.certificate_url = certificate_url;
   }
 }
 
@@ -264,6 +266,7 @@ export class Submission {
     grade = null,
     feedback = "",
     evaluated_at = null,
+    is_published = false,
   ) {
     this.id = id;
     this.student_id = student_id;
@@ -275,6 +278,7 @@ export class Submission {
     this.grade = grade;
     this.feedback = feedback;
     this.evaluated_at = evaluated_at;
+    this.is_published = is_published;
   }
 }
 
@@ -283,7 +287,6 @@ export class Notification {
     id,
     student_id,
     title,
-    message,
     type,
     related_id = null,
     is_read = false,
@@ -292,7 +295,6 @@ export class Notification {
     this.id = id;
     this.student_id = student_id;
     this.title = title;
-    this.message = message;
     this.type = type;
     this.related_id = related_id;
     this.is_read = is_read;
