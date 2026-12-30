@@ -1,336 +1,241 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
-    <title>Course Management · LMS</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="../style/styles.css"
-    />
-  </head>
-  <body>
-    <div class="app">
-      <input
-        type="checkbox"
-        id="nav-toggle"
-        class="sr-only"
-      />
-      <aside class="sidebar">
-        <div class="brand">
-          <span class="brand-logo">
-            <img
-              src="../assets/Logo.png"
-              class="brand-logo"
-              alt=""
-          /></span>
-          <div>
-            <div class="brand-name">LMS</div>
-            <div class="brand-sub">Learning Management</div>
-          </div>
-          <div class="sidebar-close">
-            <label
-              for="nav-toggle"
-              class="icon-btn"
-            >
-              <i class="fa-solid fa-xmark"></i
-            ></label>
-          </div>
-        </div>
-        <nav class="side-nav">
-          <div class="nav-group">
-            <p class="nav-title">WORKSPACE</p>
-            <div class="nav-list">
-              <a
-                href="admin-dashboard.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-table-cells-large"></i>
-                <span>Dashboard</span></a
-              >
-              <a
-                href="admin-user-management.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-users"></i>
-                <span>User Management</span></a
-              >
-              <a
-                href="admin-course-management.html"
-                class="nav-link active"
-              >
-                <i class="fa-solid fa-book-open"></i>
-                <span>Course Management</span></a
-              >
-              <a
-                href="admin-enrollments.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-clipboard-list"></i>
-                <span>Enrollments</span></a
-              >
-              <a
-                href="admin-announcements.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Announcements</span></a
-              >
-            </div>
-          </div>
-          <div class="nav-group">
-            <p class="nav-title">SYSTEM</p>
-            <div class="nav-list">
-              <a
-                href="admin-reports.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-chart-column"></i>
-                <span>Reports</span></a
-              >
-              <a
-                href="admin-system-activity.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-wave-square"></i>
-                <span>System Activity</span></a
-              >
-              <a
-                href="admin-backup-restore.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-box-archive"></i>
-                <span>Backup &amp; Restore</span></a
-              >
-              <a
-                href="admin-settings.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-gear"></i>
-                <span>Settings</span></a
-              >
-            </div>
-          </div>
-        </nav>
-        <div class="side-footer">
-          <details class="dropdown up">
-            <summary class="role-toggle">
-              <span class="role-icon">
-                <i class="fa-solid fa-shield-halved"></i
-              ></span>
-              <span class="grow">
-                <strong class="role-name">Administrator</strong>
-                <span class="role-hint">Switch demo role</span></span
-              >
-              <i class="fa-solid fa-right-left"></i>
-            </summary>
-            <div class="menu">
-              <a href="admin-dashboard.html">Administrator</a>
-              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-              <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
-              <a href="../Student/student-dashboard.html">Student</a>
-              <a href="../index.html">Go to sign in</a>
-            </div>
-          </details>
-        </div>
-      </aside>
-      <div class="content">
-        <header class="topbar">
-          <div class="topbar-left">
-            <div class="mobile-only">
-              <label
-                for="nav-toggle"
-                class="icon-btn"
-              >
-                <i class="fa-solid fa-bars"></i
-              ></label>
-            </div>
-            <div class="divider"></div>
-            <nav class="breadcrumb">
-              <button class="crumb-home">
-                <i class="fa-solid fa-table-cells-large"></i>
-                Workspace
-              </button>
-              <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Course Management</span>
-            </nav>
-          </div>
-          <div class="topbar-right">
-            <div class="search">
-              <label class="search-box">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input
-                  placeholder="Search workspace…"
-                  value=""
-              /></label>
-            </div>
-            <div class="rel">
-              <a
-                href="admin-announcements.html"
-                class="icon-btn"
-              >
-                <i class="fa-solid fa-bell"></i
-              ></a>
-              <span class="dot-unread"></span>
-            </div>
-            <div class="divider tall"></div>
-            <div class="rel">
-              <details class="rel">
-                <summary class="profile-toggle">
-                  <span class="avatar t1">AM</span>
-                  <span class="profile-text">
-                    <strong class="block">Alex Morgan</strong>
-                    <span class="block small muted">Administrator</span></span
-                  >
-                  <i class="fa-solid fa-chevron-down"></i>
-                </summary>
-                <div class="menu">
-                  <a href="../index.html">Sign out</a>
-                </div>
-              </details>
-            </div>
-          </div>
-        </header>
-        <main
-          id="content"
-          class="page"
-        >
-          <div class="stack">
-            <div class="page-head">
-              <div>
-                <h1 class="page-title">Course Management</h1>
-                <p class="muted">5 records in this view.</p>
-              </div>
-              <div class="actions">
-           
 
-                <a href="/Admin/admin-category-management.html">
-                       <button
-                  type="button"
-                  class="btn button"
-                >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Course Management · LMS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../style/styles.css" />
+</head>
+
+<body>
+  <div class="app">
+    <input type="checkbox" id="nav-toggle" class="sr-only" />
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-logo">
+          <img src="../assets/Logo.png" class="brand-logo" alt="" /></span>
+        <div>
+          <div class="brand-name">LMS</div>
+          <div class="brand-sub">Learning Management</div>
+        </div>
+        <div class="sidebar-close">
+          <label for="nav-toggle" class="icon-btn">
+            <i class="fa-solid fa-xmark"></i></label>
+        </div>
+      </div>
+      <nav class="side-nav">
+        <div class="nav-group">
+          <p class="nav-title">WORKSPACE</p>
+          <div class="nav-list">
+            <a href="admin-dashboard.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span>Dashboard</span></a>
+            <a href="admin-user-management.html" class="nav-link">
+              <i class="fa-solid fa-users"></i>
+              <span>User Management</span></a>
+            <a href="admin-course-management.html" class="nav-link active">
+              <i class="fa-solid fa-book-open"></i>
+              <span>Course Management</span></a>
+            <a href="admin-enrollments.html" class="nav-link">
+              <i class="fa-solid fa-clipboard-list"></i>
+              <span>Enrollments</span></a>
+            <a href="admin-announcements.html" class="nav-link">
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Announcements</span></a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">SYSTEM</p>
+          <div class="nav-list">
+            <a href="admin-reports.html" class="nav-link">
+              <i class="fa-solid fa-chart-column"></i>
+              <span>Reports</span></a>
+            <a href="admin-system-activity.html" class="nav-link">
+              <i class="fa-solid fa-wave-square"></i>
+              <span>System Activity</span></a>
+            <a href="admin-backup-restore.html" class="nav-link">
+              <i class="fa-solid fa-box-archive"></i>
+              <span>Backup &amp; Restore</span></a>
+            <a href="admin-settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span></a>
+          </div>
+        </div>
+      </nav>
+      <div class="side-footer">
+        <details class="dropdown up">
+          <summary class="role-toggle">
+            <span class="role-icon">
+              <i class="fa-solid fa-shield-halved"></i></span>
+            <span class="grow">
+              <strong class="role-name">Administrator</strong>
+              <span class="role-hint">Switch demo role</span></span>
+            <i class="fa-solid fa-right-left"></i>
+          </summary>
+          <div class="menu">
+            <a href="admin-dashboard.html">Administrator</a>
+            <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+            <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
+            <a href="../Student/student-dashboard.html">Student</a>
+            <a href="../index.html">Go to sign in</a>
+          </div>
+        </details>
+      </div>
+    </aside>
+    <div class="content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-only">
+            <label for="nav-toggle" class="icon-btn">
+              <i class="fa-solid fa-bars"></i></label>
+          </div>
+          <div class="divider"></div>
+          <nav class="breadcrumb">
+            <button class="crumb-home">
+              <i class="fa-solid fa-table-cells-large"></i>
+              Workspace
+            </button>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span class="truncate strong">Course Management</span>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <div class="search">
+            <label class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input placeholder="Search workspace…" value="" /></label>
+          </div>
+          <div class="rel">
+            <a href="admin-announcements.html" class="icon-btn">
+              <i class="fa-solid fa-bell"></i></a>
+            <span class="dot-unread"></span>
+          </div>
+          <div class="divider tall"></div>
+          <div class="rel">
+            <details class="rel">
+              <summary class="profile-toggle">
+                <span class="avatar t1">AM</span>
+                <span class="profile-text">
+                  <strong class="block">Alex Morgan</strong>
+                  <span class="block small muted">Administrator</span></span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </summary>
+              <div class="menu">
+                <a href="../index.html">Sign out</a>
+              </div>
+            </details>
+          </div>
+        </div>
+      </header>
+      <main id="content" class="page">
+        <div class="stack">
+          <div class="page-head">
+            <div>
+              <h1 class="page-title">Course Management</h1>
+              <p class="muted">5 records in this view.</p>
+            </div>
+            <div class="actions">
+
+
+              <a href="/Admin/admin-category-management.html">
+                <button type="button" class="btn button">
                   Categories
                 </button>
-                </a>
-                <a href="/Admin/admin-category-add.html">
-                    <button
-                  type="button"
-                  class="btn btn-primary"
-                >
+              </a>
+              <a href="/Admin/admin-category-add.html">
+                <button type="button" class="btn btn-primary">
                   <i class="fa-solid fa-plus"></i>
                   Create Category
                 </button>
-                </a>
-                <a href="/Admin/admin-course-add.html">
-                  <button
-                  type="button"
-                  class="btn btn-primary"
-                >
+              </a>
+              <a href="/Admin/admin-course-add.html">
+                <button type="button" class="btn btn-primary">
                   <i class="fa-solid fa-plus"></i>
                   Create course
                 </button>
-                </a>
-              </div>
+              </a>
             </div>
-            <div class="actions">
-              <input
-                placeholder="Search course management…"
-                class="input search-input"
-                value=""
-              />
-              <select class="input auto">
-                <option value="">All categories</option>
-                <option>Technology</option>
-                <option>Design</option>
-                <option>Data Science</option>
-                <option>Business</option>
-              </select>
-              <select class="input auto">
-                <option value="">All statuses</option>
-                <option>Published</option>
-                <option>Draft</option>
-              </select>
-              <label class="field-inline"
-                >From
-                <input
-                  class="input auto"
-                  type="date"
-                  value=""
-              /></label>
-            </div>
-              <div class="card flush">
-              <div class="table-wrap">
-                <table class="table">
-                  <thead>
-                    <tr>
-                      <th scope="col">
-                        <button class="sort">Name ↕</button>
-                      </th>
-                      <th scope="col">Category</th>
-                      <th scope="col">Instructor</th>
-                      <th scope="col">Students</th>
-                      <th scope="col">Status</th>
-                      <th class="right">Date</th>
-                      <th class="right">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody
-                    class="rows"
-                    id="tbdata"
-                  >
-                    <div id="users-view-msg"></div>
-                  </tbody>
-                </table>
-              </div>
-              <div class="pager">
-                <span>Page 1 of 2</span>
-                <div class="actions">
-                  <button
-                    type="button"
-                    disabled=""
-                    class="button"
-                  >
-                    Previous
-                  </button>
-                  <button
-                    type="button"
-                    class="button"
-                  >
-                    Next
-                  </button>
-                </div>
-              </div>
-            </div>
-           
           </div>
-        </main>
-      </div>
-      <div
-        role="status"
-        class="sr-only"
-      ></div>
+          <div class="actions">
+            <input placeholder="Search course management…" class="input search-input" value="" />
+            <select class="input auto">
+              <option value="">All categories</option>
+              <option>Technology</option>
+              <option>Design</option>
+              <option>Data Science</option>
+              <option>Business</option>
+            </select>
+            <select class="input auto">
+              <option value="">All statuses</option>
+              <option>Published</option>
+              <option>Draft</option>
+            </select>
+            <label class="field-inline">From
+              <input class="input auto" type="date" value="" /></label>
+          </div>
+          <div class="card flush">
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">
+                      <button class="sort">Name ↕</button>
+                    </th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Instructor</th>
+                    <th scope="col">Students</th>
+                    <th scope="col">Status</th>
+                    <th class="right">Date</th>
+                    <th class="right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="rows" id="tbdata">
+                  <div id="users-view-msg"></div>
+                </tbody>
+              </table>
+            </div>
+            <div class="pager">
+              <span>Page 1 of 2</span>
+              <div class="actions">
+                <button type="button" disabled="" class="button">
+                  Previous
+                </button>
+                <button type="button" class="button">
+                  Next
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
     </div>
-      <script>
-      function getCourses() {
-        let data = JSON.parse(localStorage.getItem("courses")) || [];
+    <div role="status" class="sr-only"></div>
+  </div>
+  <script>
 
-        return data;
-      }
-      let crs = getCourses();
 
-      let tbdata = document.getElementById("tbdata");
+    function getCourses() {
+      let data = JSON.parse(localStorage.getItem("courses")) || [];
 
-      crs.forEach((elm) => {
-        let tr = document.createElement("tr");
+      return data;
+    }
 
-        tr.innerHTML = `
+    
+  
+    
+    let crs = getCourses();
+
+    let tbdata = document.getElementById("tbdata");
+
+    crs.forEach( (elm) => {
+      let tr = document.createElement("tr");
+
+    
+
+      tr.innerHTML = `
                       <td>
                         <span class="person">
                           <span class="avatar"><img class="person_avr" src=${elm.course_img}/></span>
@@ -338,18 +243,24 @@
                         </span
                         >
                       </td>
-                      <td>${elm.categoryId}</td>
-                      <td>${elm.instructor_id}</td>
+                       <td>${elm.categoryName}</td>
+                      <td>${elm.instructorName}</td>
+                     
+                    
+                      
                       <td>
 
-                          <span>${elm.stud_nums_now}</span>
+                         <span>${elm.stud_nums_now}</span>
                       </td>
                       <td>
-                           <span>${elm.status}</span>
+                      ${elm.status === "published"
+          ? `<span style="font-weight:bold;background-color:#E6F5EA;color:#22603C;padding:9px;border-radius:12%">${elm.status}</span>`
+          : `<span style="font-weight:bold;background-color:#FCF1DA;color:#8E662E;padding:9px;border-radius:12%">${elm.status}</span>`
+        }
                       </td>
                       <td>${new Date(elm.created_at).toLocaleString("en-EG", {
-                        timeZone: "Africa/Cairo",
-                      })}</td>
+          timeZone: "Africa/Cairo",
+        })}</td>
                       <td class="right">
                           <button
                            data-id=${elm.id}
@@ -360,7 +271,7 @@
                         >
                           Delete
                         </button>
-                        <a href="/Admin/admin-user-view.html?id=${elm.id}
+                        <a href="/Admin/admin-course-view.html?id=${elm.id}
                         ">
                             <button
                           type="button"
@@ -370,7 +281,7 @@
                         </button>
                           </a>
 
-                      <a href="/Admin/admin-user-edit.html?id=${elm.id}
+                      <a href="/Admin/admin-course-edit.html?id=${elm.id}
                         ">
 
                             <button
@@ -383,27 +294,29 @@
                       </td>
                     `;
 
-        tbdata.appendChild(tr);
+      tbdata.appendChild(tr);
+    });
+
+    const rows = document.querySelectorAll("tbody tr"); // or your HTMLCollection
+    // console.log(rows)
+    for (const row of rows) {
+      
+      let btnDel = row.children[6].children[0];
+
+      btnDel.addEventListener("click", () => {
+        if (window.confirm("Are You Sure To Delete?")) {
+          let crsBeforeUpdate = getCourses();
+
+          let crsWithOutOne = crsBeforeUpdate.filter(
+            (e) => e.id != btnDel.dataset.id,
+          );
+
+          localStorage.setItem("courses", JSON.stringify([...crsWithOutOne]));
+          window.location.reload();
+        }
       });
-
-      const rows = document.querySelectorAll("tbody tr"); // or your HTMLCollection
-
-      for (const row of rows) {
-        let btnDel = row.children[6].children[0];
-
-        btnDel.addEventListener("click", () => {
-          if (window.confirm("Are You Sure To Delete?")) {
-            let crsBeforeUpdate = getCourses();
-
-            let crsWithOutOne = crsBeforeUpdate.filter(
-              (e) => e.id != btnDel.dataset.id,
-            );
-
-            localStorage.setItem("courses", JSON.stringify([...crsWithOutOne]));
-            window.location.reload();
-          }
-        });
-      }
-    </script>
+    }
+  </script>
 </body>
+
 </html>

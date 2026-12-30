@@ -254,6 +254,7 @@
          let opt  = document.createElement("option")
 
          opt.value = elm.id;
+         opt.dataset.name = elm.firstname + " " + elm.lastname; 
          opt.innerText = elm.firstname +" "+elm.lastname;
 
          selectInsts.appendChild(opt)
@@ -280,7 +281,7 @@
     cats.forEach(elm => {
            
          let opt  = document.createElement("option")
-
+         opt.dataset.name = elm.name;
          opt.value = elm.id;
          opt.innerText = elm.name;
          
@@ -367,7 +368,8 @@
        ).map((checkbox) => checkbox.value);
 
 
-
+       const selectedInstr = selectInsts?.selectedOptions[0];
+       const selectedCat = selectCat?.selectedOptions[0];
 
       let newCourse = {
         id: crypto.randomUUID(),
@@ -380,12 +382,12 @@
         end_date:end_date.value,
         stud_mx_num : max_studs.value,
         categoryId : cat_id.value,
+        categoryName: selectedCat?.dataset.name || "",
         stud_nums_now: 0,
         status: cr_status.value  ,
         taIds :selectedTas.length > 0 ? selectedTas :[],
-        instructor_id:instru_id.value
-
-        
+        instructor_id:instru_id.value,
+        instructorName: selectedInstr?.dataset.name || ""
       }
      
       let courses = getCourses()
