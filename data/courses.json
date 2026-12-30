@@ -4,7 +4,9 @@
     "name": "Full-Stack JavaScript Bootcamp",
     "desc": "Learn modern ES6+, Node.js, Express, and relational databases from scratch.",
     "instructor_id": 2,
+    "instructorName": "Ahmed Hassan",
     "categoryId": 1,
+    "categoryName": "Web Development",
     "taIds": [
       4,
       5
@@ -23,7 +25,9 @@
     "name": "UI/UX Foundations with Figma",
     "desc": "Design responsive interfaces, build design systems, and run usability tests.",
     "instructor_id": 3,
+    "instructorName": "Sara Ali",
     "categoryId": 2,
+    "categoryName": "Design",
     "taIds": [
       5
     ],
@@ -41,7 +45,9 @@
     "name": "Intro to Python & Data Analysis",
     "desc": "Hands-on data cleaning, visualization, and analysis using Pandas.",
     "instructor_id": 2,
+    "instructorName": "Ahmed Hassan",
     "categoryId": 3,
+    "categoryName": "Data Science",
     "taIds": [],
     "stud_mx_num": 50,
     "stud_nums_now": 2,
