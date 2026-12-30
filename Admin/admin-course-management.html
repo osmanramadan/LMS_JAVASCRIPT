@@ -1,218 +1,146 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
-    <title>Course Management · LMS</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="../style/styles.css"
-    />
-  </head>
-  <body>
-    <div class="app">
-      <input
-        type="checkbox"
-        id="nav-toggle"
-        class="sr-only"
-      />
-      <aside class="sidebar">
-        <div class="brand">
-          <span class="brand-logo">
-            <img
-              src="../assets/Logo.png"
-              class="brand-logo"
-              alt=""
-          /></span>
-          <div>
-            <div class="brand-name">LMS</div>
-            <div class="brand-sub">Learning Management</div>
-          </div>
-          <div class="sidebar-close">
-            <label
-              for="nav-toggle"
-              class="icon-btn"
-            >
-              <i class="fa-solid fa-xmark"></i
-            ></label>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Course Management · LMS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="../style/styles.css" />
+</head>
+
+<body>
+  <div class="app">
+    <input type="checkbox" id="nav-toggle" class="sr-only" />
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-logo">
+          <img src="../assets/Logo.png" class="brand-logo" alt="" /></span>
+        <div>
+          <div class="brand-name">LMS</div>
+          <div class="brand-sub">Learning Management</div>
+        </div>
+        <div class="sidebar-close">
+          <label for="nav-toggle" class="icon-btn">
+            <i class="fa-solid fa-xmark"></i></label>
+        </div>
+      </div>
+      <nav class="side-nav">
+        <div class="nav-group">
+          <p class="nav-title">WORKSPACE</p>
+          <div class="nav-list">
+            <a href="admin-dashboard.html" class="nav-link">
+              <i class="fa-solid fa-table-cells-large"></i>
+              <span>Dashboard</span></a>
+            <a href="admin-user-management.html" class="nav-link">
+              <i class="fa-solid fa-users"></i>
+              <span>User Management</span></a>
+            <a href="admin-course-management.html" class="nav-link active">
+              <i class="fa-solid fa-book-open"></i>
+              <span>Course Management</span></a>
+            <a href="admin-enrollments.html" class="nav-link">
+              <i class="fa-solid fa-clipboard-list"></i>
+              <span>Enrollments</span></a>
+            <a href="admin-announcements.html" class="nav-link">
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Announcements</span></a>
           </div>
         </div>
-        <nav class="side-nav">
-          <div class="nav-group">
-            <p class="nav-title">WORKSPACE</p>
-            <div class="nav-list">
-              <a
-                href="admin-dashboard.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-table-cells-large"></i>
-                <span>Dashboard</span></a
-              >
-              <a
-                href="admin-user-management.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-users"></i>
-                <span>User Management</span></a
-              >
-              <a
-                href="admin-course-management.html"
-                class="nav-link active"
-              >
-                <i class="fa-solid fa-book-open"></i>
-                <span>Course Management</span></a
-              >
-              <a
-                href="admin-enrollments.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-clipboard-list"></i>
-                <span>Enrollments</span></a
-              >
-              <a
-                href="admin-announcements.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-bullhorn"></i>
-                <span>Announcements</span></a
-              >
-            </div>
+        <div class="nav-group">
+          <p class="nav-title">SYSTEM</p>
+          <div class="nav-list">
+            <a href="admin-reports.html" class="nav-link">
+              <i class="fa-solid fa-chart-column"></i>
+              <span>Reports</span></a>
+            <a href="admin-system-activity.html" class="nav-link">
+              <i class="fa-solid fa-wave-square"></i>
+              <span>System Activity</span></a>
+            <a href="admin-backup-restore.html" class="nav-link">
+              <i class="fa-solid fa-box-archive"></i>
+              <span>Backup &amp; Restore</span></a>
+            <a href="admin-settings.html" class="nav-link">
+              <i class="fa-solid fa-gear"></i>
+              <span>Settings</span></a>
           </div>
-          <div class="nav-group">
-            <p class="nav-title">SYSTEM</p>
-            <div class="nav-list">
-              <a
-                href="admin-reports.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-chart-column"></i>
-                <span>Reports</span></a
-              >
-              <a
-                href="admin-system-activity.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-wave-square"></i>
-                <span>System Activity</span></a
-              >
-              <a
-                href="admin-backup-restore.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-box-archive"></i>
-                <span>Backup &amp; Restore</span></a
-              >
-              <a
-                href="admin-settings.html"
-                class="nav-link"
-              >
-                <i class="fa-solid fa-gear"></i>
-                <span>Settings</span></a
-              >
-            </div>
-          </div>
-        </nav>
-        <div class="side-footer">
-          <details class="dropdown up">
-            <summary class="role-toggle">
-              <span class="role-icon">
-                <i class="fa-solid fa-shield-halved"></i
-              ></span>
-              <span class="grow">
-                <strong class="role-name">Administrator</strong>
-                <span class="role-hint">Switch demo role</span></span
-              >
-              <i class="fa-solid fa-right-left"></i>
-            </summary>
-            <div class="menu">
-              <a href="admin-dashboard.html">Administrator</a>
-              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-              <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
-              <a href="../Student/student-dashboard.html">Student</a>
-              <a href="../index.html">Go to sign in</a>
-            </div>
-          </details>
         </div>
-      </aside>
-      <div class="content">
-        <header class="topbar">
-          <div class="topbar-left">
-            <div class="mobile-only">
-              <label
-                for="nav-toggle"
-                class="icon-btn"
-              >
-                <i class="fa-solid fa-bars"></i
-              ></label>
-            </div>
-            <div class="divider"></div>
-            <nav class="breadcrumb">
-              <button class="crumb-home">
-                <i class="fa-solid fa-table-cells-large"></i>
-                Workspace
-              </button>
-              <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Course Management</span>
-            </nav>
+      </nav>
+      <div class="side-footer">
+        <details class="dropdown up">
+          <summary class="role-toggle">
+            <span class="role-icon">
+              <i class="fa-solid fa-shield-halved"></i></span>
+            <span class="grow">
+              <strong class="role-name">Administrator</strong>
+              <span class="role-hint">Switch demo role</span></span>
+            <i class="fa-solid fa-right-left"></i>
+          </summary>
+          <div class="menu">
+            <a href="admin-dashboard.html">Administrator</a>
+            <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+            <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
+            <a href="../Student/student-dashboard.html">Student</a>
+            <a href="../index.html">Go to sign in</a>
           </div>
-          <div class="topbar-right">
-            <div class="search">
-              <label class="search-box">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input
-                  placeholder="Search workspace…"
-                  value=""
-              /></label>
-            </div>
-            <div class="rel">
-              <a
-                href="admin-announcements.html"
-                class="icon-btn"
-              >
-                <i class="fa-solid fa-bell"></i
-              ></a>
-              <span class="dot-unread"></span>
-            </div>
-            <div class="divider tall"></div>
-            <div class="rel">
-              <details class="rel">
-                <summary class="profile-toggle">
-                  <span class="avatar t1">AM</span>
-                  <span class="profile-text">
-                    <strong class="block">Alex Morgan</strong>
-                    <span class="block small muted">Administrator</span></span
-                  >
-                  <i class="fa-solid fa-chevron-down"></i>
-                </summary>
-                <div class="menu">
-                  <a href="../index.html">Sign out</a>
-                </div>
-              </details>
-            </div>
+        </details>
+      </div>
+    </aside>
+    <div class="content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-only">
+            <label for="nav-toggle" class="icon-btn">
+              <i class="fa-solid fa-bars"></i></label>
           </div>
-        </header>
-        <main
-          id="content"
-          class="page"
-        >
-          <div class="stack">
-            <div class="page-head">
-              <div>
-                <h1 class="page-title">Course Management</h1>
-                <p class="muted">5 records in this view.</p>
+          <div class="divider"></div>
+          <nav class="breadcrumb">
+            <button class="crumb-home">
+              <i class="fa-solid fa-table-cells-large"></i>
+              Workspace
+            </button>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span class="truncate strong">Course Management</span>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <div class="search">
+            <label class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input placeholder="Search workspace…" value="" /></label>
+          </div>
+          <div class="rel">
+            <a href="admin-announcements.html" class="icon-btn">
+              <i class="fa-solid fa-bell"></i></a>
+            <span class="dot-unread"></span>
+          </div>
+          <div class="divider tall"></div>
+          <div class="rel">
+            <details class="rel">
+              <summary class="profile-toggle">
+                <span class="avatar t1">AM</span>
+                <span class="profile-text">
+                  <strong class="block">Alex Morgan</strong>
+                  <span class="block small muted">Administrator</span></span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </summary>
+              <div class="menu">
+                <a href="../index.html">Sign out</a>
               </div>
-              <div class="actions">
-                <button
-                  type="button"
-                  class="btn button"
-                >
+            </details>
+          </div>
+        </div>
+      </header>
+      <main id="content" class="page">
+        <div class="stack">
+          <div class="page-head">
+            <div>
+              <h1 class="page-title">Course Management</h1>
+              <p class="muted">5 records in this view.</p>
+            </div>
+            <div class="actions">
+
+
+              <a href="/Admin/admin-category-management.html">
+                <button type="button" class="btn button">
                   Categories
                 </button>
                 <a href="/Admin/admin-category-add.html">
@@ -235,31 +163,44 @@
                 </a>
               </div>
             </div>
-            <div class="actions">
-              <input
-                placeholder="Search course management…"
-                class="input search-input"
-                value=""
-              />
-              <select class="input auto">
-                <option value="">All categories</option>
-                <option>Technology</option>
-                <option>Design</option>
-                <option>Data Science</option>
-                <option>Business</option>
-              </select>
-              <select class="input auto">
-                <option value="">All statuses</option>
-                <option>Published</option>
-                <option>Draft</option>
-              </select>
-              <label class="field-inline"
-                >From
-                <input
-                  class="input auto"
-                  type="date"
-                  value=""
-              /></label>
+          </div>
+          <div class="actions">
+            <input placeholder="Search course management…" class="input search-input" value="" />
+            <select class="input auto">
+              <option value="">All categories</option>
+              <option>Technology</option>
+              <option>Design</option>
+              <option>Data Science</option>
+              <option>Business</option>
+            </select>
+            <select class="input auto">
+              <option value="">All statuses</option>
+              <option>Published</option>
+              <option>Draft</option>
+            </select>
+            <label class="field-inline">From
+              <input class="input auto" type="date" value="" /></label>
+          </div>
+          <div class="card flush">
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">
+                      <button class="sort">Name ↕</button>
+                    </th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Instructor</th>
+                    <th scope="col">Students</th>
+                    <th scope="col">Status</th>
+                    <th class="right">Date</th>
+                    <th class="right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="rows" id="tbdata">
+                  <div id="users-view-msg"></div>
+                </tbody>
+              </table>
             </div>
             <div class="card flush">
               <div class="table-wrap">
@@ -342,80 +283,60 @@
                       <td>Olivia Bennett</td>
                       <td>3</td>
                       <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
+                        <span class="person">
+                          <span class="avatar"><img class="person_avr" src=${elm.course_img}/></span>
+                          ${elm.name}
+                        </span
                         >
                       </td>
-                      <td>Nov 19, 2026</td>
+                       <td>${elm.categoryName}</td>
+                      <td>${elm.instructorName}</td>
+                     
+                    
+                      
+                      <td>
+
+                         <span>${elm.stud_nums_now}</span>
+                      </td>
+                      <td>
+                      ${elm.status === "published"
+          ? `<span style="font-weight:bold;background-color:#E6F5EA;color:#22603C;padding:9px;border-radius:12%">${elm.status}</span>`
+          : `<span style="font-weight:bold;background-color:#FCF1DA;color:#8E662E;padding:9px;border-radius:12%">${elm.status}</span>`
+        }
+                      </td>
+                      <td>${new Date(elm.created_at).toLocaleString("en-EG", {
+          timeZone: "Africa/Cairo",
+        })}</td>
                       <td class="right">
-                        <button
+                          <button
+                           data-id=${elm.id}
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
+                          id="del_usr"
+
+                        >
+                          Delete
+                        </button>
+                        <a href="/Admin/admin-course-view.html?id=${elm.id}
+                        ">
+                            <button
+                          type="button"
+                          class="button ghost"
                         >
                           View
                         </button>
-                        <button
+                          </a>
+
+                      <a href="/Admin/admin-course-edit.html?id=${elm.id}
+                        ">
+
+                            <button
                           type="button"
-                          class="btn btn-ghost"
+                          class="button ghost"
                         >
                           Edit
                         </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Business Analytics</span>
-                      </td>
-                      <td>Business</td>
-                      <td>Olivia Bennett</td>
-                      <td>2</td>
-                      <td>
-                        <span class="badge warning">
-                          <span class="badge-dot"></span>Draft</span
-                        >
-                      </td>
-                      <td>Dec 14, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Visual Communication</span>
-                      </td>
-                      <td>Design</td>
-                      <td>Olivia Bennett</td>
-                      <td>0</td>
-                      <td>
-                        <span class="badge success">
-                          <span class="badge-dot"></span>Published</span
-                        >
-                      </td>
-                      <td>Dec 6, 2026</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="btn btn-ghost"
-                        >
-                          Edit
-                        </button>
+                          </a>
                       </td>
                     </tr>
                   </tbody>
