@@ -598,32 +598,36 @@
 
 // Load seed data into localStorage
 
-const fetchUsers = () => fetch("../data/users.json").then((res) => res.json());
+const dataBaseUrl = document.currentScript?.src
+  ? new URL("../data/", document.currentScript.src).href
+  : "../data/";
+
+const fetchUsers = () => fetch(`${dataBaseUrl}users.json`).then((res) => res.json());
 const fetchCourses = () =>
-  fetch("../data/courses.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}courses.json`).then((res) => res.json());
 const fetchAssignments = () =>
-  fetch("../data/assignments.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}assignments.json`).then((res) => res.json());
 const fetchCertificates = () =>
-  fetch("../data/certificates.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}certificates.json`).then((res) => res.json());
 const fetchCoursesCategories = () =>
-  fetch("../data/coursesCategories.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}coursesCategories.json`).then((res) => res.json());
 const fetchEnrollments = () =>
-  fetch("../data/enrollments.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}enrollments.json`).then((res) => res.json());
 const fetchExamAttempts = () =>
-  fetch("../data/examAttempts.json").then((res) => res.json());
-const fetchExams = () => fetch("../data/exams.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}examAttempts.json`).then((res) => res.json());
+const fetchExams = () => fetch(`${dataBaseUrl}exams.json`).then((res) => res.json());
 const fetchLessonProgress = () =>
-  fetch("../data/lessonProgress.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}lessonProgress.json`).then((res) => res.json());
 const fetchLessons = () =>
-  fetch("../data/lessons.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}lessons.json`).then((res) => res.json());
 const fetchModules = () =>
-  fetch("../data/modules.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}modules.json`).then((res) => res.json());
 const fetchNotifications = () =>
-  fetch("../data/notifications.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}notifications.json`).then((res) => res.json());
 const fetchQuestions = () =>
-  fetch("../data/questions.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}questions.json`).then((res) => res.json());
 const fetchSubmissions = () =>
-  fetch("../data/submissions.json").then((res) => res.json());
+  fetch(`${dataBaseUrl}submissions.json`).then((res) => res.json());
 
 window.addEventListener("load", async () => {
   const users = await fetchUsers();
@@ -688,11 +692,28 @@ for (let element of currentDateElements) {
 }
 
 const dotUnread = document.getElementsByClassName("dot-unread");
-const userId = JSON.parse(sessionStorage.getItem("profile")).id;
+let userId = null;
+try {
+  const savedProfile = sessionStorage.getItem("profile");
+  const profile = savedProfile ? JSON.parse(savedProfile) : null;
+  userId = profile && profile.id !== undefined ? profile.id : null;
+} catch {
+  userId = null;
+}
 
-const notifications = JSON.parse(localStorage.getItem("notifications")).filter(
-  (n) => n.student_id == userId,
-);
+let savedNotifications = [];
+try {
+  const rawNotifications = localStorage.getItem("notifications");
+  const parsedNotifications = rawNotifications ? JSON.parse(rawNotifications) : [];
+  savedNotifications = Array.isArray(parsedNotifications) ? parsedNotifications : [];
+} catch {
+  savedNotifications = [];
+}
+
+const notifications =
+  userId === null
+    ? []
+    : savedNotifications.filter((n) => n.student_id == userId);
 
 const unread = notifications.filter((not) => not.is_read === false);
 
