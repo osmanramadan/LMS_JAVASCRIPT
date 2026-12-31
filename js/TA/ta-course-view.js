@@ -76,6 +76,30 @@ function renderStaff(course, users) {
     }
 }
 
+function initTabs() {
+    const tabs = document.querySelectorAll(".tabs .tab");
+    const panels = document.querySelectorAll("[data-course-panel]");
+
+    for (const tab of tabs) {
+        tab.addEventListener("click", (event) => {
+            const targetId = tab.getAttribute("href");
+            if (!targetId || !targetId.startsWith("#")) return;
+            const targetPanel = document.querySelector(targetId);
+            if (!targetPanel) {
+                event.preventDefault();
+                return;
+            }
+            event.preventDefault();
+            for (const t of tabs) {
+                t.classList.toggle("active", t === tab);
+            }
+            for (const panel of panels) {
+                panel.hidden = panel !== targetPanel;
+            }
+        });
+    }
+}
+
 async function courseDetails() {
     try {
         const courseId = new URLSearchParams(window.location.search).get("courseId");
@@ -104,10 +128,12 @@ async function courseDetails() {
         document.querySelector("#course-name").textContent = course.name;
         document.querySelector("#course-desc").textContent = course.desc || "No Description";
         document.querySelector("#course-category").textContent = category?.name || "Not Selected";
-        document.querySelector("#course-status").textContent = course.status === "drafted" ? "Draft" : course.status;
+        document.querySelector("#course-status").textContent = course.status === "draft" ? "Draft" : course.status;
 
         document.querySelector("#course-instructor").textContent =
             instructor ? `${instructor.firstname} ${instructor.lastname}` : "Not Assigned";
+
+        renderStaff(course, users);
 
     } catch (error) {
         console.log(error);
@@ -115,4 +141,5 @@ async function courseDetails() {
     }
 }
 
+initTabs();
 courseDetails();
