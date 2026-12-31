@@ -289,8 +289,7 @@
     function getTasInfo(tas) {
 
       let usrs = JSON.parse(localStorage.getItem("users")) || [];
-
-      return usrs.filter((e) => tas.includes(String(e.id)))
+      return usrs.filter((e) => tas.includes(e.id)||tas.includes(String(e.id)))
 
     }
 
