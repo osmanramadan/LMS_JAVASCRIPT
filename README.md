@@ -16,7 +16,6 @@ The project demonstrates role-based interfaces, course management, learning work
 - **Announcements:** Create, view, and manage announcements.
 - **Reports:** Access system reports and statistics.
 - **System Activity:** Review system activity.
-- **Backup & Restore:** Access backup and restore interface.
 - **Settings:** Manage application settings.
 
 ### 2. Instructor Workspace
@@ -72,7 +71,6 @@ LMS/
 │   ├── admin-announcements.html
 │   ├── admin-reports.html
 │   ├── admin-system-activity.html
-│   ├── admin-backup-restore.html
 │   ├── admin-settings.html
 │   └── ...
 │
