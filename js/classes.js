@@ -79,12 +79,12 @@ export class Course {
 }
 
 export class Enrollment {
-  constructor(id, student_id, course_id, enrolled_at, status = "active") {
+  constructor(id, student_id, course_id, enrolled_at, status = "pending") {
     this.id = id;
     this.student_id = student_id;
     this.course_id = course_id;
     this.enrolled_at = enrolled_at;
-    this.status = status;
+    this.status = status; // "pending", "active", "rejected"
   }
 }
 

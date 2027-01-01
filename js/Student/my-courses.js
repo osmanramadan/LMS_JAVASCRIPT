@@ -4,7 +4,7 @@ const coursesSearch = document.getElementById("courses-search");
 const coursesInView = document.getElementById("course-in-view");
 const userId = JSON.parse(sessionStorage.getItem("profile")).id;
 const courses = JSON.parse(localStorage.getItem("courses"));
-
+const enrollBtn = document.getElementById("enroll-button");
 const enrolledCourseIds = JSON.parse(localStorage.getItem("enrollments"))
   .filter(
     (enroll) => enroll.student_id === userId && enroll.status === "active",
