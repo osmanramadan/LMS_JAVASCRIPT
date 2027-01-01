@@ -21,6 +21,7 @@
       href="../assets/logo.png"
     />
   </head>
+
   <body>
     <div class="app">
       <input
@@ -177,23 +178,6 @@
               ></a>
               <span class="dot-unread"></span>
             </div>
-            <div class="divider tall"></div>
-            <div class="relative">
-              <details class="relative">
-                <summary class="profile-toggle">
-                  <span class="avatar tone-blue">OB</span>
-                  <span class="profile-text">
-                    <strong class="block">Olivia Bennett</strong>
-                    <span class="block small muted">Instructor</span></span
-                  >
-                  <i class="fa-solid fa-chevron-down"></i>
-                </summary>
-                <div class="menu">
-                  <a href="instructor-profile.html">My profile</a>
-                  <a href="../index.html">Sign out</a>
-                </div>
-              </details>
-            </div>
           </div>
         </header>
         <main
@@ -202,49 +186,68 @@
         >
           <form
             class="stack"
-            data-demo-form
+            id="module-edit-form"
           >
             <div class="stack">
               <a
                 class="link"
+                id="back-to-module"
                 href="../Instructor/instructor-course-content.html"
                 ><i class="fa-solid fa-arrow-left"></i> Back to Module</a
               >
               <div class="page-head">
                 <div>
                   <h1 class="page-title">Edit module</h1>
-                  <p class="muted">Foundations of Data</p>
+                  <p
+                    class="muted"
+                    id="edit-module-subtitle"
+                  >
+                    Loading...
+                  </p>
                 </div>
               </div>
-              <section class="card padded stack">
-                <h2 class="section-title">Foundations of Data</h2>
+              <div id="edit-module-feedback"></div>
+              <section
+                class="card padded stack"
+                id="edit-module-card"
+              >
+                <h2
+                  class="section-title"
+                  id="edit-module-title"
+                >
+                  —
+                </h2>
                 <div class="detail-grid">
                   <label class="label"
                     >Title<input
                       class="input"
+                      id="mod-title"
                       name="title"
-                      value="Sample title"
+                      value=""
                       required
                       type="text" /></label
                   ><label class="label"
-                    >Course<input
+                    >Course<select
                       class="input"
+                      id="mod-course"
                       name="course"
-                      value="Introduction to Data Science"
                       required
-                      type="text" /></label
+                    ></select></label
                   ><label class="label"
                     >Description<input
                       class="input"
+                      id="mod-description"
                       name="description"
-                      value="Build practical data skills through guided lessons and projects."
+                      value=""
                       required
                       type="text" /></label
                   ><label class="label"
                     >Order<input
                       class="input"
+                      id="mod-order"
                       name="order"
-                      value="1"
+                      value=""
+                      min="1"
                       required
                       type="number"
                   /></label>
@@ -252,6 +255,7 @@
                 <div class="actions">
                   <a
                     class="button"
+                    id="cancel-edit-link"
                     href="../Instructor/instructor-course-content.html"
                     >Cancel</a
                   ><button
@@ -263,14 +267,60 @@
                 </div>
               </section>
             </div>
+            <section class="card padded stack">
+              <h2 class="section-title">Foundations of Data</h2>
+              <div class="detail-grid">
+                <label class="label"
+                  >Title<input
+                    class="input"
+                    name="title"
+                    value="Sample title"
+                    required
+                    type="text" /></label
+                ><label class="label"
+                  >Course<input
+                    class="input"
+                    name="course"
+                    value="Introduction to Data Science"
+                    required
+                    type="text" /></label
+                ><label class="label"
+                  >Description<input
+                    class="input"
+                    name="description"
+                    value="Build practical data skills through guided lessons and projects."
+                    required
+                    type="text" /></label
+                ><label class="label"
+                  >Order<input
+                    class="input"
+                    name="order"
+                    value="1"
+                    required
+                    type="number"
+                /></label>
+              </div>
+              <div class="actions">
+                <a
+                  class="button"
+                  href="../Instructor/instructor-course-content.html"
+                  >Cancel</a
+                ><button
+                  class="button primary"
+                  type="submit"
+                >
+                  Save changes
+                </button>
+              </div>
+            </section>
           </form>
         </main>
       </div>
-      <div
-        role="status"
-        class="sr-only"
-      ></div>
     </div>
     <script src="../js/app.js"></script>
+    <script
+      type="module"
+      src="../js/instructor/module-edit.js"
+    ></script>
   </body>
 </html>
