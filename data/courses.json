@@ -37,7 +37,7 @@
     "desc": "Hands-on data cleaning, visualization, and analysis using Pandas.",
     "instructor_id": 2,
     "categoryId": 3,
-    "taIds": [],
+    "taIds": [5],
     "stud_mx_num": 50,
     "stud_nums_now": 2,
     "updated_at": "2026-12-25T15:20:00.000Z",

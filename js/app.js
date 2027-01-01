@@ -152,7 +152,7 @@
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       title +
-      '</h2><button class="icon-button close-dialog" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form method="dialog" class="modal-body">' +
+      '</h2><button class="icon-button close-dialog" type="button"><i class="fa-solid fa-xmark"></i></button></div><form method="dialog" class="modal-body">' +
       inner +
       '<div class="modal-actions"><button class="button" value="cancel">Cancel</button><button class="button primary" value="ok">' +
       action +
@@ -466,7 +466,7 @@
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       kind +
-      '</h2><button type="button" class="icon-button close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body entity-modal-form">' +
+      '</h2><button type="button" class="icon-button close-dialog"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body entity-modal-form">' +
       extra +
       inner +
       '<div class="modal-actions">' +
@@ -512,7 +512,7 @@
     d.innerHTML =
       '<div class="modal-head"><h2 class="section-title">' +
       (row ? "Edit question" : "Add question") +
-      '</h2><button type="button" class="icon-button close-dialog" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body question-form"><label class="label">Question text<textarea class="input" name="questionText" required rows="3"></textarea></label><label class="label">Question type<select class="input" name="questionType"><option>Multiple Choice</option><option>True-False</option><option>Short Answer</option></select></label><div class="question-options"></div><label class="label">Marks<input class="input" name="questionMarks" type="number" min="1" step="1" required></label><div class="modal-actions"><button class="button" type="button" data-question-cancel>Cancel</button><button class="button primary" type="submit">Save question</button></div></form>';
+      '</h2><button type="button" class="icon-button close-dialog"><i class="fa-solid fa-xmark"></i></button></div><form class="modal-body question-form"><label class="label">Question text<textarea class="input" name="questionText" required rows="3"></textarea></label><label class="label">Question type<select class="input" name="questionType"><option>Multiple Choice</option><option>True-False</option><option>Short Answer</option></select></label><div class="question-options"></div><label class="label">Marks<input class="input" name="questionMarks" type="number" min="1" step="1" required></label><div class="modal-actions"><button class="button" type="button" data-question-cancel>Cancel</button><button class="button primary" type="submit">Save question</button></div></form>';
     document.body.append(d);
     const form = d.querySelector("form"),
       type = form.elements.questionType,
@@ -521,7 +521,7 @@
       const value = type.value;
       if (value === "Multiple Choice") {
         opts.innerHTML =
-          '<span class="strong">Answer options</span><div class="question-choice"><input class="input" name="option" required aria-label="Option 1"><input type="radio" name="correctChoice" value="0" required aria-label="Correct option 1"></div><div class="question-choice"><input class="input" name="option" required aria-label="Option 2"><input type="radio" name="correctChoice" value="1" aria-label="Correct option 2"></div><div class="question-choice"><input class="input" name="option" required aria-label="Option 3"><input type="radio" name="correctChoice" value="2" aria-label="Correct option 3"></div><div class="question-choice"><input class="input" name="option" required aria-label="Option 4"><input type="radio" name="correctChoice" value="3" aria-label="Correct option 4"></div><p class="muted">Select the radio beside the correct option.</p>';
+          '<span class="strong">Answer options</span><div class="question-choice"><input class="input" name="option" required><input type="radio" name="correctChoice" value="0" required></div><div class="question-choice"><input class="input" name="option" required><input type="radio" name="correctChoice" value="1"></div><div class="question-choice"><input class="input" name="option" required><input type="radio" name="correctChoice" value="2"></div><div class="question-choice"><input class="input" name="option" required><input type="radio" name="correctChoice" value="3"></div><p class="muted">Select the radio beside the correct option.</p>';
       } else if (value === "True-False") {
         opts.innerHTML =
           '<label class="label">Correct answer<select class="input" name="correctAnswer"><option>True</option><option>False</option></select></label>';
@@ -602,7 +602,8 @@ const dataBaseUrl = document.currentScript?.src
   ? new URL("../data/", document.currentScript.src).href
   : "../data/";
 
-const fetchUsers = () => fetch(`${dataBaseUrl}users.json`).then((res) => res.json());
+const fetchUsers = () =>
+  fetch(`${dataBaseUrl}users.json`).then((res) => res.json());
 const fetchCourses = () =>
   fetch(`${dataBaseUrl}courses.json`).then((res) => res.json());
 const fetchAssignments = () =>
@@ -615,7 +616,8 @@ const fetchEnrollments = () =>
   fetch(`${dataBaseUrl}enrollments.json`).then((res) => res.json());
 const fetchExamAttempts = () =>
   fetch(`${dataBaseUrl}examAttempts.json`).then((res) => res.json());
-const fetchExams = () => fetch(`${dataBaseUrl}exams.json`).then((res) => res.json());
+const fetchExams = () =>
+  fetch(`${dataBaseUrl}exams.json`).then((res) => res.json());
 const fetchLessonProgress = () =>
   fetch(`${dataBaseUrl}lessonProgress.json`).then((res) => res.json());
 const fetchLessons = () =>
@@ -704,8 +706,12 @@ try {
 let savedNotifications = [];
 try {
   const rawNotifications = localStorage.getItem("notifications");
-  const parsedNotifications = rawNotifications ? JSON.parse(rawNotifications) : [];
-  savedNotifications = Array.isArray(parsedNotifications) ? parsedNotifications : [];
+  const parsedNotifications = rawNotifications
+    ? JSON.parse(rawNotifications)
+    : [];
+  savedNotifications = Array.isArray(parsedNotifications)
+    ? parsedNotifications
+    : [];
 } catch {
   savedNotifications = [];
 }
