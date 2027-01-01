@@ -199,11 +199,12 @@
             <div class="page-head">
               <div>
                 <h1 class="page-title">Course Content</h1>
-                <p class="muted">10 records in this view.</p>
+                <p class="muted" id="modules-count">0 records in this view.</p>
               </div>
               <div class="actions">
                 <button
                   type="button"
+                  id="create-module-btn"
                   class="button primary"
                 >
                   <i class="fa-solid fa-plus"></i>
@@ -213,213 +214,33 @@
             </div>
             <div class="actions">
               <input
-                placeholder="Search course content…"
+                id="module-search"
+                placeholder="Search modules…"
                 class="input search-input"
                 value=""
               />
+              <select id="course-filter" class="input auto">
+                <option value="">All assigned courses</option>
+              </select>
             </div>
+            <div id="module-feedback"></div>
             <div class="card flush">
               <div class="table-wrap">
                 <table class="table">
                   <thead>
                     <tr>
-                      <th>
-                        <button class="sort">Name ↕</button>
-                      </th>
-                      <th>course</th>
-                      <th>order</th>
+                      <th>Module</th>
+                      <th>Course</th>
+                      <th>Lessons</th>
+                      <th>Order</th>
                       <th class="right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody class="rows">
-                    <tr>
-                      <td>
-                        <span class="strong">Getting started</span>
-                      </td>
-                      <td>Introduction to Data Science</td>
-                      <td>1</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Putting it into practice</span>
-                      </td>
-                      <td>Introduction to Data Science</td>
-                      <td>2</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Getting started</span>
-                      </td>
-                      <td>UX Design Fundamentals</td>
-                      <td>1</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Putting it into practice</span>
-                      </td>
-                      <td>UX Design Fundamentals</td>
-                      <td>2</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Getting started</span>
-                      </td>
-                      <td>Web Development Essentials</td>
-                      <td>1</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Putting it into practice</span>
-                      </td>
-                      <td>Web Development Essentials</td>
-                      <td>2</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Getting started</span>
-                      </td>
-                      <td>Business Analytics</td>
-                      <td>1</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <span class="strong">Putting it into practice</span>
-                      </td>
-                      <td>Business Analytics</td>
-                      <td>2</td>
-                      <td class="right">
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          View
-                        </button>
-                        <button
-                          type="button"
-                          class="button ghost"
-                        >
-                          Edit
-                        </button>
-                      </td>
-                    </tr>
-                  </tbody>
+                  <tbody class="rows" id="modules-tbody"></tbody>
                 </table>
               </div>
               <div class="pager">
-                <span>Page 1 of 2</span>
-                <div class="actions">
-                  <button
-                    type="button"
-                    disabled=""
-                    class="button"
-                  >
-                    Previous
-                  </button>
-                  <button
-                    type="button"
-                    class="button"
-                  >
-                    Next
-                  </button>
-                </div>
+                <span id="modules-summary">Showing 0 modules</span>
               </div>
             </div>
           </div>
@@ -431,5 +252,6 @@
       ></div>
     </div>
     <script src="../js/app.js"></script>
+    <script type="module" src="../js/instructor/course-content.js"></script>
   </body>
 </html>
