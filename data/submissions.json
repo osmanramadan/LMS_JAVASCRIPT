@@ -24,5 +24,18 @@
     "feedback": "",
     "evaluated_at": null,
     "is_published": false
+  },
+  {
+    "id": 3,
+    "student_id": 6,
+    "assignment_id": 501,
+    "answer_text": "Updated dataset analysis with summary statistics and bar chart.",
+    "submission_url": "",
+    "submitted_at": "2027-04-23T17:00:00.000Z",
+    "status": "submitted",
+    "grade": 16,
+    "feedback": "TA reviewed: good structure, please add references before final grading.",
+    "evaluated_at": "2027-04-23T19:00:00.000Z",
+    "is_published": false
   }
 ]
