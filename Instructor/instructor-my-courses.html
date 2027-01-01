@@ -15,6 +15,11 @@
       rel="stylesheet"
       href="../style/styles.css"
     />
+    <link
+      rel="icon"
+      type="image/png"
+      href="../assets/logo.png"
+    />
   </head>
   <body>
     <div class="app">
@@ -199,7 +204,12 @@
             <div class="page-head">
               <div>
                 <h1 class="page-title">My Courses</h1>
-                <p class="muted" id="courses-count">0 records in this view.</p>
+                <p
+                  class="muted"
+                  id="courses-count"
+                >
+                  0 records in this view.
+                </p>
               </div>
             </div>
             <div class="actions">
@@ -209,10 +219,16 @@
                 class="input search-input"
                 value=""
               />
-              <select id="category-filter" class="input auto">
+              <select
+                id="category-filter"
+                class="input auto"
+              >
                 <option value="">All categories</option>
               </select>
-              <select id="status-filter" class="input auto">
+              <select
+                id="status-filter"
+                class="input auto"
+              >
                 <option value="">All statuses</option>
                 <option value="published">Published</option>
                 <option value="draft">Draft</option>
@@ -226,7 +242,10 @@
                   value=""
               /></label>
             </div>
-            <div class="course-grid" id="courses-container"></div>
+            <div
+              class="course-grid"
+              id="courses-container"
+            ></div>
           </div>
         </main>
       </div>
