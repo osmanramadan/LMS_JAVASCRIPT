@@ -22,17 +22,15 @@ const isEnrolled = enrolledCourses.some(
 const courses = JSON.parse(localStorage.getItem("courses"));
 const users = JSON.parse(localStorage.getItem("users"));
 const modules = JSON.parse(localStorage.getItem("modules")).filter(
-  (module) => module.course_id == courseId && module.status === "published",
+  (module) => module.course_id == courseId,
 );
 const lessons = JSON.parse(localStorage.getItem("lessons"));
 
 const modulesWithLessonsCount = modules.map((module) => {
   return {
     ...module,
-    lessonsCount: lessons.filter(
-      (lesson) =>
-        lesson.module_id === module.id && lesson.status === "published",
-    ).length,
+    lessonsCount: lessons.filter((lesson) => lesson.module_id === module.id)
+      .length,
   };
 });
 
