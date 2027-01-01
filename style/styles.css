@@ -1005,3 +1005,7 @@ summary::-webkit-details-marker {
   font-size: 14px;
   line-height: 1.6;
 }
+.course-cover-img{
+  overflow: hidden;
+  height: inherit;
+}
