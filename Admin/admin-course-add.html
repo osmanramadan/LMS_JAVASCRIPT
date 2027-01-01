@@ -1,152 +1,258 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Announcements · Add User · LMS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../style/styles.css"
+    />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Announcements · Add User · LMS</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="../style/styles.css" />
-</head>
-
-<body>
-  <div class="app">
-    <input type="checkbox" id="nav-toggle" class="sr-only" />
-    <aside class="sidebar">
-      <div class="brand">
-        <span class="brand-logo">
-          <img src="../assets/Logo.png" class="brand-logo" alt="" /></span>
-        <div>
-          <div class="brand-name">LMS</div>
-          <div class="brand-sub">Learning Management</div>
-        </div>
-        <div class="sidebar-close">
-          <label for="nav-toggle" class="icon-btn">
-            <i class="fa-solid fa-xmark"></i></label>
-        </div>
-      </div>
-      <nav class="side-nav">
-        <div class="nav-group">
-          <p class="nav-title">WORKSPACE</p>
-          <div class="nav-list">
-            <a href="admin-dashboard.html" class="nav-link">
-              <i class="fa-solid fa-table-cells-large"></i>
-              <span>Dashboard</span></a>
-            <a href="admin-user-management.html" class="nav-link">
-              <i class="fa-solid fa-users"></i>
-              <span>User Management</span></a>
-            <a href="admin-course-management.html" class="nav-link">
-              <i class="fa-solid fa-book-open"></i>
-              <span>Course Management</span></a>
-            <a href="admin-enrollments.html" class="nav-link">
-              <i class="fa-solid fa-clipboard-list"></i>
-              <span>Enrollments</span></a>
-            <a href="admin-announcements.html" class="nav-link active">
-              <i class="fa-solid fa-bullhorn"></i>
-              <span>Announcements</span></a>
+  <body>
+    <div class="app">
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="sr-only"
+      />
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-logo">
+            <img
+              src="../assets/Logo.png"
+              class="brand-logo"
+              alt=""
+          /></span>
+          <div>
+            <div class="brand-name">LMS</div>
+            <div class="brand-sub">Learning Management</div>
+          </div>
+          <div class="sidebar-close">
+            <label
+              for="nav-toggle"
+              class="icon-btn"
+            >
+              <i class="fa-solid fa-xmark"></i
+            ></label>
           </div>
         </div>
-        <div class="nav-group">
-          <p class="nav-title">SYSTEM</p>
-          <div class="nav-list">
-            <a href="admin-reports.html" class="nav-link">
-              <i class="fa-solid fa-chart-column"></i>
-              <span>Reports</span></a>
-            <a href="admin-system-activity.html" class="nav-link">
-              <i class="fa-solid fa-wave-square"></i>
-              <span>System Activity</span></a>
-            <a href="admin-backup-restore.html" class="nav-link">
-              <i class="fa-solid fa-box-archive"></i>
-              <span>Backup &amp; Restore</span></a>
-            <a href="admin-settings.html" class="nav-link">
-              <i class="fa-solid fa-gear"></i>
-              <span>Settings</span></a>
+        <nav class="side-nav">
+          <div class="nav-group">
+            <p class="nav-title">WORKSPACE</p>
+            <div class="nav-list">
+              <a
+                href="admin-dashboard.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span></a
+              >
+              <a
+                href="admin-user-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-users"></i>
+                <span>User Management</span></a
+              >
+              <a
+                href="admin-course-management.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-book-open"></i>
+                <span>Course Management</span></a
+              >
+              <a
+                href="admin-enrollments.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-clipboard-list"></i>
+                <span>Enrollments</span></a
+              >
+              <a
+                href="admin-announcements.html"
+                class="nav-link active"
+              >
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Announcements</span></a
+              >
+            </div>
           </div>
+          <div class="nav-group">
+            <p class="nav-title">SYSTEM</p>
+            <div class="nav-list">
+              <a
+                href="admin-reports.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-chart-column"></i>
+                <span>Reports</span></a
+              >
+              <a
+                href="admin-system-activity.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-wave-square"></i>
+                <span>System Activity</span></a
+              >
+              <a
+                href="admin-backup-restore.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-box-archive"></i>
+                <span>Backup &amp; Restore</span></a
+              >
+              <a
+                href="admin-settings.html"
+                class="nav-link"
+              >
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span></a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="side-footer">
+          <details class="dropdown up">
+            <summary class="role-toggle">
+              <span class="role-icon">
+                <i class="fa-solid fa-shield-halved"></i
+              ></span>
+              <span class="grow">
+                <strong class="role-name">Administrator</strong>
+                <span class="role-hint">Switch demo role</span></span
+              >
+              <i class="fa-solid fa-right-left"></i>
+            </summary>
+            <div class="menu">
+              <a href="admin-dashboard.html">Administrator</a>
+              <a href="../Instructor/instructor-dashboard.html">Instructor</a>
+              <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
+              <a href="../Student/student-dashboard.html">Student</a>
+              <a href="../index.html">Go to sign in</a>
+            </div>
+          </details>
         </div>
-      </nav>
-      <div class="side-footer">
-        <details class="dropdown up">
-          <summary class="role-toggle">
-            <span class="role-icon">
-              <i class="fa-solid fa-shield-halved"></i></span>
-            <span class="grow">
-              <strong class="role-name">Administrator</strong>
-              <span class="role-hint">Switch demo role</span></span>
-            <i class="fa-solid fa-right-left"></i>
-          </summary>
-          <div class="menu">
-            <a href="admin-dashboard.html">Administrator</a>
-            <a href="../Instructor/instructor-dashboard.html">Instructor</a>
-            <a href="../TA/Dashboard/ta-dashboard.html">Teaching Assistant</a>
-            <a href="../Student/student-dashboard.html">Student</a>
-            <a href="../index.html">Go to sign in</a>
+      </aside>
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <div class="mobile-only">
+              <label
+                for="nav-toggle"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bars"></i
+              ></label>
+            </div>
+            <div class="divider"></div>
+            <nav class="breadcrumb">
+              <button class="crumb-home">
+                <i class="fa-solid fa-table-cells-large"></i>
+                Workspace
+              </button>
+              <i class="fa-solid fa-chevron-right"></i>
+              <span class="truncate strong">Announcements</span>
+            </nav>
           </div>
-        </details>
-      </div>
-    </aside>
-    <div class="content">
-      <header class="topbar">
-        <div class="topbar-left">
-          <div class="mobile-only">
-            <label for="nav-toggle" class="icon-btn">
-              <i class="fa-solid fa-bars"></i></label>
+          <div class="topbar-right">
+            <div class="search">
+              <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  placeholder="Search workspace…"
+                  value=""
+              /></label>
+            </div>
+            <div class="rel">
+              <a
+                href="admin-announcements.html"
+                class="icon-btn"
+              >
+                <i class="fa-solid fa-bell"></i
+              ></a>
+              <span class="dot-unread"></span>
+            </div>
+            <div class="divider tall"></div>
+            <div class="rel">
+              <details class="rel">
+                <summary class="profile-toggle">
+                  <span class="avatar t1">AM</span>
+                  <span class="profile-text">
+                    <strong class="block">Alex Morgan</strong>
+                    <span class="block small muted">Administrator</span></span
+                  >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="menu">
+                  <a href="../index.html">Sign out</a>
+                </div>
+              </details>
+            </div>
           </div>
-          <div class="divider"></div>
-          <nav class="breadcrumb">
-            <button class="crumb-home">
-              <i class="fa-solid fa-table-cells-large"></i>
-              Workspace
-            </button>
-            <i class="fa-solid fa-chevron-right"></i>
-            <span class="truncate strong">Announcements</span>
-          </nav>
-        </div>
-        <div class="topbar-right">
-          <div class="search">
-            <label class="search-box">
-              <i class="fa-solid fa-magnifying-glass"></i>
-              <input placeholder="Search workspace…" value="" /></label>
-          </div>
-          <div class="rel">
-            <a href="admin-announcements.html" class="icon-btn">
-              <i class="fa-solid fa-bell"></i></a>
-            <span class="dot-unread"></span>
-          </div>
-          <div class="divider tall"></div>
-          <div class="rel">
-            <details class="rel">
-              <summary class="profile-toggle">
-                <span class="avatar t1">AM</span>
-                <span class="profile-text">
-                  <strong class="block">Alex Morgan</strong>
-                  <span class="block small muted">Administrator</span></span>
-                <i class="fa-solid fa-chevron-down"></i>
-              </summary>
-              <div class="menu">
-                <a href="../index.html">Sign out</a>
-              </div>
-            </details>
-          </div>
-        </div>
-      </header>
-      <main id="content" class="page">
-        <form id="addCourseForm" >
-          
-      
-          
-          <section class="card pad stack" style="padding:20px;">
-            <h2 class="section-title">Add New Course</h2>
-            <div class="detail-grid" id="details" >
-                <label class="label">Name<input class="input" name="name" id="name" required
-                  type="text"></label>
-              <label class="label">Description<input class="input" name="desc" id="desc" required
-                  type="text"></label>
-              <label class="label">Max Number Of Students<input class="input" name="max_studs" id="max_studs" required
-                  type="number"></label>
-              <label class="label">Start Date<input class="input" name="start_date" id="start_date" required
-                  type="date"></label>
-              <label class="label">End Date<input class="input" name="end_date" id="end_date" required
-                  type="date"></label>
+        </header>
+        <main
+          id="content"
+          class="page"
+        >
+          <form id="addCourseForm">
+            <section
+              class="card pad stack"
+              style="padding: 20px"
+            >
+              <h2 class="section-title">Add New Course</h2>
+              <div
+                class="detail-grid"
+                id="details"
+              >
+                <label class="label"
+                  >Name<input
+                    class="input"
+                    name="name"
+                    id="name"
+                    required
+                    type="text"
+                /></label>
+                <label class="label"
+                  >Description<input
+                    class="input"
+                    name="desc"
+                    id="desc"
+                    required
+                    type="text"
+                /></label>
+                <label class="label"
+                  >Max Number Of Students<input
+                    class="input"
+                    name="max_studs"
+                    id="max_studs"
+                    required
+                    type="number"
+                /></label>
+                <label class="label"
+                  >Start Date<input
+                    class="input"
+                    name="start_date"
+                    id="start_date"
+                    required
+                    type="date"
+                /></label>
+                <label class="label"
+                  >End Date<input
+                    class="input"
+                    name="end_date"
+                    id="end_date"
+                    required
+                    type="date"
+                /></label>
 
                 <select
                   class="input"
@@ -165,263 +271,242 @@
                   <option value="published">published</option>
                   <option value="draft">draft</option>
                 </select>
-             
-          
-              <label class="label">Course Image<input class="input" name="img" id="course_img" required type="text"></label>
 
-             
+                <label class="label"
+                  >Course Image<input
+                    class="input"
+                    name="img"
+                    id="course_img"
+                    required
+                    type="text"
+                /></label>
+              </div>
 
-            </div>
-
-            <div class="actions" >
-              <a class="btn" href="../Admin/admin-course-management.html">Cancel</a>
-              <button class="btn btn-primary" type="submit">Add Course</button>
-            </div>
-          </section>
-
-        </form>
-
-      </main>
+              <div class="actions">
+                <a
+                  class="btn"
+                  href="../Admin/admin-course-management.html"
+                  >Cancel</a
+                >
+                <button
+                  class="btn btn-primary"
+                  type="submit"
+                >
+                  Add Course
+                </button>
+              </div>
+            </section>
+          </form>
+        </main>
+      </div>
+      <div
+        role="status"
+        class="sr-only"
+      ></div>
     </div>
-    <div role="status" class="sr-only"></div>
-  </div>
 
+    <script>
+      let details = document.getElementById("details");
 
-  <script>
-  
+      function getCoursesCategories() {
+        let data = JSON.parse(localStorage.getItem("coursesCategories")) || [];
 
-    let details  = document.getElementById("details")
-        
-    
-
-    function getCoursesCategories() {
-
-      let data = JSON.parse(localStorage.getItem("coursesCategories")) || []
-
-      return data;
-
-    }
-
-
-
-    function getCourses() {
-
-      let data = JSON.parse(localStorage.getItem("courses")) || []
-
-      return data;
-
-    }
-
-
-    function getTas() {
-
-      let data = JSON.parse(localStorage.getItem("users")) || []
-      
-      return data.filter((elm)=>elm.role.toLowerCase()=="ta");
-
-    }
-
-
-
-    function getInstructors() {
-
-      let data = JSON.parse(localStorage.getItem("users")) || []
-      return data.filter((elm)=>elm.role.toLowerCase()=="instructor");
-
-    }
-   
-
-    // ***************** ******************  ***************
-
-    let instructors = getInstructors()
-    
-    let selectInsts  = document.createElement("select")
-    selectInsts.id= "instru_id"
-    selectInsts.classList.add("input")
-    selectInsts.style.cssText =`height:30px;margin-top:23px`
-
-    let opt_title  = document.createElement("option")
-
-    opt_title.value = "";
-    opt_title.innerText = "Choose A Instructor"
-    opt_title.disabled = "true"
-    opt_title.selected = "true"
-
-    selectInsts.appendChild(opt_title)
-
-    instructors.forEach(elm => {
-           
-         let opt  = document.createElement("option")
-
-         opt.value = elm.id;
-         opt.dataset.name = elm.firstname + " " + elm.lastname; 
-         opt.innerText = elm.firstname +" "+elm.lastname;
-
-         selectInsts.appendChild(opt)
-        
-    });
-
-    details.appendChild(selectInsts)
-
-  //  **************
-
-    let cats = getCoursesCategories()
-    
-    let selectCat  = document.createElement("select")
-    selectCat.id= "cat_id"
-    selectCat.classList.add("input")
-    selectCat.style.cssText =`height:30px;margin-top:23px`
-    opt_title  = document.createElement("option")
-
-    opt_title.value = "";
-    opt_title.innerText = "Choose A Category"
-    opt_title.disabled = "true"
-    opt_title.selected = "true"
-    selectCat.appendChild(opt_title)
-    cats.forEach(elm => {
-           
-         let opt  = document.createElement("option")
-         opt.dataset.name = elm.name;
-         opt.value = elm.id;
-         opt.innerText = elm.name;
-         
-
-         selectCat.appendChild(opt)
-        
-    });
-
-    details.appendChild(selectCat)
-
-    // ******************************
-
-    let tas = getTas()
-    
-    let selectOfTa  = document.createElement("fieldset")
-    selectOfTa.id = "tas_ids"
-    selectOfTa.classList.add("input")
-    selectOfTa.name = "tas_persons"
-    selectOfTa.style.cssText =`margin-top:23px`
-
-    
-    tas.forEach(elm => {
-           
-         let opt  = document.createElement("input")
-         let lb  = document.createElement("label")
-
-         
-         let br  = document.createElement("br")
-         
-         const inputId = `ta-${elm.id}`;
-         opt.value = elm.id;
-         opt.name = "tas";
-         opt.type = "checkbox"
-         opt.id = inputId
-
-         lb.htmlFor = inputId
-         lb.innerText = elm.firstname + " " + elm.lastname;
-         
-
-         selectOfTa.appendChild(opt)
-         selectOfTa.appendChild(lb)
-         selectOfTa.appendChild(br)
-        
-    });
-
-    details.appendChild(selectOfTa)
-
-
-
-    let addCourseForm = document.getElementById("addCourseForm")
-
-    let desc = document.getElementById("desc")
-    let name = document.getElementById("name")
-    let course_img = document.getElementById("course_img")
-    let max_studs = document.getElementById("max_studs")
-    let start_date = document.getElementById("start_date")
-    let end_date = document.getElementById("end_date")
-    let cr_status = document.getElementById("cr_status")
-    let cat_id = document.getElementById("cat_id")
-    let instru_id = document.getElementById("instru_id")
-    let tas_ids = document.getElementById("tas_ids")
-   
-
-    addCourseForm.addEventListener("submit", (e) => {
-      e.preventDefault()
-       
-      if(desc.value.trim()==''||name.value.trim()==''||course_img.value.trim()==''||
-      max_studs.value.trim()==''|start_date.value.trim()==''||
-      end_date.value.trim()==''||cr_status.value.trim()==''||cat_id.value.trim()==''||instru_id.value.trim()==''){
-             
-        alert("All Fields Must Be Filled")
-        return;
+        return data;
       }
 
-      if(start_date.value>end_date.value){
-           alert("Date of Start Must be less than End")
-           return
+      function getCourses() {
+        let data = JSON.parse(localStorage.getItem("courses")) || [];
+
+        return data;
       }
 
-     const tas_ids = document.getElementById("tas_ids");
+      function getTas() {
+        let data = JSON.parse(localStorage.getItem("users")) || [];
 
-     const selectedTas = Array.from(
-        tas_ids.querySelectorAll('input[type="checkbox"]:checked')
-       ).map((checkbox) => checkbox.value);
-
-
-       const selectedInstr = selectInsts?.selectedOptions[0];
-       const selectedCat = selectCat?.selectedOptions[0];
-
-      let newCourse = {
-        id: crypto.randomUUID(),
-        desc:desc.value,
-        name: name.value,
-        course_img: course_img.value,
-        updated_at: new Date().toISOString(),
-        created_at: new Date().toISOString(),
-        start_date : start_date.value,
-        end_date:end_date.value,
-        stud_mx_num : max_studs.value,
-        categoryId : cat_id.value,
-        categoryName: selectedCat?.dataset.name || "",
-        stud_nums_now: 0,
-        status: cr_status.value  ,
-        taIds :selectedTas.length > 0 ? selectedTas :[],
-        instructor_id:instru_id.value,
-        instructorName: selectedInstr?.dataset.name || ""
+        return data.filter((elm) => elm.role.toLowerCase() == "ta");
       }
-     
-      let courses = getCourses()
 
-      let newCrs = JSON.parse(localStorage.getItem("courses"))
+      function getInstructors() {
+        let data = JSON.parse(localStorage.getItem("users")) || [];
+        return data.filter((elm) => elm.role.toLowerCase() == "instructor");
+      }
 
-      localStorage.setItem("courses", JSON.stringify([...newCrs, newCourse]))
+      // ***************** ******************  ***************
 
-      alert("Course Added Successfully") 
+      let instructors = getInstructors();
 
-      desc.value = ''
-      course_img.value = ''
-      name.value = ''
-      start_date.value=''
-      end_date.value = ''
-      max_studs.value = ''
-      cat_id.value = ''
-      cr_status.value = ''
-      instru_id.value = ''
-       Array.from(
-        tas_ids.querySelectorAll('input[type="checkbox"]:checked')
-       ).forEach((checkbox) => {
-        checkbox.removeAttribute("checked")
-        checkbox.checked = false
+      let selectInsts = document.createElement("select");
+      selectInsts.id = "instru_id";
+      selectInsts.classList.add("input");
+      selectInsts.style.cssText = `height:30px;margin-top:23px`;
+
+      let opt_title = document.createElement("option");
+
+      opt_title.value = "";
+      opt_title.innerText = "Choose A Instructor";
+      opt_title.disabled = "true";
+      opt_title.selected = "true";
+
+      selectInsts.appendChild(opt_title);
+
+      instructors.forEach((elm) => {
+        let opt = document.createElement("option");
+
+        opt.value = elm.id;
+        opt.dataset.name = elm.firstname + " " + elm.lastname;
+        opt.innerText = elm.firstname + " " + elm.lastname;
+
+        selectInsts.appendChild(opt);
       });
-      window.location.href = "/Admin/admin-course-management.html"
 
-    })
+      details.appendChild(selectInsts);
 
+      //  **************
 
+      let cats = getCoursesCategories();
 
+      let selectCat = document.createElement("select");
+      selectCat.id = "cat_id";
+      selectCat.classList.add("input");
+      selectCat.style.cssText = `height:30px;margin-top:23px`;
+      opt_title = document.createElement("option");
 
+      opt_title.value = "";
+      opt_title.innerText = "Choose A Category";
+      opt_title.disabled = "true";
+      opt_title.selected = "true";
+      selectCat.appendChild(opt_title);
+      cats.forEach((elm) => {
+        let opt = document.createElement("option");
+        opt.dataset.name = elm.name;
+        opt.value = elm.id;
+        opt.innerText = elm.name;
 
-  </script>
-</body>
+        selectCat.appendChild(opt);
+      });
 
+      details.appendChild(selectCat);
+
+      // ******************************
+
+      let tas = getTas();
+
+      let selectOfTa = document.createElement("fieldset");
+      selectOfTa.id = "tas_ids";
+      selectOfTa.classList.add("input");
+      selectOfTa.name = "tas_persons";
+      selectOfTa.style.cssText = `margin-top:23px`;
+
+      tas.forEach((elm) => {
+        let opt = document.createElement("input");
+        let lb = document.createElement("label");
+
+        let br = document.createElement("br");
+
+        const inputId = `ta-${elm.id}`;
+        opt.value = elm.id;
+        opt.name = "tas";
+        opt.type = "checkbox";
+        opt.id = inputId;
+
+        lb.htmlFor = inputId;
+        lb.innerText = elm.firstname + " " + elm.lastname;
+
+        selectOfTa.appendChild(opt);
+        selectOfTa.appendChild(lb);
+        selectOfTa.appendChild(br);
+      });
+
+      details.appendChild(selectOfTa);
+
+      let addCourseForm = document.getElementById("addCourseForm");
+
+      let desc = document.getElementById("desc");
+      let name = document.getElementById("name");
+      let course_img = document.getElementById("course_img");
+      let max_studs = document.getElementById("max_studs");
+      let start_date = document.getElementById("start_date");
+      let end_date = document.getElementById("end_date");
+      let cr_status = document.getElementById("cr_status");
+      let cat_id = document.getElementById("cat_id");
+      let instru_id = document.getElementById("instru_id");
+      let tas_ids = document.getElementById("tas_ids");
+
+      addCourseForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        if (
+          desc.value.trim() == "" ||
+          name.value.trim() == "" ||
+          course_img.value.trim() == "" ||
+          (max_studs.value.trim() == "") | (start_date.value.trim() == "") ||
+          end_date.value.trim() == "" ||
+          cr_status.value.trim() == "" ||
+          cat_id.value.trim() == "" ||
+          instru_id.value.trim() == ""
+        ) {
+          alert("All Fields Must Be Filled");
+          return;
+        }
+
+        if (start_date.value > end_date.value) {
+          alert("Date of Start Must be less than End");
+          return;
+        }
+
+        const tas_ids = document.getElementById("tas_ids");
+
+        const selectedTas = Array.from(
+          tas_ids.querySelectorAll('input[type="checkbox"]:checked'),
+        ).map((checkbox) => checkbox.value);
+
+        const selectedInstr = selectInsts?.selectedOptions[0];
+        const selectedCat = selectCat?.selectedOptions[0];
+
+        let newCourse = {
+          id: crypto.randomUUID(),
+          desc: desc.value,
+          name: name.value,
+          course_img: course_img.value,
+          updated_at: new Date().toISOString(),
+          created_at: new Date().toISOString(),
+          start_date: start_date.value,
+          end_date: end_date.value,
+          stud_mx_num: max_studs.value,
+          categoryId: cat_id.value,
+          categoryName: selectedCat?.dataset.name || "",
+          stud_nums_now: 0,
+          status: cr_status.value,
+          taIds: selectedTas.length > 0 ? selectedTas : [],
+          instructor_id: instru_id.value,
+          instructorName: selectedInstr?.dataset.name || "",
+        };
+
+        let courses = getCourses();
+
+        let newCrs = JSON.parse(localStorage.getItem("courses"));
+
+        localStorage.setItem("courses", JSON.stringify([...newCrs, newCourse]));
+
+        alert("Course Added Successfully");
+
+        desc.value = "";
+        course_img.value = "";
+        name.value = "";
+        start_date.value = "";
+        end_date.value = "";
+        max_studs.value = "";
+        cat_id.value = "";
+        cr_status.value = "";
+        instru_id.value = "";
+        Array.from(
+          tas_ids.querySelectorAll('input[type="checkbox"]:checked'),
+        ).forEach((checkbox) => {
+          checkbox.removeAttribute("checked");
+          checkbox.checked = false;
+        });
+        window.location.href = "/Admin/admin-course-management.html";
+      });
+    </script>
+  </body>
 </html>

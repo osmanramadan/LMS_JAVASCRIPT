@@ -8,8 +8,7 @@ function getCurrentInstructorId() {
       if (profile && profile.id !== undefined && profile.id !== null) {
         return Number(profile.id);
       }
-    } catch {
-    }
+    } catch {}
   }
 
   return 2;
@@ -27,7 +26,13 @@ function getCurrentInstructor(allUsers) {
   );
 }
 
-const COVER_TONES = ["tone-blue", "tone-purple", "tone-teal", "tone-gold", "tone-sky"];
+const COVER_TONES = [
+  "tone-blue",
+  "tone-purple",
+  "tone-teal",
+  "tone-gold",
+  "tone-sky",
+];
 
 const coursesContainer = document.getElementById("courses-container");
 const coursesCount = document.getElementById("courses-count");
@@ -159,7 +164,8 @@ function filterCourses() {
 
   const filtered = assignedCourses.filter((course) => {
     const matchesSearch = course.name.toLowerCase().includes(search);
-    const matchesCategory = !catId || Number(course.categoryId) === Number(catId);
+    const matchesCategory =
+      !catId || Number(course.categoryId) === Number(catId);
     const matchesStatus = !status || course.status === status;
     const matchesDate =
       !fromDate || (course.start_date && course.start_date >= fromDate);
@@ -194,8 +200,9 @@ window.addEventListener("load", async () => {
 
   assignedCourses = currentInstructor
     ? allCourses.filter(
-      (course) => Number(course.instructor_id) === Number(currentInstructor.id),
-    )
+        (course) =>
+          Number(course.instructor_id) === Number(currentInstructor.id),
+      )
     : [];
 
   categories.forEach((cat) => {
