@@ -137,7 +137,7 @@ const filterNotifications = () => {
 };
 
 notificationsSearch.addEventListener("input", filterNotifications);
-notificationStatus.addEventListener( "change", filterNotifications );
+notificationStatus.addEventListener("change", filterNotifications);
 notificationsContainer.addEventListener("click", (e) => {
   const button = e.target.closest(".mark-as-read");
   if (!button) return;

@@ -216,22 +216,22 @@
                   Categories
                 </button>
                 <a href="/Admin/admin-category-add.html">
-                    <button
-                  type="button"
-                  class="btn btn-primary"
-                >
-                  <i class="fa-solid fa-plus"></i>
-                  Create Category
-                </button>
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                    Create Category
+                  </button>
                 </a>
                 <a href="/Admin/admin-course-add.html">
                   <button
-                  type="button"
-                  class="btn btn-primary"
-                >
-                  <i class="fa-solid fa-plus"></i>
-                  Create course
-                </button>
+                    type="button"
+                    class="btn btn-primary"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                    Create course
+                  </button>
                 </a>
               </div>
             </div>
@@ -261,7 +261,7 @@
                   value=""
               /></label>
             </div>
-              <div class="card flush">
+            <div class="card flush">
               <div class="table-wrap">
                 <table class="table">
                   <thead>
@@ -301,7 +301,6 @@
                 </div>
               </div>
             </div>
-           
           </div>
         </main>
       </div>
@@ -310,7 +309,7 @@
         class="sr-only"
       ></div>
     </div>
-      <script>
+    <script>
       function getCategories() {
         let data = JSON.parse(localStorage.getItem("coursesCategories")) || [];
 
@@ -389,11 +388,14 @@
               (e) => e.id != btnDel.dataset.id,
             );
 
-            localStorage.setItem("coursesCategories", JSON.stringify([...crsCatsWithOutOne]));
+            localStorage.setItem(
+              "coursesCategories",
+              JSON.stringify([...crsCatsWithOutOne]),
+            );
             window.location.reload();
           }
         });
       }
     </script>
-</body>
+  </body>
 </html>
