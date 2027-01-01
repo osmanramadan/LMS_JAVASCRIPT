@@ -39,3 +39,5 @@ if (course) {
   courseName.textContent = course.name;
   courseStudents.innerText = course.stud_nums_now;
 }
+
+
