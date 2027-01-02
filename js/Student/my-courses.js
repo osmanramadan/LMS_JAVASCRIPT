@@ -5,6 +5,10 @@ const coursesInView = document.getElementById("course-in-view");
 const profile = JSON.parse(sessionStorage.getItem("profile"));
 const userId = profile ? profile.id : null;
 const courses = JSON.parse(localStorage.getItem("courses"));
+const modules = JSON.parse(localStorage.getItem("modules"));
+const lessons = JSON.parse(localStorage.getItem("lessons"));
+const lessonProgress = JSON.parse(localStorage.getItem("lessonProgress"));
+const enrolledCourses = JSON.parse(localStorage.getItem("enrollments"));
 const enrollBtn = document.getElementById("enroll-button");
 const enrolledCourseIds = JSON.parse(localStorage.getItem("enrollments"))
   .filter(
@@ -51,6 +55,29 @@ const displayCourses = (courseList) => {
     for (let i = 0; i < courseList.length; i++) {
       const course = courseList[i];
 
+      const courseModules = modules.filter(
+        (module) =>
+          module.course_id == course.id && module.status == "published",
+      );
+
+      const courseLessons = lessons.filter(
+        (lesson) =>
+          courseModules.some((module) => module.id == lesson.module_id) &&
+          lesson.status == "published",
+      );
+
+      const completedLessons = lessonProgress.filter(
+        (progress) =>
+          progress.student_id == userId &&
+          progress.course_id == course.id &&
+          progress.is_completed,
+      ).length;
+
+      const progressPercentage =
+        courseLessons.length > 0
+          ? Math.round((completedLessons / courseLessons.length) * 100)
+          : 0;
+
       const category = coursesCategories.find(
         (cat) => cat.id == course.categoryId,
       );
@@ -87,7 +114,7 @@ const displayCourses = (courseList) => {
                   >
                     <div
                       class="progress-fill"
-                      style="width: 50%"
+                      style="width: ${progressPercentage}%"
                     ></div>
                   </div>
                   <a
