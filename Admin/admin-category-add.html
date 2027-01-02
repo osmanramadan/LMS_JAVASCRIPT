@@ -245,7 +245,7 @@
               <div class="actions">
                 <a
                   class="btn"
-                  href="../Admin/admin-course-management.html"
+                  href="/Admin/admin-category-management.html"
                   >Cancel</a
                 >
                 <button
@@ -298,20 +298,16 @@
           updated_at: new Date().toISOString(),
           created_at: new Date().toISOString(),
         };
-        let data = getCoursesCategories();
 
-        if (data.length > 0) {
-          let newCats = JSON.parse(localStorage.getItem("coursesCategories"));
+          let newCats = JSON.parse(localStorage.getItem("coursesCategories")) || [];
 
           localStorage.setItem(
             "coursesCategories",
             JSON.stringify([...newCats, newCat]),
           );
-          alert("Category Added Successfully");
-        } else {
-          localStorage.setItem("coursesCategories", JSON.stringify([newCat]));
-          alert("Category Added Successfully");
-        }
+
+        alert("Category Added Successfully");
+        
         desc.value = "";
         cat_img.value = "";
         name.value = "";

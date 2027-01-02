@@ -479,17 +479,14 @@
           end_date: end_date.value,
           stud_mx_num: max_studs.value,
           categoryId: cat_id.value,
-          categoryName: selectedCat?.dataset.name || "",
           stud_nums_now: 0,
           status: cr_status.value,
           taIds: selectedTas.length > 0 ? selectedTas : [],
-          instructor_id: instru_id.value,
-          instructorName: selectedInstr?.dataset.name || "",
+          instructor_id: instru_id.value
         };
 
-        let courses = getCourses();
 
-        let newCrs = JSON.parse(localStorage.getItem("courses"));
+        let newCrs = JSON.parse(localStorage.getItem("courses")) || [];
 
         localStorage.setItem("courses", JSON.stringify([...newCrs, newCourse]));
 

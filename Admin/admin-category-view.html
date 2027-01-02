@@ -7,6 +7,28 @@
       content="width=device-width, initial-scale=1"
     />
     <title>Announcements · View Category · LMS</title>
+
+    <script>
+
+      function getCoursesCats() {
+        let data = JSON.parse(localStorage.getItem("coursesCategories")) || [];
+
+        return data;
+      }
+      const params = new URLSearchParams(window.location.search);
+      let catsBeforeUpdate = getCoursesCats();
+
+      let catByID =
+        catsBeforeUpdate.find((e) => e.id == params.get("id")) || undefined;
+
+      if (catByID == undefined || catByID == null) {
+        window.location.href = "/Admin/admin-category-management.html";
+      }
+
+    </script>
+
+
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -205,29 +227,30 @@
           <div class="stack">
             <a
               class="link"
-              href="admin-course-management.html"
-              ><i class="fa-solid fa-arrow-left"></i> Back to Course
+              href="/Admin/admin-category-management.html"
+              ><i class="fa-solid fa-arrow-left"></i> Back to Category
               Management</a
             >
             <div class="page-head">
               <div>
                 <h1 class="page-title">Category details</h1>
-                <p class="muted">Data Science</p>
+                
               </div>
               <div class="actions">
                 <a
                   class="button primary"
-                  href="admin-category-edit.html"
+                  id="edit-category"
+                  href=""
                   >Edit category</a
                 >
               </div>
             </div>
             <section class="card padded stack">
-              <h2 class="section-title">Data Science</h2>
+              <h2 class="section-title" id="cat_name"></h2>
               <div class="detail-grid">
                 <div>
-                  <span class="muted">Courses</span>
-                  <p class="strong">Introduction to Data Science · 5 courses</p>
+                
+                  <p class="strong" id="cat_desc"></p>
                 </div>
               </div>
             </section>
@@ -239,6 +262,19 @@
         class="sr-only"
       ></div>
     </div>
-    <script src="../js/app.js"></script>
+    <script>
+
+            let edit_category = document.getElementById("edit-category")
+
+            edit_category.href = `/Admin/admin-category-edit.html?id=${catByID.id}`
+
+             let name = document.getElementById("cat_name")         
+             let desc = document.getElementById("cat_desc")     
+             
+             
+            name.innerText = catByID.name
+            desc.innerText = catByID.desc
+
+    </script>
   </body>
 </html>
