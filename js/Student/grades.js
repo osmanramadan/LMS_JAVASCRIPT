@@ -4,25 +4,25 @@ const exams = JSON.parse(localStorage.getItem("exams"));
 const userId = JSON.parse(sessionStorage.getItem("profile")).id;
 const examsGrades = examAttempts.filter((exam) => {
   return (
-    exam.student_id === userId &&
-    exam.grade !== null &&
-    exam.is_published === true &&
-    exam.status === "submitted"
+    exam.student_id == userId &&
+    exam.grade != null &&
+    exam.is_published == true &&
+    exam.status == "submitted"
   );
 });
 const submissions = JSON.parse(localStorage.getItem("submissions"));
 const assignmentGrades = submissions.filter((submission) => {
   return (
-    submission.student_id === userId &&
-    submission.grade !== null &&
-    submission.is_published === true
+    submission.student_id == userId &&
+    submission.grade != null &&
+    submission.is_published == true
   );
 });
 
 const grades = [
   ...assignmentGrades.map((submission) => {
     const assignment = assignments.find(
-      (a) => a.id === submission.assignment_id,
+      (a) => a.id == submission.assignment_id,
     );
 
     return {
@@ -34,7 +34,7 @@ const grades = [
   }),
 
   ...examsGrades.map((attempt) => {
-    const exam = exams.find((e) => e.id === attempt.exam_id);
+    const exam = exams.find((e) => e.id == attempt.exam_id);
 
     return {
       title: exam.title,

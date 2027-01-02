@@ -1015,3 +1015,10 @@ summary::-webkit-details-marker {
   font-size: 14px;
   line-height: 1.6;
 }
+
+.mark-complete{
+  display: flex;
+  justify-content:end;
+  align-items: center;
+  flex-direction: row-reverse;
+}

@@ -38,7 +38,7 @@ const displayCertificates = () => {
             ${filteredCertificates
               .map((certificate) => {
                 const course = courses.find(
-                  (c) => c.id === certificate.course_id,
+                  (c) => c.id == certificate.course_id,
                 );
 
                 return `

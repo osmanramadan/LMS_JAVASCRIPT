@@ -2,15 +2,17 @@ const coursesContainer = document.getElementById("courses-container");
 const categoriesDropdown = document.getElementById("categories-dropdown");
 const coursesSearch = document.getElementById("courses-search");
 const coursesInView = document.getElementById("course-in-view");
-const profile = JSON.parse( sessionStorage.getItem( "profile" ) );
+const profile = JSON.parse(sessionStorage.getItem("profile"));
 const userId = profile ? profile.id : null;
 const courses = JSON.parse(localStorage.getItem("courses"));
 const enrollBtn = document.getElementById("enroll-button");
 const enrolledCourseIds = JSON.parse(localStorage.getItem("enrollments"))
   .filter(
-    (enroll) => enroll.student_id === userId && enroll.status === "active",
+    (enroll) =>
+      enroll.student_id == userId &&
+      (enroll.status == "active" || enroll.status == "pending"),
   )
-  .map((enroll) => enroll.course_id);
+  .map((enroll) => Number(enroll.course_id));
 
 const publishedCourses = courses.filter(
   (course) =>
@@ -50,17 +52,21 @@ const displayCourses = (courseList) => {
       const course = courseList[i];
 
       const category = coursesCategories.find(
-        (cat) => cat.id === course.categoryId,
+        (cat) => cat.id == course.categoryId,
       );
 
-      const instructor = users.find((user) => user.id === course.instructor_id);
+      const instructor = users.find((user) => user.id == course.instructor_id);
       const courseCard = document.createElement("article");
       courseCard.className = "card flush";
 
       courseCard.innerHTML = `
-                <div class="course-cover tone-blue">
-                  <i class="fa-solid fa-book-open"></i>
-                </div>
+                <div class="course-cover tone-purple">
+                  ${
+                    course.course_img
+                      ? `<img src="${course.course_img}" alt="${course.name}" class="course-cover-img">`
+                      : `<i class="fa-solid fa-book-open"></i>`
+                  }
+              </div>
                 <div class="course-body">
                   <div class="actions">
                     <span class="badge info">
@@ -106,7 +112,7 @@ const filterCourses = () => {
     const matchesSearch = course.name.toLowerCase().includes(searchValue);
 
     const matchesCategory =
-      categoryId === "all" || course.categoryId === Number(categoryId);
+      categoryId === "all" || course.categoryId == Number(categoryId);
 
     return matchesSearch && matchesCategory;
   });

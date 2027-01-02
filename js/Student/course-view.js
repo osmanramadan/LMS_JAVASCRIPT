@@ -29,7 +29,7 @@ const lessons = JSON.parse(localStorage.getItem("lessons"));
 const modulesWithLessonsCount = modules.map((module) => {
   return {
     ...module,
-    lessonsCount: lessons.filter((lesson) => lesson.module_id === module.id)
+    lessonsCount: lessons.filter((lesson) => lesson.module_id == module.id)
       .length,
   };
 });
@@ -40,11 +40,11 @@ const courseCategories = JSON.parse(localStorage.getItem("coursesCategories"));
 const course = courses.find((c) => c.id == courseId);
 
 if (course) {
-  const instructor = users.find((user) => user.id === course.instructor_id);
+  const instructor = users.find((user) => user.id == course.instructor_id);
 
   const courseTAs = users.filter((user) => course.taIds.includes(user.id));
 
-  const category = courseCategories.find((cat) => cat.id === course.categoryId);
+  const category = courseCategories.find((cat) => cat.id == course.categoryId);
 
   courseTitle.textContent = course.name;
   courseDescription.textContent = course.desc;
