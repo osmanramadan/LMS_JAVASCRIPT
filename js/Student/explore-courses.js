@@ -48,7 +48,7 @@ const displayCourses = (courseList) => {
              <div class="course-cover tone-purple">
                   ${
                     course.course_img
-                      ? `<img src="${course.course_img}" alt="${course.name}">`
+                      ? `<img src="${course.course_img}" alt="${course.name}" class="course-cover-img">`
                       : `<i class="fa-solid fa-book-open"></i>`
                   }
               </div>

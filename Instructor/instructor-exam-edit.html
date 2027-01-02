@@ -15,6 +15,11 @@
       rel="stylesheet"
       href="../style/styles.css"
     />
+    <link
+      rel="icon"
+      type="image/png"
+      href="../assets/logo.png"
+    />
   </head>
   <body>
     <div class="app">
@@ -43,6 +48,7 @@
             ></label>
           </div>
         </div>
+
         <nav class="side-nav">
           <div class="nav-group">
             <p class="nav-title">WORKSPACE</p>
@@ -51,76 +57,77 @@
               class="nav-link"
             >
               <i class="fa-solid fa-table-cells-large"></i>
-              <span>Dashboard</span></a
-            >
+              <span>Dashboard</span>
+            </a>
             <a
               href="instructor-my-courses.html"
               class="nav-link"
             >
               <i class="fa-solid fa-book-open"></i>
-              <span>My Courses</span></a
-            >
+              <span>My Courses</span>
+            </a>
             <a
               href="instructor-course-content.html"
               class="nav-link"
             >
               <i class="fa-solid fa-file-lines"></i>
-              <span>Course Content</span></a
-            >
+              <span>Course Content</span>
+            </a>
             <a
               href="instructor-assignments.html"
               class="nav-link"
             >
               <i class="fa-solid fa-clipboard-list"></i>
-              <span>Assignments</span></a
-            >
+              <span>Assignments</span>
+            </a>
             <a
               href="instructor-exams.html"
-              class="nav-link"
+              class="nav-link active"
             >
               <i class="fa-solid fa-file-lines"></i>
-              <span>Exams</span></a
-            >
+              <span>Exams</span>
+            </a>
             <a
               href="instructor-students.html"
               class="nav-link"
             >
               <i class="fa-solid fa-users"></i>
-              <span>Students</span></a
-            >
+              <span>Students</span>
+            </a>
             <a
               href="instructor-grades.html"
               class="nav-link"
             >
               <i class="fa-solid fa-chart-column"></i>
-              <span>Grades</span></a
-            >
+              <span>Grades</span>
+            </a>
             <a
               href="instructor-announcements.html"
-              class="nav-link active"
+              class="nav-link"
             >
               <i class="fa-solid fa-bullhorn"></i>
-              <span>Announcements</span></a
-            >
+              <span>Announcements</span>
+            </a>
             <a
               href="instructor-profile.html"
               class="nav-link"
             >
               <i class="fa-solid fa-user"></i>
-              <span>Profile</span></a
-            >
+              <span>Profile</span>
+            </a>
           </div>
         </nav>
+
         <div class="side-footer">
           <details class="dropdown opens-up">
             <summary class="role-toggle">
               <span class="role-icon">
-                <i class="fa-solid fa-shield-halved"></i
-              ></span>
+                <i class="fa-solid fa-shield-halved"></i>
+              </span>
               <span class="grow">
                 <strong class="role-name">Instructor</strong>
-                <span class="role-hint">Switch demo role</span></span
-              >
+                <span class="role-hint">Switch demo role</span>
+              </span>
               <i class="fa-solid fa-right-left"></i>
             </summary>
             <div class="menu">
@@ -133,6 +140,7 @@
           </details>
         </div>
       </aside>
+
       <div class="content">
         <header class="topbar">
           <div class="topbar-left">
@@ -141,8 +149,8 @@
                 for="nav-toggle"
                 class="icon-button"
               >
-                <i class="fa-solid fa-bars"></i
-              ></label>
+                <i class="fa-solid fa-bars"></i>
+              </label>
             </div>
             <div class="divider"></div>
             <nav class="page-navigation">
@@ -151,9 +159,10 @@
                 Workspace
               </button>
               <i class="fa-solid fa-chevron-right"></i>
-              <span class="truncate strong">Announcements</span>
+              <span class="truncate strong">examedit</span>
             </nav>
           </div>
+
           <div class="topbar-right">
             <div class="search">
               <label class="search-box">
@@ -161,15 +170,17 @@
                 <input
                   placeholder="Search workspace…"
                   value=""
-              /></label>
+                />
+              </label>
             </div>
+
             <div class="relative">
               <a
                 href="instructor-announcements.html"
                 class="icon-button"
               >
-                <i class="fa-solid fa-bell"></i
-              ></a>
+                <i class="fa-solid fa-bell"></i>
+              </a>
               <span class="dot-unread"></span>
             </div>
             <div class="divider tall"></div>
@@ -179,8 +190,8 @@
                   <span class="avatar tone-blue">OB</span>
                   <span class="profile-text">
                     <strong class="block">Olivia Bennett</strong>
-                    <span class="block small muted">Instructor</span></span
-                  >
+                    <span class="block small muted">Instructor</span>
+                  </span>
                   <i class="fa-solid fa-chevron-down"></i>
                 </summary>
                 <div class="menu">
@@ -197,89 +208,114 @@
         >
           <form
             class="stack"
-            data-demo-form
+            data-exam-form
           >
             <div class="stack">
               <a
                 class="link"
                 href="../Instructor/instructor-exams.html"
-                ><i class="fa-solid fa-arrow-left"></i> Back to Exam</a
               >
+                <i class="fa-solid fa-arrow-left"></i> Back to Exam
+              </a>
               <div class="page-head">
                 <div>
                   <h1 class="page-title">Edit exam</h1>
-                  <p class="muted">Foundations Checkpoint</p>
                 </div>
               </div>
               <section class="card padded stack">
-                <h2 class="section-title">Foundations Checkpoint</h2>
+                <h2
+                  class="section-title"
+                  data-exam-title
+                ></h2>
                 <div class="detail-grid">
                   <label class="label"
-                    >Title<input
+                    >Title
+                    <input
                       class="input"
                       name="title"
-                      value="Sample title"
                       required
-                      type="text" /></label
-                  ><label class="label"
-                    >Course<input
+                      type="text"
+                    />
+                  </label>
+                  <label class="label"
+                    >Course
+                    <select
                       class="input"
-                      name="course"
-                      value="Introduction to Data Science"
+                      name="course_id"
                       required
-                      type="text" /></label
-                  ><label class="label"
-                    >Description<input
+                    >
+                      <option value="">select a course</option>
+                    </select>
+                  </label>
+                  <label class="label"
+                    >Description
+                    <input
                       class="input"
                       name="description"
-                      value="Build practical data skills through guided lessons and projects."
                       required
-                      type="text" /></label
-                  ><label class="label"
-                    >Duration (minutes)<input
+                      type="text"
+                    />
+                  </label>
+                  <label class="label"
+                    >Duration (minutes)
+                    <input
                       class="input"
-                      name="duration-(minutes)"
-                      value="60"
-                      required
-                      type="number" /></label
-                  ><label class="label"
-                    >Available from<input
-                      class="input"
-                      name="available-from"
-                      value="Sample available from"
-                      required
-                      type="date" /></label
-                  ><label class="label"
-                    >Available until<input
-                      class="input"
-                      name="available-until"
-                      value="Sample available until"
-                      required
-                      type="date" /></label
-                  ><label class="label"
-                    >Total marks<input
-                      class="input"
-                      name="total-marks"
-                      value="100"
-                      required
-                      type="number" /></label
-                  ><label class="label"
-                    >Passing score<input
-                      class="input"
-                      name="passing-score"
-                      value="70"
-                      required
-                      type="number" /></label
-                  ><label class="label"
-                    >Attempts<input
-                      class="input"
-                      name="attempts"
-                      value="2"
+                      name="duration_minutes"
                       required
                       type="number"
-                  /></label>
+                    />
+                  </label>
+                  <label class="label"
+                    >Available from
+                    <input
+                      class="input"
+                      name="available_from"
+                      required
+                      type="date"
+                    />
+                  </label>
+                  <label class="label"
+                    >Available until
+                    <input
+                      class="input"
+                      name="available_until"
+                      required
+                      type="date"
+                    />
+                  </label>
+                  <label class="label"
+                    >Total marks
+                    <input
+                      class="input"
+                      name="total_marks"
+                      required
+                      type="number"
+                    />
+                  </label>
+                  <label class="label"
+                    >Passing score
+                    <input
+                      class="input"
+                      name="passing_score"
+                      required
+                      type="number"
+                    />
+                  </label>
+                  <label class="label"
+                    >Attempts
+                    <input
+                      class="input"
+                      name="attempts"
+                      required
+                      type="number"
+                    />
+                  </label>
                 </div>
-                <section class="card padded stack exam-question-editor">
+
+                <section
+                  class="card padded stack exam-question-editor"
+                  aria-labelledby="question-editor-title"
+                >
                   <div class="page-head">
                     <div>
                       <h2
@@ -309,44 +345,22 @@
                           <th>Type</th>
                           <th>Correct answer</th>
                           <th>Marks</th>
+
                           <th class="right">Actions</th>
                         </tr>
                       </thead>
-                      <tbody data-question-list>
-                        <tr
-                          data-options="Descriptive statistics|Inferential statistics|Data indexing|Data encryption"
-                          data-correct-index="0"
-                        >
-                          <td>Which method summarizes a dataset?</td>
-                          <td>Multiple Choice</td>
-                          <td>Descriptive statistics</td>
-                          <td>20</td>
-                          <td class="right">
-                            <button
-                              class="button ghost"
-                              type="button"
-                              data-question-edit
-                            >
-                              Edit</button
-                            ><button
-                              class="button ghost"
-                              type="button"
-                              data-question-delete
-                            >
-                              Delete
-                            </button>
-                          </td>
-                        </tr>
-                      </tbody>
+                      <tbody data-question-list></tbody>
                     </table>
                   </div>
                 </section>
+
                 <div class="actions">
                   <a
                     class="button"
                     href="../Instructor/instructor-exams.html"
                     >Cancel</a
-                  ><button
+                  >
+                  <button
                     class="button primary"
                     type="submit"
                   >
@@ -363,6 +377,8 @@
         class="sr-only"
       ></div>
     </div>
+
+    <script src="../js/exam/exam-storage.js"></script>
     <script src="../js/app.js"></script>
   </body>
 </html>
