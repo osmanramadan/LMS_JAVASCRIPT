@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to the New Semester!",
+    "description": "Classes officially begin next week. Please make sure you have reviewed your course syllabus, checked your schedule, and joined your course discussion channels.",
+    "audience": "Everyone",
+    "target_course": null,
+    "publication_date": "2027-01-02T09:00:00Z",
+    "status": "published",
+    "created_at": "2027-01-02T07:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Introduction to Data Science: First Assignment Released",
+    "description": "The first assignment covering data cleaning and exploratory analysis is now live. Please submit your notebook before the deadline next Friday at 11:59 PM.",
+    "audience": "Enrolled students",
+    "target_course": 1,
+    "publication_date": "2027-01-05T10:30:00Z",
+    "status": "published",
+    "created_at": "2027-01-04T14:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Platform Maintenance Scheduled",
+    "description": "The LMS will undergo scheduled maintenance this Saturday from 2:00 AM to 4:00 AM Cairo time. You may experience brief downtime during this window.",
+    "audience": "Everyone",
+    "target_course": null,
+    "publication_date": "2027-01-08T00:00:00Z",
+    "status": "published",
+    "created_at": "2027-01-06T11:15:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Instructor Grading Guidelines Updated",
+    "description": "Please review the updated rubric guidelines for midterm projects in the Instructor Portal before finalizing grades for the current module.",
+    "audience": "Instructors",
+    "target_course": null,
+    "publication_date": "2027-01-10T08:00:00Z",
+    "status": "published",
+    "created_at": "2027-01-09T08:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "TA Office Hours Coordination",
+    "description": "Teaching Assistants are requested to submit their available weekly office hour slots by Wednesday so we can publish the support calendar for students.",
+    "audience": "Teaching Assistants",
+    "target_course": 1,
+    "publication_date": "2027-01-12T12:00:00Z",
+    "status": "draft",
+    "created_at": "2027-01-11T16:20:00Z"
+  },
+  {
+    "id": 6,
+    "title": "New Course Certificates Now Available",
+    "description": "Students who completed all required modules and passed the final assessment last term can now download their verified certificates from the Certificates tab.",
+    "audience": "Students",
+    "target_course": null,
+    "publication_date": "2027-01-15T09:30:00Z",
+    "status": "published",
+    "created_at": "2027-01-14T10:00:00Z"
+  }
+]
