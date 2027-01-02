@@ -614,6 +614,8 @@ const fetchCoursesCategories = () =>
   fetch(`${dataBaseUrl}coursesCategories.json`).then((res) => res.json());
 const fetchEnrollments = () =>
   fetch(`${dataBaseUrl}enrollments.json`).then((res) => res.json());
+const fetchAnnouncements = () =>
+  fetch(`${dataBaseUrl}announcements.json`).then((res) => res.json());
 const fetchExamAttempts = () =>
   fetch(`${dataBaseUrl}examAttempts.json`).then((res) => res.json());
 const fetchExams = () =>
@@ -638,6 +640,7 @@ window.addEventListener("load", async () => {
   const certificates = await fetchCertificates();
   const coursesCategories = await fetchCoursesCategories();
   const enrollments = await fetchEnrollments();
+  const announcements = await fetchAnnouncements();
   const examAttempts = await fetchExamAttempts();
   const exams = await fetchExams();
   const lessonProgress = await fetchLessonProgress();
@@ -662,6 +665,8 @@ window.addEventListener("load", async () => {
     );
   if (!localStorage.getItem("enrollments"))
     localStorage.setItem("enrollments", JSON.stringify(enrollments));
+  if (!localStorage.getItem("announcements"))
+    localStorage.setItem("announcements", JSON.stringify(announcements));
   if (!localStorage.getItem("examAttempts"))
     localStorage.setItem("examAttempts", JSON.stringify(examAttempts));
   if (!localStorage.getItem("exams"))
@@ -680,12 +685,15 @@ window.addEventListener("load", async () => {
     localStorage.setItem("submissions", JSON.stringify(submissions));
 });
 
-const currentDate = new Date().toLocaleDateString("en-US", {
-  weekday: "short",
-  month: "short",
-  day: "numeric",
-  year: "numeric",
+const currentDate = new Date().toLocaleString("en-EG", {
+                        timeZone: "Africa/Cairo",
+                        year:"numeric",
+                        month:"numeric",
+                        day:"numeric",
+                        hour:"numeric",
+                        minute:"2-digit",
 });
+
 
 let currentDateElements = document.getElementsByClassName("current-date");
 
