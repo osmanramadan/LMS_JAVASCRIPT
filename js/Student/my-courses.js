@@ -56,14 +56,11 @@ const displayCourses = (courseList) => {
       const course = courseList[i];
 
       const courseModules = modules.filter(
-        (module) =>
-          module.course_id == course.id && module.status == "published",
+        (module) => module.course_id == course.id,
       );
 
-      const courseLessons = lessons.filter(
-        (lesson) =>
-          courseModules.some((module) => module.id == lesson.module_id) &&
-          lesson.status == "published",
+      const courseLessons = lessons.filter((lesson) =>
+        courseModules.some((module) => module.id == lesson.module_id),
       );
 
       const completedLessons = lessonProgress.filter(
