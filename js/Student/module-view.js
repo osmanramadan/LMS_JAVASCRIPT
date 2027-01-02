@@ -24,7 +24,7 @@ const enrolledCourses = JSON.parse(localStorage.getItem("enrollments")) || [];
 const enrolledBtn = document.getElementById("enroll-button");
 const isEnrolled = enrolledCourses.some(
   (enroll) =>
-    enroll.student_id === userId &&
+    enroll.student_id == userId &&
     enroll.course_id == module.course_id &&
     ["active", "pending"].includes(enroll.status),
 );

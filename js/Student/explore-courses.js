@@ -37,10 +37,10 @@ const displayCourses = (courseList) => {
       const course = courseList[i];
 
       const category = coursesCategories.find(
-        (cat) => cat.id === course.categoryId,
+        (cat) => cat.id == course.categoryId,
       );
 
-      const instructor = users.find((user) => user.id === course.instructor_id);
+      const instructor = users.find((user) => user.id == course.instructor_id);
       const courseCard = document.createElement("article");
       courseCard.className = "card flush";
 

@@ -128,7 +128,7 @@ const filterNotifications = () => {
 
       const isRead = notification.is_read ? "read" : "unread";
 
-      const matchedStatus = statusValue === "all" || statusValue === isRead;
+      const matchedStatus = statusValue == "all" || statusValue == isRead;
 
       return matchedSearch && matchedStatus;
     });
