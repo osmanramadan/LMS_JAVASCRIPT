@@ -316,6 +316,14 @@
       ></div>
     </div>
     <script>
+      
+      function getCatById(id){
+            return JSON.parse(localStorage.getItem("coursesCategories")).filter((E)=>E.id==id)[0] || {}
+      }
+      function getInstructorById(id){
+            return JSON.parse(localStorage.getItem("users")).filter((E)=>E.id==id)[0] || {}
+      }
+
       function getCourses() {
         let data = JSON.parse(localStorage.getItem("courses")) || [];
 
@@ -325,6 +333,13 @@
       let crs = getCourses();
 
       let tbdata = document.getElementById("tbdata");
+
+      crs.forEach((e)=>{
+          e.tempCat = getCatById(e.categoryId)
+          e.tempInstr = getInstructorById(e.instructor_id)
+      })
+
+     
 
       crs.forEach((elm) => {
         let tr = document.createElement("tr");
@@ -337,8 +352,8 @@
                         </span
                         >
                       </td>
-                       <td>${elm.categoryName ? elm.categoryName : ""}</td>
-                      <td>${elm.instructorName ? elm.instructorName : ""}</td>
+                       <td>${elm.tempCat.name ? `<a href="/Admin/admin-category-view.html?id=${elm.categoryId}">${elm.tempCat.name}</a>` : ""}</td>
+                      <td>${elm.tempInstr.firstname && elm.tempInstr.lastname  ? `<a href="/Admin/admin-user-view.html?id=${elm.instructor_id}">${elm.tempInstr.firstname +' '+ elm.tempInstr.lastname} </a>` : ""}</td>
                      
                     
                       
@@ -353,9 +368,17 @@
                           : `<span style="font-weight:bold;background-color:#FCF1DA;color:#8E662E;padding:9px;border-radius:12%">${elm.status}</span>`
                       }
                       </td>
+                    
                       <td>${new Date(elm.created_at).toLocaleString("en-EG", {
                         timeZone: "Africa/Cairo",
+                        year:"numeric",
+                        month:"numeric",
+                        day:"numeric",
+                        hour:"numeric",
+                        minute:"2-digit",
                       })}</td>
+
+
                       <td class="right">
                           <button
                            data-id=${elm.id}
@@ -392,8 +415,8 @@
         tbdata.appendChild(tr);
       });
 
-      const rows = document.querySelectorAll("tbody tr"); // or your HTMLCollection
-      // console.log(rows)
+      const rows = document.querySelectorAll("tbody tr"); 
+      
       for (const row of rows) {
         let btnDel = row.children[6].children[0];
 

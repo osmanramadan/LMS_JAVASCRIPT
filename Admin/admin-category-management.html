@@ -205,7 +205,13 @@
           <div class="stack">
             <div class="page-head">
               <div>
-                <h1 class="page-title">Course Management</h1>
+                <h1 class="page-title">Category Management</h1>
+                            <a
+              class="link"
+              href="/Admin/admin-course-management.html"
+              ><i class="fa-solid fa-arrow-left"></i> Back to Course
+              Management</a
+            >
                 <p class="muted">5 records in this view.</p>
               </div>
               <div class="actions">
@@ -336,6 +342,11 @@
                     
                       <td>${new Date(elm.created_at).toLocaleString("en-EG", {
                         timeZone: "Africa/Cairo",
+                        year:"numeric",
+                        month:"numeric",
+                        day:"numeric",
+                        hour:"numeric",
+                        minute:"2-digit",
                       })}</td>
 
 

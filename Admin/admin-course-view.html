@@ -234,7 +234,8 @@
               <div class="actions">
                 <a
                   class="button primary"
-                  href="admin-course-edit.html"
+                  id="edit-course"
+                  href=""
                   >Edit course</a
                 >
               </div>
@@ -374,7 +375,20 @@
       ></div>
     </div>
     <script>
-      //  courseByID
+
+     function getCatById(id){
+            return JSON.parse(localStorage.getItem("coursesCategories")).filter((E)=>E.id==id)[0] || {}
+      }
+      function getInstructorById(id){
+            return JSON.parse(localStorage.getItem("users")).filter((E)=>E.id==id)[0] || {}
+      }
+      
+
+      // edit-course btn
+      let edit_course = document.getElementById("edit-course");
+
+      edit_course.href = `/Admin/admin-course-edit.html?id=${courseByID.id}`
+      // selectors by Ids
       let cr_title = document.getElementById("cr_title");
       let cr_header = document.getElementById("cr_header");
       let cr_desc = document.getElementById("cr_desc");
@@ -413,27 +427,36 @@
         ? courseByID.stud_nums_now
         : "0";
       cr_status.innerText = courseByID.status ? courseByID.status : "";
-      cr_instr.innerText = courseByID.instructorName
-        ? courseByID.instructorName
-        : "";
+
+      let fname = getInstructorById(courseByID.instructor_id).firstname || ''
+      let lname = getInstructorById(courseByID.instructor_id).lastname || ''
+
+      cr_instr.innerText =  fname + ' ' + lname
 
       cr_instr.parentElement.href = `/Admin/admin-user-view.html?id=${courseByID.instructor_id}`;
 
-      cr_cat.innerText = courseByID.categoryName ? courseByID.categoryName : "";
+      cr_cat.innerText = getCatById(courseByID.categoryId).name ? getCatById(courseByID.categoryId).name : "";
 
       cr_cat.parentElement.href = `/Admin/admin-category-view.html?id=${courseByID.categoryId}`;
 
       let tas = getTasInfo(courseByID.taIds || []);
+      
+      if(tas.length>0){
+         tas?.forEach((elm) => {
+           let itm = document.createElement("span");
+           let br = document.createElement("br");
 
-      tas?.forEach((elm) => {
-        let itm = document.createElement("span");
-        let br = document.createElement("br");
+           itm.innerHTML = `<a style="margin:16px" href="/Admin/admin-user-view.html?id=${elm.id}"> ${elm.firstname + " " + elm.lastname}</a>`;
 
-        itm.innerHTML = `<a style="margin:16px" href="/Admin/admin-user-view.html?id=${elm.id}"> ${elm.firstname + " " + elm.lastname}</a>`;
+           cr_tas.appendChild(itm);
+           cr_tas.appendChild(br);
+          });
 
-        cr_tas.appendChild(itm);
-        cr_tas.appendChild(br);
-      });
+         }else{
+               cr_tas.innerHTML = `
+                  <span>There Is No Assistants</span>
+               `
+          }
 
       let enrolledUsrs = document.getElementById("enrolled_cr");
 
@@ -466,3 +489,5 @@
     </script>
   </body>
 </html>
+
+

@@ -324,6 +324,11 @@
                       </td>
                       <td>${new Date(elm.created_at).toLocaleString("en-EG", {
                         timeZone: "Africa/Cairo",
+                        year:"numeric",
+                        month:"numeric",
+                        day:"numeric",
+                        hour:"numeric",
+                        minute:"2-digit",
                       })}</td>
                       <td class="right">
                           <button
